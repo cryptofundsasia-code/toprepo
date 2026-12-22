@@ -15,6 +15,14 @@ with sync_playwright() as p:
         assert page.locator('article').count() == 25
         page.click('#more')
         assert page.locator('article').count() == 50
+        for category in ["Map","GIS","GeoAI","Spatial Data","Remote sensing","EarthAI","Digital Twin","SLAM","Drone","Robots"]:
+            button = page.locator('#cats button').filter(has_text=category)
+            expected = page.evaluate('cat => TOPREPO.rows.filter(r => r.cats.includes(cat)).length', category)
+            assert button.get_attribute('data-count') == str(expected)
+            button.click()
+            assert page.locator('article').count() == min(expected,25)
+            if expected:
+                assert category in page.locator('article').first.locator('.tag').all_text_contents()
         page.locator('#cats button', has_text='Video').click()
         page.locator('article').first.wait_for()
         page.select_option('#lang', label=page.locator('.lang').first.inner_text().strip())
