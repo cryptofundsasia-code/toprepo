@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TopRepo • Xu hướng GitHub</title>
+<link rel="stylesheet" href="style.css">
+<header><nav><a href="./" class="logo"><svg width="33" height="33" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#6444ed"/><path d="M7 21l7-7 4 4 7-9M17 9h8v8" stroke="white" fill="none" stroke-width="2.8" stroke-linejoin="round"/></svg>TopRepo</a>
+<button id="all" class="active">Xếp hạng</button><button id="saved"><i data-i="save"></i> Đã lưu <small id="count"></small></button>
+<a class="source" href="https://github.com/cryptofundsasia-code/toprepo" target="_blank" rel="noopener"><i data-i="git"></i><span>Mã nguồn</span></a></nav></header>
+<main>
+<section><div class="eyebrow"><b></b><span id="date">Đang tải dữ liệu GitHub…</span></div>
+<h1>Xu hướng GitHub</h1>
+<p>Khám phá các dự án mã nguồn mở đang tăng sao mỗi ngày.</p>
+<div id="stats"></div>
+<svg id="art" viewBox="0 0 380 190" aria-hidden="true"></svg></section>
+<div id="cats"></div>
+<div class="filters">
+<label><i data-i="search"></i><input type="search" id="query" placeholder="Tìm repo, mô tả, chủ đề…" aria-label="Tìm repo"><kbd>/</kbd></label>
+<select id="lang" aria-label="Ngôn ngữ"></select>
+<select id="country" aria-label="Quốc gia"></select>
+<select id="period" aria-label="Sắp xếp"><option value="1">Tăng trong ngày</option><option value="7">Tăng 7 ngày</option><option value="30">Tăng 30 ngày</option><option value="0">Tổng số sao</option></select>
+</div>
+<div class="info"><strong id="results"></strong><button id="reset">Xóa bộ lọc</button><details><summary>Cách tính sao</summary><p>Mức tăng là chênh lệch tổng sao giữa hai ngày theo giờ Việt Nam. Dấu * chỉ số sao trong ngày từ GitHub Trending khi chưa có đủ lịch sử. Dấu — nghĩa là thiếu dữ liệu. Quốc gia ước tính theo vị trí công khai của chủ repo.</p></details></div>
+<div class="table"><div class="row head"><span>#</span><span>Kho mã nguồn</span><span>Ngôn ngữ</span><span>Tổng sao</span><span id="delta"></span><span></span></div><div id="list"></div></div>
+<button id="more">Xem thêm</button>
+<footer><span id="note"></span> · <a href="https://github.com/trending">GitHub Trending</a></footer>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</html>
