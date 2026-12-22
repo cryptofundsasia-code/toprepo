@@ -10,6 +10,40 @@ PREFIX = 'window.TOPREPO='
 TOPICS = {'AI':'artificial-intelligence', 'Agent':'ai-agents', 'MCP':'mcp',
           'LLM':'llm', 'RAG':'rag', 'Video':'video', 'Giọng nói':'text-to-speech',
           'Nhận dạng giọng nói':'speech-recognition'}
+SPATIAL = {
+    'Map': ('maps','map','web-mapping','web-map','cartography','openstreetmap','maplibre','leaflet'),
+    'GIS': ('gis','geographic-information-system','qgis','arcgis','webgis','geoserver'),
+    'GeoAI': ('geoai','geospatial-ai','geospatial-machine-learning'),
+    'Spatial Data': ('spatial-data','geospatial','geospatial-data','spatial-analysis','postgis','geodata'),
+    'Remote sensing': ('remote-sensing','satellite-imagery','earth-observation','satellite-data','sar-imagery'),
+    'EarthAI': ('earth-ai','earthai','earth-foundation-model','geospatial-foundation-model','earth-observation-ai'),
+    'Digital Twin': ('digital-twin','digital-twins','digitaltwin'),
+    'SLAM': ('slam','visual-slam','lidar-slam','rgbd-slam','vslam','orb-slam'),
+    'Drone': ('drone','drones','uav','quadcopter','px4','ardupilot'),
+    'Robots': ('robotics','robot','robots','ros2','mobile-robot','humanoid-robot')
+}
+SEARCHES = [(k,v) for k,v in TOPICS.items()] + [(k,v[0]) for k,v in SPATIAL.items()] + [
+    ('Map','openstreetmap'), ('Spatial Data','geospatial'), ('Remote sensing','earth-observation'),
+    ('EarthAI','earthai'), ('GeoAI','geospatial-ai'), ('Drone','uav'), ('Robots','robot')
+]
+
+def spatial_categories(topics, name, description):
+    topic_set = set(topics)
+    labels = {k for k,v in SPATIAL.items() if topic_set.intersection(v)}
+    text = name.split('/')[-1]+' '+(description or '')
+    for key, pattern in [('GeoAI',r'geo[- ]?ai|geospatial ai'),
+                         ('EarthAI',r'earth[- ]?ai|earth (?:observation )?foundation models?'),
+                         ('Digital Twin',r'digital[- ]?twins?')]:
+        if re.search(r'(?<![a-z0-9])(?:'+pattern+r')(?![a-z0-9])',text,re.I):
+            labels.add(key)
+    ai = topic_set.intersection({'ai','machine-learning','deep-learning','artificial-intelligence',
+                                 'foundation-model','foundation-models','computer-vision','neural-networks'})
+    if ai and 'Remote sensing' in labels:
+        labels.add('EarthAI')
+    if ai and labels.intersection({'GIS','Spatial Data','Remote sensing'}):
+        labels.add('GeoAI')
+    return labels
+
 PLACES = {
     'Việt Nam':'vietnam|viet nam|việt nam|hanoi|ha noi|hà nội|ho chi minh|hồ chí minh|saigon|danang|da nang|đà nẵng|vn',
     'Hoa Kỳ':'united states|usa|us|san francisco|new york|boston|seattle|california|los angeles|chicago|san jose|austin|nyc|palo alto',
@@ -61,7 +95,7 @@ def main():
     trends = trending()
     names = dict.fromkeys(trends)
     tags = {}
-    for label,topic in TOPICS.items():
+    for label,topic in SEARCHES:
         q = f'topic:{topic} stars:>=50 archived:false fork:false pushed:>={DAY-dt.timedelta(days=90)}'
         items = api('search/repositories?'+urllib.parse.urlencode(dict(q=q,sort='stars',per_page=40)))['items']
         for item in items:
@@ -70,7 +104,7 @@ def main():
             tags.setdefault(name,set()).add('Giọng nói' if label.startswith('Nhận') else label)
         time.sleep(2.2)
     for r in previous.values():
-        if len(names)<600:
+        if len(names)<1400:
             names[r['name']] = None
     names = list(names)
     rows = {}
@@ -95,6 +129,7 @@ def main():
             topics = [n['topic']['name'] for n in obj['repositoryTopics']['nodes']]
             cats = tags.get(name,set()) | set(prior.get('cats',[]))
             cats.discard('Khác')
+            cats.update(spatial_categories(topics,name,obj['description']))
             for topic,cat in [('ai','AI'),('ai-agent','Agent'),('mcp','MCP'),('llm','LLM'),('rag','RAG'),
                               ('video','Video'),('tts','Giọng nói'),('speech','Giọng nói'),('audio','Giọng nói')]:
                 if any(topic in t.split('-') or topic==t for t in topics): cats.add(cat)
