@@ -1,60 +1,20 @@
 window.TOPREPO={
- "updated": "2026-12-22T15:40+07:00",
+ "updated": "2026-12-23T05:01+07:00",
  "rows": [
   {
-   "id": "R_kgDOQ536sA",
-   "name": "sickn33/agentic-awesome-skills",
-   "desc": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-   "topics": [
-    "agentic-skills",
-    "ai-agents",
-    "antigravity",
-    "claude-code",
-    "mcp",
-    "ai-workflows",
-    "codex-cli",
-    "developer-tools",
-    "gemini-cli",
-    "skill-library",
-    "agent-skills",
-    "ai-agent-skills",
-    "antigravity-skills",
-    "claude-code-skills",
-    "codex-skills"
-   ],
+   "id": "R_kgDOTfjnzQ",
+   "name": "NVIDIA/NOCA",
+   "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+   "topics": [],
    "lang": "Python",
-   "country": "Ý",
+   "country": "Chưa rõ",
    "cats": [
-    "AI",
-    "Agent",
-    "MCP"
+    "Khác"
    ],
    "history": {
-    "2026-12-22": 53827
+    "2026-12-23": 8476
    },
-   "trend": 753
-  },
-  {
-   "id": "R_kgDOUxXGPw",
-   "name": "Leonxlnx/cinetic",
-   "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-   "topics": [
-    "agent-skills",
-    "claude-code",
-    "claude-skills",
-    "launch-video",
-    "motion-design",
-    "remotion"
-   ],
-   "lang": "TypeScript",
-   "country": "Đức",
-   "cats": [
-    "Video"
-   ],
-   "history": {
-    "2026-12-22": 9585
-   },
-   "trend": 1926
+   "trend": 2494
   },
   {
    "id": "R_kgDORujw8g",
@@ -72,96 +32,66 @@ window.TOPREPO={
     "Khác"
    ],
    "history": {
-    "2026-12-22": 7422
+    "2026-12-22": 7422,
+    "2026-12-23": 8135
    },
-   "trend": 1839
+   "trend": 2300
   },
   {
-   "id": "R_kgDOSlie6Q",
-   "name": "openhackai/OpenHack",
-   "desc": "The #1 Open Source Pentest Harness",
+   "id": "R_kgDOOAeK4Q",
+   "name": "deepseek-ai/3FS",
+   "desc": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
    "topics": [
-    "agents",
-    "llm",
-    "ai",
-    "sast",
-    "security",
-    "cybersecurity",
-    "hacking",
-    "pentest"
+    "distributed-file-system",
+    "kvcache",
+    "rdma",
+    "ai-infra",
+    "erasure-coding"
    ],
-   "lang": "TypeScript",
-   "country": "Hoa Kỳ",
+   "lang": "C++",
+   "country": "Chưa rõ",
    "cats": [
-    "AI",
-    "LLM"
+    "AI"
    ],
    "history": {
-    "2026-12-22": 4453
+    "2026-12-22": 11842,
+    "2026-12-23": 12087
    },
-   "trend": 1134
+   "trend": 568
   },
   {
-   "id": "R_kgDOR-gPKw",
-   "name": "debpalash/VoiceStudio",
-   "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+   "id": "R_kgDOQtyyfg",
+   "name": "kalil0321/reverse-api-engineer",
+   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "topics": [],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Khác"
+   ],
+   "history": {
+    "2026-12-23": 7661
+   },
+   "trend": 457
+  },
+  {
+   "id": "R_kgDOR2K4PA",
+   "name": "google/skills",
+   "desc": "Agent Skills for Google products and technologies",
    "topics": [
-    "tts",
-    "voice-cloning",
-    "voice-generation",
-    "voice-ai",
-    "ai",
-    "cuda",
-    "mlx",
-    "huggingface",
-    "transcription",
-    "translate",
-    "workflow",
-    "omnivoice-studio",
-    "dubbing",
-    "audiobook",
-    "elevenlabs-alternative"
+    "google",
+    "googlecloud",
+    "skills"
    ],
    "lang": "Python",
-   "country": "Ấn Độ",
-   "cats": [
-    "AI",
-    "Giọng nói"
-   ],
-   "history": {
-    "2026-12-22": 133716
-   },
-   "trend": 1640
-  },
-  {
-   "id": "R_kgDONa1RRQ",
-   "name": "fastrepl/anarlog",
-   "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-   "topics": [
-    "local-first",
-    "notetaking",
-    "open-source",
-    "rust",
-    "typescript",
-    "ai-notetaker",
-    "byok",
-    "gpui",
-    "mcp",
-    "meeting-notes",
-    "privacy",
-    "sqlite",
-    "whisper"
-   ],
-   "lang": "Rust",
    "country": "Hoa Kỳ",
    "cats": [
-    "AI",
-    "MCP"
+    "Khác"
    ],
    "history": {
-    "2026-12-22": 12831
+    "2026-12-23": 26685
    },
-   "trend": 793
+   "trend": 109
   },
   {
    "id": "R_kgDOR2y1_A",
@@ -188,9 +118,10 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 41986
+    "2026-12-22": 41986,
+    "2026-12-23": 42358
    },
-   "trend": 311
+   "trend": 829
   },
   {
    "id": "R_kgDOJhfZ-g",
@@ -210,69 +141,89 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 12160
+    "2026-12-22": 12160,
+    "2026-12-23": 12484
    },
-   "trend": 678
+   "trend": 1024
   },
   {
-   "id": "R_kgDOT2LqbA",
-   "name": "scenario-labs/skills",
-   "desc": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
-   "topics": [
-    "agent-skills",
-    "blender",
-    "claude-code",
-    "claude-skills",
-    "codex",
-    "game-assets",
-    "game-development",
-    "generative-ai",
-    "image-generation",
-    "mcp",
-    "model-context-protocol",
-    "skills-sh",
-    "unity",
-    "unreal-engine",
-    "video-generation"
-   ],
+   "id": "R_kgDOU-uhKw",
+   "name": "google-research/harness2",
+   "desc": "",
+   "topics": [],
    "lang": "Python",
-   "country": "Hoa Kỳ",
+   "country": "Chưa rõ",
    "cats": [
-    "AI",
-    "MCP",
-    "Video"
+    "Khác"
    ],
    "history": {
-    "2026-12-22": 5894
+    "2026-12-23": 32316
    },
-   "trend": 115
+   "trend": 516
   },
   {
-   "id": "R_kgDOQ77-1A",
-   "name": "affaan-m/ECC",
-   "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "id": "R_kgDOSgbPIg",
+   "name": "alibaba/open-code-review",
+   "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
    "topics": [
-    "ai-agents",
-    "anthropic",
-    "claude",
-    "claude-code",
-    "developer-tools",
-    "llm",
-    "mcp",
-    "productivity"
+    "agent",
+    "code-review",
+    "code-review-assistant",
+    "harness",
+    "repository-level-context",
+    "agent-skills"
    ],
-   "lang": "JavaScript",
+   "lang": "Go",
+   "country": "Trung Quốc",
+   "cats": [
+    "Khác"
+   ],
+   "history": {
+    "2026-12-23": 59953
+   },
+   "trend": 55
+  },
+  {
+   "id": "R_kgDOSlie6Q",
+   "name": "openhackai/OpenHack",
+   "desc": "The #1 Open Source Pentest Harness",
+   "topics": [
+    "agents",
+    "llm",
+    "ai",
+    "sast",
+    "security",
+    "cybersecurity",
+    "hacking",
+    "pentest"
+   ],
+   "lang": "TypeScript",
    "country": "Hoa Kỳ",
    "cats": [
     "AI",
-    "Agent",
-    "LLM",
-    "MCP"
+    "LLM"
    ],
    "history": {
-    "2026-12-22": 326494
+    "2026-12-22": 4453,
+    "2026-12-23": 4886
    },
-   "trend": 616
+   "trend": 1088
+  },
+  {
+   "id": "R_kgDORHhxQA",
+   "name": "MengTo/Skills",
+   "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+   "topics": [],
+   "lang": "HTML",
+   "country": "Chưa rõ",
+   "cats": [
+    "Khác"
+   ],
+   "history": {
+    "2026-12-22": 12750,
+    "2026-12-23": 13098
+   },
+   "trend": 918
   },
   {
    "id": "R_kgDOQz8JRg",
@@ -301,159 +252,211 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 23566
+    "2026-12-22": 23566,
+    "2026-12-23": 23713
    },
-   "trend": 442
+   "trend": 336
   },
   {
-   "id": "R_kgDOUbKeFQ",
-   "name": "HuskerMinion/techo5",
-   "desc": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+   "id": "MDEwOlJlcG9zaXRvcnkyMTI2MjQ0",
+   "name": "twbs/bootstrap",
+   "desc": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
    "topics": [
-    "cronos",
-    "echo-show",
-    "esphome",
-    "home-assistant",
-    "mt8163",
-    "voice-assistant",
-    "alexa-alternative",
-    "alpine-linux",
-    "echo-show-5",
-    "firmware",
-    "linux",
-    "local-first",
-    "microwakeword",
-    "ota-updates",
-    "privacy"
-   ],
-   "lang": "Go",
-   "country": "Chưa rõ",
-   "cats": [
-    "Khác"
-   ],
-   "history": {
-    "2026-12-22": 1859
-   },
-   "trend": 159
-  },
-  {
-   "id": "R_kgDOPjhuBw",
-   "name": "HiveForensics-AI/knolo-core",
-   "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-   "topics": [
-    "deterministic-search",
-    "knolo",
-    "agent-skills",
-    "ai-agents",
-    "knowledge-bases",
-    "knowledge-sharing",
-    "llm",
-    "local-first-ai",
-    "mcp",
-    "mcp-server",
-    "model-context-protocol",
-    "multi-agent-systems",
-    "provenance",
-    "rag",
-    "retrieval-engineering"
+    "css",
+    "bootstrap",
+    "javascript",
+    "html",
+    "scss",
+    "css-framework",
+    "sass"
    ],
    "lang": "JavaScript",
-   "country": "Chưa rõ",
-   "cats": [
-    "AI",
-    "LLM",
-    "MCP",
-    "RAG"
-   ],
-   "history": {
-    "2026-12-22": 1298
-   },
-   "trend": 471
-  },
-  {
-   "id": "R_kgDOVTFxXw",
-   "name": "anomalyco/rune",
-   "desc": "Rune: Native UI framework",
-   "topics": [],
-   "lang": "Rust",
-   "country": "Chưa rõ",
+   "country": "Hoa Kỳ",
    "cats": [
     "Khác"
    ],
    "history": {
-    "2026-12-22": 13770
+    "2026-12-23": 175358
    },
-   "trend": 221
+   "trend": 16
   },
   {
-   "id": "R_kgDOOAeK4Q",
-   "name": "deepseek-ai/3FS",
-   "desc": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+   "id": "R_kgDOQfttOw",
+   "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "topics": [
-    "distributed-file-system",
-    "kvcache",
-    "rdma",
-    "ai-infra",
-    "erasure-coding"
+    "ai-skills",
+    "antigravity",
+    "claude",
+    "claude-code",
+    "command-line",
+    "copilot",
+    "cursor-ai",
+    "html5",
+    "kiro",
+    "landing-page",
+    "mobile-ui",
+    "react",
+    "tailwindcss",
+    "ui-design",
+    "uikit"
    ],
-   "lang": "C++",
-   "country": "Chưa rõ",
+   "lang": "Python",
+   "country": "Việt Nam",
    "cats": [
     "AI"
    ],
    "history": {
-    "2026-12-22": 11842
+    "2026-12-23": 167207
    },
-   "trend": 396
+   "trend": 415
   },
   {
-   "id": "R_kgDOQ3GISg",
-   "name": "ZhuLinsen/daily_stock_analysis",
-   "desc": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+   "id": "R_kgDONa1RRQ",
+   "name": "fastrepl/anarlog",
+   "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
    "topics": [
-    "aigc",
-    "llm",
-    "quant",
-    "quantitative-trading",
-    "a-stock",
-    "ai-agent",
-    "quantitative-finance",
-    "desktop-app",
-    "electron",
-    "equity-research",
-    "hk-stock",
+    "local-first",
+    "notetaking",
+    "open-source",
+    "rust",
+    "typescript",
+    "ai-notetaker",
+    "byok",
+    "gpui",
     "mcp",
-    "stock-analysis",
-    "taiwan-stock",
-    "us-stock"
+    "meeting-notes",
+    "privacy",
+    "sqlite",
+    "whisper"
    ],
-   "lang": "Python",
-   "country": "Chưa rõ",
+   "lang": "Rust",
+   "country": "Hoa Kỳ",
    "cats": [
     "AI",
-    "Agent",
-    "LLM",
     "MCP"
    ],
    "history": {
-    "2026-12-22": 78423
+    "2026-12-22": 12831,
+    "2026-12-23": 13198
    },
-   "trend": 137
+   "trend": 803
   },
   {
-   "id": "R_kgDORHhxQA",
-   "name": "MengTo/Skills",
-   "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+   "id": "R_kgDOPbFNkw",
+   "name": "earendil-works/pi",
+   "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
    "topics": [],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Khác"
+   ],
+   "history": {
+    "2026-12-23": 128490
+   },
+   "trend": 310
+  },
+  {
+   "id": "R_kgDOSI_-2g",
+   "name": "Jakubantalik/transitions.dev",
+   "desc": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+   "topics": [
+    "design",
+    "motion",
+    "product",
+    "ui-design",
+    "ux",
+    "ux-design",
+    "skill",
+    "motionskill"
+   ],
    "lang": "HTML",
    "country": "Chưa rõ",
    "cats": [
     "Khác"
    ],
    "history": {
-    "2026-12-22": 12750
+    "2026-12-23": 7411
    },
-   "trend": 505
+   "trend": 110
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNTc0ODU0MjI=",
+   "name": "vitejs/vite",
+   "desc": "Next generation frontend tooling. It's fast!",
+   "topics": [
+    "vite",
+    "hmr",
+    "frontend",
+    "build-tool",
+    "dev-server"
+   ],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Khác"
+   ],
+   "history": {
+    "2026-12-23": 84755
+   },
+   "trend": 32
+  },
+  {
+   "id": "R_kgDOUxXGPw",
+   "name": "Leonxlnx/cinetic",
+   "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "launch-video",
+    "motion-design",
+    "remotion"
+   ],
+   "lang": "TypeScript",
+   "country": "Đức",
+   "cats": [
+    "Video"
+   ],
+   "history": {
+    "2026-12-22": 9585,
+    "2026-12-23": 10346
+   },
+   "trend": 1932
+  },
+  {
+   "id": "R_kgDOKXoMww",
+   "name": "hacksider/Deep-Live-Cam",
+   "desc": "real time face swap and one-click video deepfake with only a single image",
+   "topics": [
+    "ai-face",
+    "deepfake",
+    "video-deepfake",
+    "deepfake-webcam",
+    "fake-webcam",
+    "realtime-deepfake",
+    "realtime-face-changer",
+    "faceswap",
+    "webcam",
+    "ai-deep-fake",
+    "ai-webcam",
+    "ai",
+    "artificial-intelligence",
+    "webcamera",
+    "deep-fake"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "Video"
+   ],
+   "history": {
+    "2026-12-22": 100246,
+    "2026-12-23": 100595
+   },
+   "trend": 412
   },
   {
    "id": "R_kgDOJKSTjA",
@@ -485,7 +488,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 188672
+    "2026-12-22": 188672,
+    "2026-12-23": 188681
    },
    "trend": null
   },
@@ -517,7 +521,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 180514
+    "2026-12-22": 180514,
+    "2026-12-23": 180576
    },
    "trend": null
   },
@@ -550,7 +555,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 123780
+    "2026-12-22": 123780,
+    "2026-12-23": 123857
    },
    "trend": null
   },
@@ -582,39 +588,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 110363
-   },
-   "trend": null
-  },
-  {
-   "id": "R_kgDOKXoMww",
-   "name": "hacksider/Deep-Live-Cam",
-   "desc": "real time face swap and one-click video deepfake with only a single image",
-   "topics": [
-    "ai-face",
-    "deepfake",
-    "video-deepfake",
-    "deepfake-webcam",
-    "fake-webcam",
-    "realtime-deepfake",
-    "realtime-face-changer",
-    "faceswap",
-    "webcam",
-    "ai-deep-fake",
-    "ai-webcam",
-    "ai",
-    "artificial-intelligence",
-    "webcamera",
-    "deep-fake"
-   ],
-   "lang": "Python",
-   "country": "Chưa rõ",
-   "cats": [
-    "AI",
-    "Video"
-   ],
-   "history": {
-    "2026-12-22": 100246
+    "2026-12-22": 110363,
+    "2026-12-23": 110392
    },
    "trend": null
   },
@@ -640,7 +615,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 96084
+    "2026-12-22": 96084,
+    "2026-12-23": 96136
    },
    "trend": null
   },
@@ -672,7 +648,8 @@ window.TOPREPO={
     "Agent"
    ],
    "history": {
-    "2026-12-22": 86605
+    "2026-12-22": 86605,
+    "2026-12-23": 86780
    },
    "trend": null
   },
@@ -704,7 +681,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 81609
+    "2026-12-22": 81609,
+    "2026-12-23": 81725
    },
    "trend": null
   },
@@ -722,7 +700,8 @@ window.TOPREPO={
     "AI"
    ],
    "history": {
-    "2026-12-22": 77688
+    "2026-12-22": 77688,
+    "2026-12-23": 77705
    },
    "trend": null
   },
@@ -748,7 +727,8 @@ window.TOPREPO={
     "AI"
    ],
    "history": {
-    "2026-12-22": 72140
+    "2026-12-22": 72140,
+    "2026-12-23": 72156
    },
    "trend": null
   },
@@ -782,7 +762,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 48456
+    "2026-12-22": 48456,
+    "2026-12-23": 48479
    },
    "trend": null
   },
@@ -813,7 +794,8 @@ window.TOPREPO={
     "AI"
    ],
    "history": {
-    "2026-12-22": 44531
+    "2026-12-22": 44531,
+    "2026-12-23": 44534
    },
    "trend": null
   },
@@ -845,7 +827,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 38630
+    "2026-12-22": 38630,
+    "2026-12-23": 38638
    },
    "trend": null
   },
@@ -874,7 +857,8 @@ window.TOPREPO={
     "AI"
    ],
    "history": {
-    "2026-12-22": 38162
+    "2026-12-22": 38162,
+    "2026-12-23": 38165
    },
    "trend": null
   },
@@ -905,7 +889,8 @@ window.TOPREPO={
     "AI"
    ],
    "history": {
-    "2026-12-22": 34159
+    "2026-12-22": 34159,
+    "2026-12-23": 34161
    },
    "trend": null
   },
@@ -934,7 +919,8 @@ window.TOPREPO={
     "AI"
    ],
    "history": {
-    "2026-12-22": 32538
+    "2026-12-22": 32538,
+    "2026-12-23": 32569
    },
    "trend": null
   },
@@ -957,7 +943,8 @@ window.TOPREPO={
     "AI"
    ],
    "history": {
-    "2026-12-22": 31551
+    "2026-12-22": 31551,
+    "2026-12-23": 31561
    },
    "trend": null
   },
@@ -986,7 +973,8 @@ window.TOPREPO={
     "AI"
    ],
    "history": {
-    "2026-12-22": 31445
+    "2026-12-22": 31445,
+    "2026-12-23": 31451
    },
    "trend": null
   },
@@ -1017,7 +1005,8 @@ window.TOPREPO={
     "AI"
    ],
    "history": {
-    "2026-12-22": 30749
+    "2026-12-22": 30749,
+    "2026-12-23": 30770
    },
    "trend": null
   },
@@ -1049,7 +1038,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 30589
+    "2026-12-22": 30589,
+    "2026-12-23": 30592
    },
    "trend": null
   },
@@ -1081,7 +1071,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 30337
+    "2026-12-22": 30337,
+    "2026-12-23": 30338
    },
    "trend": null
   },
@@ -1113,7 +1104,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 30058
+    "2026-12-22": 30058,
+    "2026-12-23": 30075
    },
    "trend": null
   },
@@ -1142,7 +1134,8 @@ window.TOPREPO={
     "AI"
    ],
    "history": {
-    "2026-12-22": 29449
+    "2026-12-22": 29449,
+    "2026-12-23": 29467
    },
    "trend": null
   },
@@ -1164,7 +1157,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 28903
+    "2026-12-22": 28903,
+    "2026-12-23": 28904
    },
    "trend": null
   },
@@ -1196,7 +1190,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 28684
+    "2026-12-22": 28684,
+    "2026-12-23": 28694
    },
    "trend": null
   },
@@ -1217,7 +1212,8 @@ window.TOPREPO={
     "AI"
    ],
    "history": {
-    "2026-12-22": 25601
+    "2026-12-22": 25601,
+    "2026-12-23": 25600
    },
    "trend": null
   },
@@ -1248,7 +1244,8 @@ window.TOPREPO={
     "AI"
    ],
    "history": {
-    "2026-12-22": 24227
+    "2026-12-22": 24227,
+    "2026-12-23": 24233
    },
    "trend": null
   },
@@ -1277,7 +1274,8 @@ window.TOPREPO={
     "AI"
    ],
    "history": {
-    "2026-12-22": 24035
+    "2026-12-22": 24035,
+    "2026-12-23": 24041
    },
    "trend": null
   },
@@ -1309,7 +1307,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 23953
+    "2026-12-22": 23953,
+    "2026-12-23": 23968
    },
    "trend": null
   },
@@ -1343,7 +1342,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 23126
+    "2026-12-22": 23126,
+    "2026-12-23": 23146
    },
    "trend": null
   },
@@ -1375,7 +1375,40 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 22750
+    "2026-12-22": 22750,
+    "2026-12-23": 22756
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMzI3NTQxNDg=",
+   "name": "stefan-jansen/machine-learning-for-trading",
+   "desc": "Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution.",
+   "topics": [
+    "machine-learning",
+    "trading",
+    "investment",
+    "finance",
+    "data-science",
+    "investment-strategies",
+    "artificial-intelligence",
+    "trading-strategies",
+    "deep-learning",
+    "synthetic-data",
+    "ml4t-workflow",
+    "trading-agent",
+    "algorithmic-trading",
+    "backtesting",
+    "large-language-models"
+   ],
+   "lang": "Jupyter Notebook",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI"
+   ],
+   "history": {
+    "2026-12-22": 22649,
+    "2026-12-23": 22662
    },
    "trend": null
   },
@@ -1407,38 +1440,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 22653
-   },
-   "trend": null
-  },
-  {
-   "id": "MDEwOlJlcG9zaXRvcnkxMzI3NTQxNDg=",
-   "name": "stefan-jansen/machine-learning-for-trading",
-   "desc": "Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution.",
-   "topics": [
-    "machine-learning",
-    "trading",
-    "investment",
-    "finance",
-    "data-science",
-    "investment-strategies",
-    "artificial-intelligence",
-    "trading-strategies",
-    "deep-learning",
-    "synthetic-data",
-    "ml4t-workflow",
-    "trading-agent",
-    "algorithmic-trading",
-    "backtesting",
-    "large-language-models"
-   ],
-   "lang": "Jupyter Notebook",
-   "country": "Chưa rõ",
-   "cats": [
-    "AI"
-   ],
-   "history": {
-    "2026-12-22": 22649
+    "2026-12-22": 22653,
+    "2026-12-23": 22660
    },
    "trend": null
   },
@@ -1471,7 +1474,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 22285
+    "2026-12-22": 22285,
+    "2026-12-23": 22301
    },
    "trend": null
   },
@@ -1502,7 +1506,8 @@ window.TOPREPO={
     "AI"
    ],
    "history": {
-    "2026-12-22": 22042
+    "2026-12-22": 22042,
+    "2026-12-23": 22044
    },
    "trend": null
   },
@@ -1531,7 +1536,8 @@ window.TOPREPO={
     "AI"
    ],
    "history": {
-    "2026-12-22": 21868
+    "2026-12-22": 21868,
+    "2026-12-23": 21873
    },
    "trend": null
   },
@@ -1562,7 +1568,8 @@ window.TOPREPO={
     "AI"
    ],
    "history": {
-    "2026-12-22": 21855
+    "2026-12-22": 21855,
+    "2026-12-23": 21855
    },
    "trend": null
   },
@@ -1583,7 +1590,8 @@ window.TOPREPO={
     "AI"
    ],
    "history": {
-    "2026-12-22": 20209
+    "2026-12-22": 20209,
+    "2026-12-23": 20210
    },
    "trend": null
   },
@@ -1614,7 +1622,8 @@ window.TOPREPO={
     "AI"
    ],
    "history": {
-    "2026-12-22": 19177
+    "2026-12-22": 19177,
+    "2026-12-23": 19178
    },
    "trend": null
   },
@@ -1635,7 +1644,36 @@ window.TOPREPO={
     "AI"
    ],
    "history": {
-    "2026-12-22": 18864
+    "2026-12-22": 18864,
+    "2026-12-23": 18867
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOQ77-1A",
+   "name": "affaan-m/ECC",
+   "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "topics": [
+    "ai-agents",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "developer-tools",
+    "llm",
+    "mcp",
+    "productivity"
+   ],
+   "lang": "JavaScript",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "AI",
+    "Agent",
+    "LLM",
+    "MCP"
+   ],
+   "history": {
+    "2026-12-22": 326494,
+    "2026-12-23": 326801
    },
    "trend": null
   },
@@ -1656,7 +1694,8 @@ window.TOPREPO={
     "Agent"
    ],
    "history": {
-    "2026-12-22": 298549
+    "2026-12-22": 298549,
+    "2026-12-23": 298812
    },
    "trend": null
   },
@@ -1687,7 +1726,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 275322
+    "2026-12-22": 275322,
+    "2026-12-23": 275480
    },
    "trend": null
   },
@@ -1720,7 +1760,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 222862
+    "2026-12-22": 222862,
+    "2026-12-23": 223093
    },
    "trend": null
   },
@@ -1748,7 +1789,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 217962
+    "2026-12-22": 217962,
+    "2026-12-23": 218297
    },
    "trend": null
   },
@@ -1780,7 +1822,8 @@ window.TOPREPO={
     "Agent"
    ],
    "history": {
-    "2026-12-22": 203415
+    "2026-12-22": 203415,
+    "2026-12-23": 204738
    },
    "trend": null
   },
@@ -1815,7 +1858,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 163730
+    "2026-12-22": 163730,
+    "2026-12-23": 163979
    },
    "trend": null
   },
@@ -1849,7 +1893,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 151074
+    "2026-12-22": 151074,
+    "2026-12-23": 151107
    },
    "trend": null
   },
@@ -1871,7 +1916,8 @@ window.TOPREPO={
     "Agent"
    ],
    "history": {
-    "2026-12-22": 145335
+    "2026-12-22": 145335,
+    "2026-12-23": 145422
    },
    "trend": null
   },
@@ -1899,7 +1945,8 @@ window.TOPREPO={
     "Agent"
    ],
    "history": {
-    "2026-12-22": 132207
+    "2026-12-22": 132207,
+    "2026-12-23": 132428
    },
    "trend": null
   },
@@ -1933,7 +1980,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 124083
+    "2026-12-22": 124083,
+    "2026-12-23": 124131
    },
    "trend": null
   },
@@ -1967,7 +2015,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 123620
+    "2026-12-22": 123620,
+    "2026-12-23": 123744
    },
    "trend": null
   },
@@ -2000,7 +2049,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 113124
+    "2026-12-22": 113124,
+    "2026-12-23": 113385
    },
    "trend": null
   },
@@ -2034,7 +2084,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 111731
+    "2026-12-22": 111731,
+    "2026-12-23": 112132
    },
    "trend": null
   },
@@ -2059,7 +2110,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 110175
+    "2026-12-22": 110175,
+    "2026-12-23": 110194
    },
    "trend": null
   },
@@ -2092,7 +2144,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 100724
+    "2026-12-22": 100724,
+    "2026-12-23": 100912
    },
    "trend": null
   },
@@ -2125,7 +2178,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 95784
+    "2026-12-22": 95784,
+    "2026-12-23": 95797
    },
    "trend": null
   },
@@ -2159,7 +2213,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 95542
+    "2026-12-22": 95542,
+    "2026-12-23": 95691
    },
    "trend": null
   },
@@ -2194,7 +2249,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 89279
+    "2026-12-22": 89279,
+    "2026-12-23": 89312
    },
    "trend": null
   },
@@ -2227,7 +2283,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 86694
+    "2026-12-22": 86694,
+    "2026-12-23": 86706
    },
    "trend": null
   },
@@ -2260,41 +2317,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 84910
-   },
-   "trend": null
-  },
-  {
-   "id": "R_kgDORqqs2A",
-   "name": "rohitg00/ai-engineering-from-scratch",
-   "desc": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
-   "topics": [
-    "agents",
-    "ai",
-    "ai-agents",
-    "ai-engineering",
-    "computer-vision",
-    "course",
-    "deep-learning",
-    "from-scratch",
-    "generative-ai",
-    "llm",
-    "machine-learning",
-    "mcp",
-    "python",
-    "reinforcement-learning",
-    "rust"
-   ],
-   "lang": "Python",
-   "country": "Anh",
-   "cats": [
-    "AI",
-    "Agent",
-    "LLM",
-    "MCP"
-   ],
-   "history": {
-    "2026-12-22": 83862
+    "2026-12-22": 84910,
+    "2026-12-23": 84967
    },
    "trend": null
   },
@@ -2323,7 +2347,43 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 83840
+    "2026-12-22": 83840,
+    "2026-12-23": 83919
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDORqqs2A",
+   "name": "rohitg00/ai-engineering-from-scratch",
+   "desc": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+   "topics": [
+    "agents",
+    "ai",
+    "ai-agents",
+    "ai-engineering",
+    "computer-vision",
+    "course",
+    "deep-learning",
+    "from-scratch",
+    "llm",
+    "machine-learning",
+    "mcp",
+    "python",
+    "reinforcement-learning",
+    "rust",
+    "tutorial"
+   ],
+   "lang": "Python",
+   "country": "Anh",
+   "cats": [
+    "AI",
+    "Agent",
+    "LLM",
+    "MCP"
+   ],
+   "history": {
+    "2026-12-22": 83862,
+    "2026-12-23": 83909
    },
    "trend": null
   },
@@ -2352,7 +2412,41 @@ window.TOPREPO={
     "Agent"
    ],
    "history": {
-    "2026-12-22": 76793
+    "2026-12-22": 76793,
+    "2026-12-23": 76832
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOQM0_hQ",
+   "name": "shanraisshan/claude-code-best-practice",
+   "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "topics": [
+    "claude-ai",
+    "claude-code",
+    "best-practices",
+    "claude",
+    "claude-code-best-practices",
+    "agentic-engineering",
+    "anthropic",
+    "claude-code-agents",
+    "claude-code-commands",
+    "claude-code-skills",
+    "vibe-coding",
+    "boris",
+    "agentic-ai",
+    "agentic-coding",
+    "agentic-workflow"
+   ],
+   "lang": "HTML",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "Agent"
+   ],
+   "history": {
+    "2026-12-22": 74946,
+    "2026-12-23": 75163
    },
    "trend": null
   },
@@ -2384,7 +2478,8 @@ window.TOPREPO={
     "Agent"
    ],
    "history": {
-    "2026-12-22": 75065
+    "2026-12-22": 75065,
+    "2026-12-23": 75069
    },
    "trend": null
   },
@@ -2417,39 +2512,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 75011
-   },
-   "trend": null
-  },
-  {
-   "id": "R_kgDOQM0_hQ",
-   "name": "shanraisshan/claude-code-best-practice",
-   "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
-   "topics": [
-    "claude-ai",
-    "claude-code",
-    "best-practices",
-    "claude",
-    "claude-code-best-practices",
-    "agentic-engineering",
-    "anthropic",
-    "claude-code-agents",
-    "claude-code-commands",
-    "claude-code-skills",
-    "vibe-coding",
-    "boris",
-    "agentic-ai",
-    "agentic-coding",
-    "agentic-workflow"
-   ],
-   "lang": "HTML",
-   "country": "Chưa rõ",
-   "cats": [
-    "AI",
-    "Agent"
-   ],
-   "history": {
-    "2026-12-22": 74946
+    "2026-12-22": 75011,
+    "2026-12-23": 75055
    },
    "trend": null
   },
@@ -2481,7 +2545,8 @@ window.TOPREPO={
     "Agent"
    ],
    "history": {
-    "2026-12-22": 71620
+    "2026-12-22": 71620,
+    "2026-12-23": 71623
    },
    "trend": null
   },
@@ -2514,7 +2579,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 70819
+    "2026-12-22": 70819,
+    "2026-12-23": 70844
    },
    "trend": null
   },
@@ -2548,7 +2614,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 69494
+    "2026-12-22": 69494,
+    "2026-12-23": 69516
    },
    "trend": null
   },
@@ -2575,7 +2642,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 68667
+    "2026-12-22": 68667,
+    "2026-12-23": 68771
    },
    "trend": null
   },
@@ -2607,7 +2675,8 @@ window.TOPREPO={
     "Agent"
    ],
    "history": {
-    "2026-12-22": 67701
+    "2026-12-22": 67701,
+    "2026-12-23": 67844
    },
    "trend": null
   },
@@ -2629,7 +2698,8 @@ window.TOPREPO={
     "Agent"
    ],
    "history": {
-    "2026-12-22": 62126
+    "2026-12-22": 62126,
+    "2026-12-23": 62147
    },
    "trend": null
   },
@@ -2651,7 +2721,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 58026
+    "2026-12-22": 58026,
+    "2026-12-23": 58074
    },
    "trend": null
   },
@@ -2683,7 +2754,8 @@ window.TOPREPO={
     "Agent"
    ],
    "history": {
-    "2026-12-22": 56166
+    "2026-12-22": 56166,
+    "2026-12-23": 56208
    },
    "trend": null
   },
@@ -2716,7 +2788,42 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 54696
+    "2026-12-22": 54696,
+    "2026-12-23": 54718
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOQ536sA",
+   "name": "sickn33/agentic-awesome-skills",
+   "desc": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "topics": [
+    "agentic-skills",
+    "ai-agents",
+    "antigravity",
+    "claude-code",
+    "mcp",
+    "ai-workflows",
+    "codex-cli",
+    "developer-tools",
+    "gemini-cli",
+    "skill-library",
+    "agent-skills",
+    "ai-agent-skills",
+    "antigravity-skills",
+    "claude-code-skills",
+    "codex-skills"
+   ],
+   "lang": "Python",
+   "country": "Ý",
+   "cats": [
+    "AI",
+    "Agent",
+    "MCP"
+   ],
+   "history": {
+    "2026-12-22": 53827,
+    "2026-12-23": 54187
    },
    "trend": null
   },
@@ -2748,7 +2855,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 507165
+    "2026-12-22": 507165,
+    "2026-12-23": 507822
    },
    "trend": null
   },
@@ -2779,7 +2887,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 214931
+    "2026-12-22": 214931,
+    "2026-12-23": 214990
    },
    "trend": null
   },
@@ -2812,7 +2921,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 163511
+    "2026-12-22": 163511,
+    "2026-12-23": 163553
    },
    "trend": null
   },
@@ -2844,7 +2954,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 163109
+    "2026-12-22": 163109,
+    "2026-12-23": 163232
    },
    "trend": null
   },
@@ -2878,7 +2989,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 161702
+    "2026-12-22": 161702,
+    "2026-12-23": 161759
    },
    "trend": null
   },
@@ -2908,7 +3020,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 159942
+    "2026-12-22": 159942,
+    "2026-12-23": 159947
    },
    "trend": null
   },
@@ -2942,7 +3055,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 122838
+    "2026-12-22": 122838,
+    "2026-12-23": 122971
    },
    "trend": null
   },
@@ -2974,7 +3088,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 110216
+    "2026-12-22": 110216,
+    "2026-12-23": 110267
    },
    "trend": null
   },
@@ -3005,7 +3120,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 109055
+    "2026-12-22": 109055,
+    "2026-12-23": 109592
    },
    "trend": null
   },
@@ -3024,7 +3140,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 99470
+    "2026-12-22": 99470,
+    "2026-12-23": 99495
    },
    "trend": null
   },
@@ -3054,7 +3171,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 95989
+    "2026-12-22": 95989,
+    "2026-12-23": 96036
    },
    "trend": null
   },
@@ -3087,7 +3205,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 89980
+    "2026-12-22": 89980,
+    "2026-12-23": 90101
    },
    "trend": null
   },
@@ -3113,7 +3232,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 86833
+    "2026-12-22": 86833,
+    "2026-12-23": 86855
    },
    "trend": null
   },
@@ -3147,7 +3267,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 82443
+    "2026-12-22": 82443,
+    "2026-12-23": 82471
    },
    "trend": null
   },
@@ -3179,7 +3300,43 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 81997
+    "2026-12-22": 81997,
+    "2026-12-23": 82015
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOQ3GISg",
+   "name": "ZhuLinsen/daily_stock_analysis",
+   "desc": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+   "topics": [
+    "aigc",
+    "llm",
+    "quant",
+    "quantitative-trading",
+    "a-stock",
+    "ai-agent",
+    "quantitative-finance",
+    "desktop-app",
+    "electron",
+    "equity-research",
+    "hk-stock",
+    "mcp",
+    "stock-analysis",
+    "taiwan-stock",
+    "us-stock"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "Agent",
+    "LLM",
+    "MCP"
+   ],
+   "history": {
+    "2026-12-22": 78423,
+    "2026-12-23": 78542
    },
    "trend": null
   },
@@ -3200,7 +3357,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 66797
+    "2026-12-22": 66797,
+    "2026-12-23": 66827
    },
    "trend": null
   },
@@ -3233,7 +3391,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 64624
+    "2026-12-22": 64624,
+    "2026-12-23": 64658
    },
    "trend": null
   },
@@ -3257,7 +3416,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 64056
+    "2026-12-22": 64056,
+    "2026-12-23": 64082
    },
    "trend": null
   },
@@ -3290,7 +3450,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 61927
+    "2026-12-22": 61927,
+    "2026-12-23": 61957
    },
    "trend": null
   },
@@ -3314,7 +3475,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 61074
+    "2026-12-22": 61074,
+    "2026-12-23": 61086
    },
    "trend": null
   },
@@ -3348,7 +3510,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 51067
+    "2026-12-22": 51067,
+    "2026-12-23": 51088
    },
    "trend": null
   },
@@ -3382,7 +3545,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 50928
+    "2026-12-22": 50928,
+    "2026-12-23": 50933
    },
    "trend": null
   },
@@ -3401,7 +3565,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 50390
+    "2026-12-22": 50390,
+    "2026-12-23": 50436
    },
    "trend": null
   },
@@ -3432,7 +3597,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 50257
+    "2026-12-22": 50257,
+    "2026-12-23": 50277
    },
    "trend": null
   },
@@ -3465,7 +3631,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 49132
+    "2026-12-22": 49132,
+    "2026-12-23": 49731
    },
    "trend": null
   },
@@ -3499,7 +3666,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 48856
+    "2026-12-22": 48856,
+    "2026-12-23": 48857
    },
    "trend": null
   },
@@ -3529,7 +3697,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 191018
+    "2026-12-22": 191018,
+    "2026-12-23": 191083
    },
    "trend": null
   },
@@ -3561,7 +3730,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 170125
+    "2026-12-22": 170125,
+    "2026-12-23": 170163
    },
    "trend": null
   },
@@ -3594,7 +3764,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 150240
+    "2026-12-22": 150240,
+    "2026-12-23": 150336
    },
    "trend": null
   },
@@ -3621,7 +3792,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 128151
+    "2026-12-22": 128151,
+    "2026-12-23": 128251
    },
    "trend": null
   },
@@ -3643,7 +3815,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 127027
+    "2026-12-22": 127027,
+    "2026-12-23": 127072
    },
    "trend": null
   },
@@ -3674,7 +3847,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 99322
+    "2026-12-22": 99322,
+    "2026-12-23": 99356
    },
    "trend": null
   },
@@ -3704,7 +3878,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 90704
+    "2026-12-22": 90704,
+    "2026-12-23": 90797
    },
    "trend": null
   },
@@ -3725,7 +3900,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 90598
+    "2026-12-22": 90598,
+    "2026-12-23": 90673
    },
    "trend": null
   },
@@ -3757,7 +3933,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 84916
+    "2026-12-22": 84916,
+    "2026-12-23": 84957
    },
    "trend": null
   },
@@ -3787,7 +3964,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 83378
+    "2026-12-22": 83378,
+    "2026-12-23": 83562
    },
    "trend": null
   },
@@ -3815,7 +3993,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 81909
+    "2026-12-22": 81909,
+    "2026-12-23": 81925
    },
    "trend": null
   },
@@ -3847,14 +4026,15 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 76669
+    "2026-12-22": 76669,
+    "2026-12-23": 76673
    },
    "trend": null
   },
   {
    "id": "R_kgDOVWlZiw",
    "name": "ccch1mneyyy/dsh-Go",
-   "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+   "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
    "topics": [
     "ai-agent",
     "android",
@@ -3876,7 +4056,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 69475
+    "2026-12-22": 69475,
+    "2026-12-23": 70321
    },
    "trend": null
   },
@@ -3909,7 +4090,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 65501
+    "2026-12-22": 65501,
+    "2026-12-23": 65536
    },
    "trend": null
   },
@@ -3929,7 +4111,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 148848
+    "2026-12-22": 148848,
+    "2026-12-23": 148916
    },
    "trend": null
   },
@@ -3958,7 +4141,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 94819
+    "2026-12-22": 94819,
+    "2026-12-23": 94847
    },
    "trend": null
   },
@@ -3989,7 +4173,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 58561
+    "2026-12-22": 58561,
+    "2026-12-23": 58556
    },
    "trend": null
   },
@@ -4016,7 +4201,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 53350
+    "2026-12-22": 53350,
+    "2026-12-23": 53363
    },
    "trend": null
   },
@@ -4048,7 +4234,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 46926
+    "2026-12-22": 46926,
+    "2026-12-23": 46931
    },
    "trend": null
   },
@@ -4081,7 +4268,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 46630
+    "2026-12-22": 46630,
+    "2026-12-23": 46661
    },
    "trend": null
   },
@@ -4105,7 +4293,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 42487
+    "2026-12-22": 42487,
+    "2026-12-23": 42496
    },
    "trend": null
   },
@@ -4135,7 +4324,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 41415
+    "2026-12-22": 41415,
+    "2026-12-23": 41417
    },
    "trend": null
   },
@@ -4163,7 +4353,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 41262
+    "2026-12-22": 41262,
+    "2026-12-23": 41279
    },
    "trend": null
   },
@@ -4194,7 +4385,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 40699
+    "2026-12-22": 40699,
+    "2026-12-23": 40725
    },
    "trend": null
   },
@@ -4227,7 +4419,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 39824
+    "2026-12-22": 39824,
+    "2026-12-23": 39843
    },
    "trend": null
   },
@@ -4260,7 +4453,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 39713
+    "2026-12-22": 39713,
+    "2026-12-23": 39714
    },
    "trend": null
   },
@@ -4293,7 +4487,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 38513
+    "2026-12-22": 38513,
+    "2026-12-23": 38517
    },
    "trend": null
   },
@@ -4317,7 +4512,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 37174
+    "2026-12-22": 37174,
+    "2026-12-23": 37181
    },
    "trend": null
   },
@@ -4337,7 +4533,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 35413
+    "2026-12-22": 35413,
+    "2026-12-23": 35417
    },
    "trend": null
   },
@@ -4369,7 +4566,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 33889
+    "2026-12-22": 33889,
+    "2026-12-23": 33897
    },
    "trend": null
   },
@@ -4389,7 +4587,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 33745
+    "2026-12-22": 33745,
+    "2026-12-23": 33790
    },
    "trend": null
   },
@@ -4422,7 +4621,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 33205
+    "2026-12-22": 33205,
+    "2026-12-23": 33209
    },
    "trend": null
   },
@@ -4455,7 +4655,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 30814
+    "2026-12-22": 30814,
+    "2026-12-23": 30820
    },
    "trend": null
   },
@@ -4488,7 +4689,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 30748
+    "2026-12-22": 30748,
+    "2026-12-23": 30750
    },
    "trend": null
   },
@@ -4516,7 +4718,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 30220
+    "2026-12-22": 30220,
+    "2026-12-23": 30221
    },
    "trend": null
   },
@@ -4548,7 +4751,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 28717
+    "2026-12-22": 28717,
+    "2026-12-23": 28742
    },
    "trend": null
   },
@@ -4581,7 +4785,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 28025
+    "2026-12-22": 28025,
+    "2026-12-23": 28031
    },
    "trend": null
   },
@@ -4600,7 +4805,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 80838
+    "2026-12-22": 80838,
+    "2026-12-23": 80971
    },
    "trend": null
   },
@@ -4632,7 +4838,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 70117
+    "2026-12-22": 70117,
+    "2026-12-23": 70179
    },
    "trend": null
   },
@@ -4654,7 +4861,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 47633
+    "2026-12-22": 47633,
+    "2026-12-23": 47643
    },
    "trend": null
   },
@@ -4680,7 +4888,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 47408
+    "2026-12-22": 47408,
+    "2026-12-23": 47437
    },
    "trend": null
   },
@@ -4707,7 +4916,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 41550
+    "2026-12-22": 41550,
+    "2026-12-23": 41561
    },
    "trend": null
   },
@@ -4738,7 +4948,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 40335
+    "2026-12-22": 40335,
+    "2026-12-23": 40337
    },
    "trend": null
   },
@@ -4762,7 +4973,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 38719
+    "2026-12-22": 38719,
+    "2026-12-23": 38728
    },
    "trend": null
   },
@@ -4795,7 +5007,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 33364
+    "2026-12-22": 33364,
+    "2026-12-23": 33412
    },
    "trend": null
   },
@@ -4821,7 +5034,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 30473
+    "2026-12-22": 30473,
+    "2026-12-23": 30482
    },
    "trend": null
   },
@@ -4853,7 +5067,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 29536
+    "2026-12-22": 29536,
+    "2026-12-23": 29536
    },
    "trend": null
   },
@@ -4876,7 +5091,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 28102
+    "2026-12-22": 28102,
+    "2026-12-23": 28103
    },
    "trend": null
   },
@@ -4900,7 +5116,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 26428
+    "2026-12-22": 26428,
+    "2026-12-23": 26434
    },
    "trend": null
   },
@@ -4924,7 +5141,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 22804
+    "2026-12-22": 22804,
+    "2026-12-23": 22813
    },
    "trend": null
   },
@@ -4946,7 +5164,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 22775
+    "2026-12-22": 22775,
+    "2026-12-23": 22779
    },
    "trend": null
   },
@@ -4977,7 +5196,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 22739
+    "2026-12-22": 22739,
+    "2026-12-23": 22763
    },
    "trend": null
   },
@@ -5001,7 +5221,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 21656
+    "2026-12-22": 21656,
+    "2026-12-23": 21658
    },
    "trend": null
   },
@@ -5027,7 +5248,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 21526
+    "2026-12-22": 21526,
+    "2026-12-23": 21524
    },
    "trend": null
   },
@@ -5060,7 +5282,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 20472
+    "2026-12-22": 20472,
+    "2026-12-23": 20498
    },
    "trend": null
   },
@@ -5082,7 +5305,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 20204
+    "2026-12-22": 20204,
+    "2026-12-23": 20227
    },
    "trend": null
   },
@@ -5114,7 +5338,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 19120
+    "2026-12-22": 19120,
+    "2026-12-23": 19119
    },
    "trend": null
   },
@@ -5148,7 +5373,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 18463
+    "2026-12-22": 18463,
+    "2026-12-23": 18514
    },
    "trend": null
   },
@@ -5175,7 +5401,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 18235
+    "2026-12-22": 18235,
+    "2026-12-23": 18233
    },
    "trend": null
   },
@@ -5198,7 +5425,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 18062
+    "2026-12-22": 18062,
+    "2026-12-23": 18067
    },
    "trend": null
   },
@@ -5229,7 +5457,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 17393
+    "2026-12-22": 17393,
+    "2026-12-23": 17401
    },
    "trend": null
   },
@@ -5260,7 +5489,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 17106
+    "2026-12-22": 17106,
+    "2026-12-23": 17108
    },
    "trend": null
   },
@@ -5291,7 +5521,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 16976
+    "2026-12-22": 16976,
+    "2026-12-23": 16977
    },
    "trend": null
   },
@@ -5317,7 +5548,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 16952
+    "2026-12-22": 16952,
+    "2026-12-23": 16953
    },
    "trend": null
   },
@@ -5341,7 +5573,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 16577
+    "2026-12-22": 16577,
+    "2026-12-23": 16576
    },
    "trend": null
   },
@@ -5373,7 +5606,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 16452
+    "2026-12-22": 16452,
+    "2026-12-23": 16452
    },
    "trend": null
   },
@@ -5396,7 +5630,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 15974
+    "2026-12-22": 15974,
+    "2026-12-23": 15987
    },
    "trend": null
   },
@@ -5417,7 +5652,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 15481
+    "2026-12-22": 15481,
+    "2026-12-23": 15481
    },
    "trend": null
   },
@@ -5443,7 +5679,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 13613
+    "2026-12-22": 13613,
+    "2026-12-23": 13615
    },
    "trend": null
   },
@@ -5467,7 +5704,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 12308
+    "2026-12-22": 12308,
+    "2026-12-23": 12308
    },
    "trend": null
   },
@@ -5498,7 +5736,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 11779
+    "2026-12-22": 11779,
+    "2026-12-23": 11779
    },
    "trend": null
   },
@@ -5527,7 +5766,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 11718
+    "2026-12-22": 11718,
+    "2026-12-23": 11724
    },
    "trend": null
   },
@@ -5549,7 +5789,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 11282
+    "2026-12-22": 11282,
+    "2026-12-23": 11284
    },
    "trend": null
   },
@@ -5580,7 +5821,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 10895
+    "2026-12-22": 10895,
+    "2026-12-23": 10898
    },
    "trend": null
   },
@@ -5612,7 +5854,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 10482
+    "2026-12-22": 10482,
+    "2026-12-23": 10482
    },
    "trend": null
   },
@@ -5644,7 +5887,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 10301
+    "2026-12-22": 10301,
+    "2026-12-23": 10301
    },
    "trend": null
   },
@@ -5672,7 +5916,41 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 9880
+    "2026-12-22": 9880,
+    "2026-12-23": 9882
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOR-gPKw",
+   "name": "debpalash/VoiceStudio",
+   "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+   "topics": [
+    "tts",
+    "voice-cloning",
+    "voice-generation",
+    "voice-ai",
+    "ai",
+    "cuda",
+    "mlx",
+    "huggingface",
+    "transcription",
+    "translate",
+    "workflow",
+    "omnivoice-studio",
+    "dubbing",
+    "audiobook",
+    "elevenlabs-alternative"
+   ],
+   "lang": "Python",
+   "country": "Ấn Độ",
+   "cats": [
+    "AI",
+    "Giọng nói"
+   ],
+   "history": {
+    "2026-12-22": 133716,
+    "2026-12-23": 134135
    },
    "trend": null
   },
@@ -5704,7 +5982,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 90320
+    "2026-12-22": 90320,
+    "2026-12-23": 90442
    },
    "trend": null
   },
@@ -5726,7 +6005,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 65277
+    "2026-12-22": 65277,
+    "2026-12-23": 65330
    },
    "trend": null
   },
@@ -5756,7 +6036,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 44436
+    "2026-12-22": 44436,
+    "2026-12-23": 44453
    },
    "trend": null
   },
@@ -5789,7 +6070,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 31815
+    "2026-12-22": 31815,
+    "2026-12-23": 32071
    },
    "trend": null
   },
@@ -5812,7 +6094,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 25630
+    "2026-12-22": 25630,
+    "2026-12-23": 25634
    },
    "trend": null
   },
@@ -5843,7 +6126,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 24850
+    "2026-12-22": 24850,
+    "2026-12-23": 24864
    },
    "trend": null
   },
@@ -5866,7 +6150,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 20174
+    "2026-12-22": 20174,
+    "2026-12-23": 20182
    },
    "trend": null
   },
@@ -5898,7 +6183,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 17795
+    "2026-12-22": 17795,
+    "2026-12-23": 17798
    },
    "trend": null
   },
@@ -5929,7 +6215,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 16787
+    "2026-12-22": 16787,
+    "2026-12-23": 16801
    },
    "trend": null
   },
@@ -5960,7 +6247,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 13570
+    "2026-12-22": 13570,
+    "2026-12-23": 13573
    },
    "trend": null
   },
@@ -5985,7 +6273,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 12901
+    "2026-12-22": 12901,
+    "2026-12-23": 12907
    },
    "trend": null
   },
@@ -6016,7 +6305,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 10037
+    "2026-12-22": 10037,
+    "2026-12-23": 10037
    },
    "trend": null
   },
@@ -6041,7 +6331,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 8490
+    "2026-12-22": 8490,
+    "2026-12-23": 8494
    },
    "trend": null
   },
@@ -6075,7 +6366,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 8317
+    "2026-12-22": 8317,
+    "2026-12-23": 8323
    },
    "trend": null
   },
@@ -6096,7 +6388,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 7129
+    "2026-12-22": 7129,
+    "2026-12-23": 7131
    },
    "trend": null
   },
@@ -6127,7 +6420,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 6497
+    "2026-12-22": 6497,
+    "2026-12-23": 6499
    },
    "trend": null
   },
@@ -6159,7 +6453,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 6495
+    "2026-12-22": 6495,
+    "2026-12-23": 6496
    },
    "trend": null
   },
@@ -6192,7 +6487,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 6443
+    "2026-12-22": 6443,
+    "2026-12-23": 6448
    },
    "trend": null
   },
@@ -6223,7 +6519,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 6357
+    "2026-12-22": 6357,
+    "2026-12-23": 6356
    },
    "trend": null
   },
@@ -6254,7 +6551,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 6275
+    "2026-12-22": 6275,
+    "2026-12-23": 6276
    },
    "trend": null
   },
@@ -6287,7 +6585,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 6027
+    "2026-12-22": 6027,
+    "2026-12-23": 6033
    },
    "trend": null
   },
@@ -6318,7 +6617,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 5821
+    "2026-12-22": 5821,
+    "2026-12-23": 5825
    },
    "trend": null
   },
@@ -6352,7 +6652,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 5761
+    "2026-12-22": 5761,
+    "2026-12-23": 5777
    },
    "trend": null
   },
@@ -6387,7 +6688,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 5396
+    "2026-12-22": 5396,
+    "2026-12-23": 5396
    },
    "trend": null
   },
@@ -6419,7 +6721,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 4955
+    "2026-12-22": 4955,
+    "2026-12-23": 4962
    },
    "trend": null
   },
@@ -6449,7 +6752,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 4818
+    "2026-12-22": 4818,
+    "2026-12-23": 4818
    },
    "trend": null
   },
@@ -6474,7 +6778,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 4648
+    "2026-12-22": 4648,
+    "2026-12-23": 4648
    },
    "trend": null
   },
@@ -6502,7 +6807,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 4480
+    "2026-12-22": 4480,
+    "2026-12-23": 4482
    },
    "trend": null
   },
@@ -6532,7 +6838,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 4386
+    "2026-12-22": 4386,
+    "2026-12-23": 4386
    },
    "trend": null
   },
@@ -6563,7 +6870,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 4215
+    "2026-12-22": 4215,
+    "2026-12-23": 4218
    },
    "trend": null
   },
@@ -6583,7 +6891,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 4069
+    "2026-12-22": 4069,
+    "2026-12-23": 4068
    },
    "trend": null
   },
@@ -6607,7 +6916,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 3954
+    "2026-12-22": 3954,
+    "2026-12-23": 3967
    },
    "trend": null
   },
@@ -6637,7 +6947,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 3423
+    "2026-12-22": 3423,
+    "2026-12-23": 3425
    },
    "trend": null
   },
@@ -6669,7 +6980,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 3336
+    "2026-12-22": 3336,
+    "2026-12-23": 3336
    },
    "trend": null
   },
@@ -6689,7 +7001,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 3226
+    "2026-12-22": 3226,
+    "2026-12-23": 3227
    },
    "trend": null
   },
@@ -6722,7 +7035,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 3120
+    "2026-12-22": 3120,
+    "2026-12-23": 3126
    },
    "trend": null
   },
@@ -6753,7 +7067,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 2883
+    "2026-12-22": 2883,
+    "2026-12-23": 2883
    },
    "trend": null
   },
@@ -6775,7 +7090,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 56349
+    "2026-12-22": 56349,
+    "2026-12-23": 56373
    },
    "trend": null
   },
@@ -6799,7 +7115,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 27693
+    "2026-12-22": 27693,
+    "2026-12-23": 27714
    },
    "trend": null
   },
@@ -6820,7 +7137,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 27044
+    "2026-12-22": 27044,
+    "2026-12-23": 27063
    },
    "trend": null
   },
@@ -6852,7 +7170,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 21366
+    "2026-12-22": 21366,
+    "2026-12-23": 21370
    },
    "trend": null
   },
@@ -6883,7 +7202,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 15335
+    "2026-12-22": 15335,
+    "2026-12-23": 15335
    },
    "trend": null
   },
@@ -6916,7 +7236,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 13914
+    "2026-12-22": 13914,
+    "2026-12-23": 13915
    },
    "trend": null
   },
@@ -6947,35 +7268,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 11992
-   },
-   "trend": null
-  },
-  {
-   "id": "R_kgDONfvYSg",
-   "name": "QuentinFuxa/WhisperLiveKit",
-   "desc": "Real-time, local speech-to-text with streaming ASR, speaker diarization, translation, and OpenAI/Deepgram-compatible APIs.",
-   "topics": [
-    "python",
-    "real-time",
-    "speaker-diarization",
-    "speech-recognition",
-    "speech-to-text",
-    "streaming",
-    "translation",
-    "websocket",
-    "whisper",
-    "automatic-speech-recognition",
-    "fastapi",
-    "pytorch"
-   ],
-   "lang": "Python",
-   "country": "Pháp",
-   "cats": [
-    "Giọng nói"
-   ],
-   "history": {
-    "2026-12-22": 11482
+    "2026-12-22": 11992,
+    "2026-12-23": 11994
    },
    "trend": null
   },
@@ -7007,7 +7301,37 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 11445
+    "2026-12-22": 11445,
+    "2026-12-23": 11551
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDONfvYSg",
+   "name": "QuentinFuxa/WhisperLiveKit",
+   "desc": "Real-time, local speech-to-text with streaming ASR, speaker diarization, translation, and OpenAI/Deepgram-compatible APIs.",
+   "topics": [
+    "python",
+    "real-time",
+    "speaker-diarization",
+    "speech-recognition",
+    "speech-to-text",
+    "streaming",
+    "translation",
+    "websocket",
+    "whisper",
+    "automatic-speech-recognition",
+    "fastapi",
+    "pytorch"
+   ],
+   "lang": "Python",
+   "country": "Pháp",
+   "cats": [
+    "Giọng nói"
+   ],
+   "history": {
+    "2026-12-22": 11482,
+    "2026-12-23": 11484
    },
    "trend": null
   },
@@ -7039,7 +7363,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 9978
+    "2026-12-22": 9978,
+    "2026-12-23": 9981
    },
    "trend": null
   },
@@ -7059,7 +7384,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 9007
+    "2026-12-22": 9007,
+    "2026-12-23": 9007
    },
    "trend": null
   },
@@ -7079,7 +7405,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 6813
+    "2026-12-22": 6813,
+    "2026-12-23": 6813
    },
    "trend": null
   },
@@ -7113,7 +7440,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 6729
+    "2026-12-22": 6729,
+    "2026-12-23": 6729
    },
    "trend": null
   },
@@ -7142,7 +7470,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 6320
+    "2026-12-22": 6320,
+    "2026-12-23": 6320
    },
    "trend": null
   },
@@ -7167,7 +7496,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 5260
+    "2026-12-22": 5260,
+    "2026-12-23": 5260
    },
    "trend": null
   },
@@ -7196,7 +7526,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 5035
+    "2026-12-22": 5035,
+    "2026-12-23": 5035
    },
    "trend": null
   },
@@ -7225,7 +7556,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 4824
+    "2026-12-22": 4824,
+    "2026-12-23": 4837
    },
    "trend": null
   },
@@ -7244,7 +7576,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 4357
+    "2026-12-22": 4357,
+    "2026-12-23": 4357
    },
    "trend": null
   },
@@ -7267,7 +7600,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 3376
+    "2026-12-22": 3376,
+    "2026-12-23": 3376
    },
    "trend": null
   },
@@ -7296,7 +7630,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 3151
+    "2026-12-22": 3151,
+    "2026-12-23": 3151
    },
    "trend": null
   },
@@ -7328,7 +7663,42 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 3122
+    "2026-12-22": 3122,
+    "2026-12-23": 3123
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOV-7Jcg",
+   "name": "codeWithNitish01/OpenUltron",
+   "desc": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
+   "topics": [
+    "ai-assistant",
+    "jarvis",
+    "llm",
+    "local-first",
+    "nemotron",
+    "ollama",
+    "openjarvis",
+    "openrouter",
+    "privacy",
+    "python",
+    "react",
+    "speech-recognition",
+    "ultron",
+    "voice-assistant",
+    "wake-word"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "Giọng nói",
+    "LLM"
+   ],
+   "history": {
+    "2026-12-22": 2807,
+    "2026-12-23": 3071
    },
    "trend": null
   },
@@ -7359,7 +7729,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 2871
+    "2026-12-22": 2871,
+    "2026-12-23": 2871
    },
    "trend": null
   },
@@ -7390,40 +7761,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 2868
-   },
-   "trend": null
-  },
-  {
-   "id": "R_kgDOV-7Jcg",
-   "name": "codeWithNitish01/OpenUltron",
-   "desc": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.",
-   "topics": [
-    "ai-assistant",
-    "jarvis",
-    "llm",
-    "local-first",
-    "nemotron",
-    "ollama",
-    "openjarvis",
-    "openrouter",
-    "privacy",
-    "python",
-    "react",
-    "speech-recognition",
-    "ultron",
-    "voice-assistant",
-    "wake-word"
-   ],
-   "lang": "Python",
-   "country": "Chưa rõ",
-   "cats": [
-    "AI",
-    "Giọng nói",
-    "LLM"
-   ],
-   "history": {
-    "2026-12-22": 2807
+    "2026-12-22": 2868,
+    "2026-12-23": 2868
    },
    "trend": null
   },
@@ -7446,7 +7785,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 2360
+    "2026-12-22": 2360,
+    "2026-12-23": 2360
    },
    "trend": null
   },
@@ -7477,7 +7817,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 2336
+    "2026-12-22": 2336,
+    "2026-12-23": 2343
    },
    "trend": null
   },
@@ -7500,7 +7841,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 1923
+    "2026-12-22": 1923,
+    "2026-12-23": 1923
    },
    "trend": null
   },
@@ -7531,7 +7873,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 1918
+    "2026-12-22": 1918,
+    "2026-12-23": 1917
    },
    "trend": null
   },
@@ -7557,7 +7900,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 1806
+    "2026-12-22": 1806,
+    "2026-12-23": 1806
    },
    "trend": null
   },
@@ -7589,7 +7933,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 1747
+    "2026-12-22": 1747,
+    "2026-12-23": 1748
    },
    "trend": null
   },
@@ -7620,7 +7965,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 1740
+    "2026-12-22": 1740,
+    "2026-12-23": 1740
    },
    "trend": null
   },
@@ -7652,7 +7998,8 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 1700
+    "2026-12-22": 1700,
+    "2026-12-23": 1700
    },
    "trend": null
   },
@@ -7684,7 +8031,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 1642
+    "2026-12-22": 1642,
+    "2026-12-23": 1642
    },
    "trend": null
   },
@@ -7703,7 +8051,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 46106
+    "2026-12-22": 46106,
+    "2026-12-23": 46109
    },
    "trend": null
   },
@@ -7734,7 +8083,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 16411
+    "2026-12-22": 16411,
+    "2026-12-23": 16414
    },
    "trend": null
   },
@@ -7753,7 +8103,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 16019
+    "2026-12-22": 16019,
+    "2026-12-23": 16019
    },
    "trend": null
   },
@@ -7783,7 +8134,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 15861
+    "2026-12-22": 15861,
+    "2026-12-23": 15886
    },
    "trend": null
   },
@@ -7806,7 +8158,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 14913
+    "2026-12-22": 14913,
+    "2026-12-23": 14916
    },
    "trend": null
   },
@@ -7825,7 +8178,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 12715
+    "2026-12-22": 12715,
+    "2026-12-23": 12715
    },
    "trend": null
   },
@@ -7846,7 +8200,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 12527
+    "2026-12-22": 12527,
+    "2026-12-23": 12527
    },
    "trend": null
   },
@@ -7871,7 +8226,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 11192
+    "2026-12-22": 11192,
+    "2026-12-23": 11195
    },
    "trend": null
   },
@@ -7892,7 +8248,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 7423
+    "2026-12-22": 7423,
+    "2026-12-23": 7423
    },
    "trend": null
   },
@@ -7919,7 +8276,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 6792
+    "2026-12-22": 6792,
+    "2026-12-23": 6798
    },
    "trend": null
   },
@@ -7950,7 +8308,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 4889
+    "2026-12-22": 4889,
+    "2026-12-23": 4888
    },
    "trend": null
   },
@@ -7972,7 +8331,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 4539
+    "2026-12-22": 4539,
+    "2026-12-23": 4540
    },
    "trend": null
   },
@@ -7999,7 +8359,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 4517
+    "2026-12-22": 4517,
+    "2026-12-23": 4517
    },
    "trend": null
   },
@@ -8022,7 +8383,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 4356
+    "2026-12-22": 4356,
+    "2026-12-23": 4359
    },
    "trend": null
   },
@@ -8044,7 +8406,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 4341
+    "2026-12-22": 4341,
+    "2026-12-23": 4342
    },
    "trend": null
   },
@@ -8075,7 +8438,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 4148
+    "2026-12-22": 4148,
+    "2026-12-23": 4150
    },
    "trend": null
   },
@@ -8099,7 +8463,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 4116
+    "2026-12-22": 4116,
+    "2026-12-23": 4116
    },
    "trend": null
   },
@@ -8131,7 +8496,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 4101
+    "2026-12-22": 4101,
+    "2026-12-23": 4101
    },
    "trend": null
   },
@@ -8155,7 +8521,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 3620
+    "2026-12-22": 3620,
+    "2026-12-23": 3620
    },
    "trend": null
   },
@@ -8187,7 +8554,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 3394
+    "2026-12-22": 3394,
+    "2026-12-23": 3393
    },
    "trend": null
   },
@@ -8208,38 +8576,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 3272
-   },
-   "trend": null
-  },
-  {
-   "id": "MDEwOlJlcG9zaXRvcnkyMTUxNTQyNzY=",
-   "name": "kylecorry31/Trail-Sense",
-   "desc": "An offline multi-tool Android app for hiking, backpacking, camping, wilderness survival, foraging, and hunting.",
-   "topics": [
-    "android",
-    "barometer",
-    "altimeter",
-    "compass",
-    "gps",
-    "sensors",
-    "survival",
-    "wilderness",
-    "hiking",
-    "weather-forecasting",
-    "navigation",
-    "weather",
-    "camping",
-    "backpacking",
-    "astronomy"
-   ],
-   "lang": "Kotlin",
-   "country": "Hoa Kỳ",
-   "cats": [
-    "Map"
-   ],
-   "history": {
-    "2026-12-22": 3111
+    "2026-12-22": 3272,
+    "2026-12-23": 3273
    },
    "trend": null
   },
@@ -8270,7 +8608,40 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 3108
+    "2026-12-22": 3108,
+    "2026-12-23": 3113
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyMTUxNTQyNzY=",
+   "name": "kylecorry31/Trail-Sense",
+   "desc": "An offline multi-tool Android app for hiking, backpacking, camping, wilderness survival, foraging, and hunting.",
+   "topics": [
+    "android",
+    "barometer",
+    "altimeter",
+    "compass",
+    "gps",
+    "sensors",
+    "survival",
+    "wilderness",
+    "hiking",
+    "weather-forecasting",
+    "navigation",
+    "weather",
+    "camping",
+    "backpacking",
+    "astronomy"
+   ],
+   "lang": "Kotlin",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 3111,
+    "2026-12-23": 3112
    },
    "trend": null
   },
@@ -8296,7 +8667,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 3060
+    "2026-12-22": 3060,
+    "2026-12-23": 3060
    },
    "trend": null
   },
@@ -8316,7 +8688,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 3030
+    "2026-12-22": 3030,
+    "2026-12-23": 3030
    },
    "trend": null
   },
@@ -8340,7 +8713,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 3026
+    "2026-12-22": 3026,
+    "2026-12-23": 3026
    },
    "trend": null
   },
@@ -8365,7 +8739,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 2879
+    "2026-12-22": 2879,
+    "2026-12-23": 2879
    },
    "trend": null
   },
@@ -8394,7 +8769,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 2683
+    "2026-12-22": 2683,
+    "2026-12-23": 2683
    },
    "trend": null
   },
@@ -8413,7 +8789,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 2359
+    "2026-12-22": 2359,
+    "2026-12-23": 2359
    },
    "trend": null
   },
@@ -8434,7 +8811,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 2299
+    "2026-12-22": 2299,
+    "2026-12-23": 2299
    },
    "trend": null
   },
@@ -8465,7 +8843,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 2188
+    "2026-12-22": 2188,
+    "2026-12-23": 2188
    },
    "trend": null
   },
@@ -8486,7 +8865,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 1891
+    "2026-12-22": 1891,
+    "2026-12-23": 1891
    },
    "trend": null
   },
@@ -8512,7 +8892,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 1845
+    "2026-12-22": 1845,
+    "2026-12-23": 1845
    },
    "trend": null
   },
@@ -8533,7 +8914,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 1665
+    "2026-12-22": 1665,
+    "2026-12-23": 1665
    },
    "trend": null
   },
@@ -8556,7 +8938,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 1630
+    "2026-12-22": 1630,
+    "2026-12-23": 1630
    },
    "trend": null
   },
@@ -8576,7 +8959,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 1483
+    "2026-12-22": 1483,
+    "2026-12-23": 1483
    },
    "trend": null
   },
@@ -8599,7 +8983,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 1363
+    "2026-12-22": 1363,
+    "2026-12-23": 1363
    },
    "trend": null
   },
@@ -8621,7 +9006,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 1319
+    "2026-12-22": 1319,
+    "2026-12-23": 1319
    },
    "trend": null
   },
@@ -8652,7 +9038,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 1301
+    "2026-12-22": 1301,
+    "2026-12-23": 1302
    },
    "trend": null
   },
@@ -8682,7 +9069,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 1158
+    "2026-12-22": 1158,
+    "2026-12-23": 1159
    },
    "trend": null
   },
@@ -8711,7 +9099,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 69949
+    "2026-12-22": 69949,
+    "2026-12-23": 69992
    },
    "trend": null
   },
@@ -8737,7 +9126,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 16107
+    "2026-12-22": 16107,
+    "2026-12-23": 16108
    },
    "trend": null
   },
@@ -8768,7 +9158,8 @@ window.TOPREPO={
     "GIS"
    ],
    "history": {
-    "2026-12-22": 11984
+    "2026-12-22": 11984,
+    "2026-12-23": 11986
    },
    "trend": null
   },
@@ -8795,7 +9186,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 11086
+    "2026-12-22": 11086,
+    "2026-12-23": 11105
    },
    "trend": null
   },
@@ -8821,7 +9213,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 10588
+    "2026-12-22": 10588,
+    "2026-12-23": 10590
    },
    "trend": null
   },
@@ -8849,7 +9242,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 9390
+    "2026-12-22": 9390,
+    "2026-12-23": 9415
    },
    "trend": null
   },
@@ -8875,7 +9269,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 6255
+    "2026-12-22": 6255,
+    "2026-12-23": 6257
    },
    "trend": null
   },
@@ -8908,7 +9303,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 5949
+    "2026-12-22": 5949,
+    "2026-12-23": 5949
    },
    "trend": null
   },
@@ -8944,7 +9340,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 5422
+    "2026-12-22": 5422,
+    "2026-12-23": 5423
    },
    "trend": null
   },
@@ -8966,7 +9363,8 @@ window.TOPREPO={
     "GIS"
    ],
    "history": {
-    "2026-12-22": 4226
+    "2026-12-22": 4226,
+    "2026-12-23": 4226
    },
    "trend": null
   },
@@ -8999,7 +9397,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 4099
+    "2026-12-22": 4099,
+    "2026-12-23": 4099
    },
    "trend": null
   },
@@ -9026,7 +9425,8 @@ window.TOPREPO={
     "GIS"
    ],
    "history": {
-    "2026-12-22": 4027
+    "2026-12-22": 4027,
+    "2026-12-23": 4029
    },
    "trend": null
   },
@@ -9052,7 +9452,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 3979
+    "2026-12-22": 3979,
+    "2026-12-23": 3977
    },
    "trend": null
   },
@@ -9084,7 +9485,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 3823
+    "2026-12-22": 3823,
+    "2026-12-23": 3822
    },
    "trend": null
   },
@@ -9107,7 +9509,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 3395
+    "2026-12-22": 3395,
+    "2026-12-23": 3445
    },
    "trend": null
   },
@@ -9136,7 +9539,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 2668
+    "2026-12-22": 2668,
+    "2026-12-23": 2669
    },
    "trend": null
   },
@@ -9159,7 +9563,8 @@ window.TOPREPO={
     "GIS"
    ],
    "history": {
-    "2026-12-22": 2608
+    "2026-12-22": 2608,
+    "2026-12-23": 2608
    },
    "trend": null
   },
@@ -9191,7 +9596,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 2579
+    "2026-12-22": 2579,
+    "2026-12-23": 2579
    },
    "trend": null
   },
@@ -9224,7 +9630,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 2440
+    "2026-12-22": 2440,
+    "2026-12-23": 2440
    },
    "trend": null
   },
@@ -9247,7 +9654,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 2288
+    "2026-12-22": 2288,
+    "2026-12-23": 2289
    },
    "trend": null
   },
@@ -9277,7 +9685,8 @@ window.TOPREPO={
     "GIS"
    ],
    "history": {
-    "2026-12-22": 2252
+    "2026-12-22": 2252,
+    "2026-12-23": 2252
    },
    "trend": null
   },
@@ -9303,7 +9712,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 2251
+    "2026-12-22": 2251,
+    "2026-12-23": 2251
    },
    "trend": null
   },
@@ -9325,7 +9735,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 2250
+    "2026-12-22": 2250,
+    "2026-12-23": 2249
    },
    "trend": null
   },
@@ -9358,7 +9769,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 2090
+    "2026-12-22": 2090,
+    "2026-12-23": 2090
    },
    "trend": null
   },
@@ -9380,7 +9792,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 1977
+    "2026-12-22": 1977,
+    "2026-12-23": 1977
    },
    "trend": null
   },
@@ -9408,7 +9821,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 1938
+    "2026-12-22": 1938,
+    "2026-12-23": 1938
    },
    "trend": null
   },
@@ -9429,7 +9843,8 @@ window.TOPREPO={
     "GIS"
    ],
    "history": {
-    "2026-12-22": 1748
+    "2026-12-22": 1748,
+    "2026-12-23": 1748
    },
    "trend": null
   },
@@ -9462,7 +9877,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 1591
+    "2026-12-22": 1591,
+    "2026-12-23": 1591
    },
    "trend": null
   },
@@ -9487,7 +9903,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 1510
+    "2026-12-22": 1510,
+    "2026-12-23": 1510
    },
    "trend": null
   },
@@ -9513,7 +9930,8 @@ window.TOPREPO={
     "GIS"
    ],
    "history": {
-    "2026-12-22": 1435
+    "2026-12-22": 1435,
+    "2026-12-23": 1435
    },
    "trend": null
   },
@@ -9537,7 +9955,8 @@ window.TOPREPO={
     "GIS"
    ],
    "history": {
-    "2026-12-22": 1402
+    "2026-12-22": 1402,
+    "2026-12-23": 1403
    },
    "trend": null
   },
@@ -9566,7 +9985,8 @@ window.TOPREPO={
     "GIS"
    ],
    "history": {
-    "2026-12-22": 1280
+    "2026-12-22": 1280,
+    "2026-12-23": 1280
    },
    "trend": null
   },
@@ -9595,7 +10015,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 1271
+    "2026-12-22": 1271,
+    "2026-12-23": 1271
    },
    "trend": null
   },
@@ -9625,7 +10046,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 1263
+    "2026-12-22": 1263,
+    "2026-12-23": 1264
    },
    "trend": null
   },
@@ -9657,7 +10079,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 3553
+    "2026-12-22": 3553,
+    "2026-12-23": 3556
    },
    "trend": null
   },
@@ -9679,7 +10102,8 @@ window.TOPREPO={
     "GeoAI"
    ],
    "history": {
-    "2026-12-22": 334
+    "2026-12-22": 334,
+    "2026-12-23": 335
    },
    "trend": null
   },
@@ -9705,7 +10129,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 203
+    "2026-12-22": 203,
+    "2026-12-23": 203
    },
    "trend": null
   },
@@ -9730,7 +10155,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 136
+    "2026-12-22": 136,
+    "2026-12-23": 136
    },
    "trend": null
   },
@@ -9756,7 +10182,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 107
+    "2026-12-22": 107,
+    "2026-12-23": 107
    },
    "trend": null
   },
@@ -9792,7 +10219,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 79
+    "2026-12-22": 79,
+    "2026-12-23": 79
    },
    "trend": null
   },
@@ -9812,7 +10240,8 @@ window.TOPREPO={
     "GeoAI"
    ],
    "history": {
-    "2026-12-22": 75
+    "2026-12-22": 75,
+    "2026-12-23": 75
    },
    "trend": null
   },
@@ -9842,7 +10271,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 73
+    "2026-12-22": 73,
+    "2026-12-23": 73
    },
    "trend": null
   },
@@ -9871,7 +10301,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 70
+    "2026-12-22": 70,
+    "2026-12-23": 70
    },
    "trend": null
   },
@@ -9890,7 +10321,8 @@ window.TOPREPO={
     "GeoAI"
    ],
    "history": {
-    "2026-12-22": 66
+    "2026-12-22": 66,
+    "2026-12-23": 65
    },
    "trend": null
   },
@@ -9924,7 +10356,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 52
+    "2026-12-22": 52,
+    "2026-12-23": 52
    },
    "trend": null
   },
@@ -9952,7 +10385,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 978
+    "2026-12-22": 978,
+    "2026-12-23": 978
    },
    "trend": null
   },
@@ -9980,7 +10414,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 831
+    "2026-12-22": 831,
+    "2026-12-23": 831
    },
    "trend": null
   },
@@ -10003,7 +10438,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 779
+    "2026-12-22": 779,
+    "2026-12-23": 779
    },
    "trend": null
   },
@@ -10021,7 +10457,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 439
+    "2026-12-22": 439,
+    "2026-12-23": 439
    },
    "trend": null
   },
@@ -10041,7 +10478,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 414
+    "2026-12-22": 414,
+    "2026-12-23": 414
    },
    "trend": null
   },
@@ -10066,7 +10504,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 334
+    "2026-12-22": 334,
+    "2026-12-23": 334
    },
    "trend": null
   },
@@ -10094,7 +10533,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 299
+    "2026-12-22": 299,
+    "2026-12-23": 299
    },
    "trend": null
   },
@@ -10123,7 +10563,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 297
+    "2026-12-22": 297,
+    "2026-12-23": 297
    },
    "trend": null
   },
@@ -10143,7 +10584,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 294
+    "2026-12-22": 294,
+    "2026-12-23": 294
    },
    "trend": null
   },
@@ -10165,7 +10607,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 234
+    "2026-12-22": 234,
+    "2026-12-23": 234
    },
    "trend": null
   },
@@ -10196,7 +10639,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 210
+    "2026-12-22": 210,
+    "2026-12-23": 210
    },
    "trend": null
   },
@@ -10219,7 +10663,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 198
+    "2026-12-22": 198,
+    "2026-12-23": 198
    },
    "trend": null
   },
@@ -10242,7 +10687,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 174
+    "2026-12-22": 174,
+    "2026-12-23": 174
    },
    "trend": null
   },
@@ -10269,7 +10715,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 163
+    "2026-12-22": 163,
+    "2026-12-23": 163
    },
    "trend": null
   },
@@ -10297,7 +10744,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 154
+    "2026-12-22": 154,
+    "2026-12-23": 155
    },
    "trend": null
   },
@@ -10320,7 +10768,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 134
+    "2026-12-22": 134,
+    "2026-12-23": 134
    },
    "trend": null
   },
@@ -10340,7 +10789,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 118
+    "2026-12-22": 118,
+    "2026-12-23": 118
    },
    "trend": null
   },
@@ -10371,7 +10821,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 118
+    "2026-12-22": 118,
+    "2026-12-23": 118
    },
    "trend": null
   },
@@ -10402,7 +10853,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 117
+    "2026-12-22": 117,
+    "2026-12-23": 117
    },
    "trend": null
   },
@@ -10434,7 +10886,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 100
+    "2026-12-22": 100,
+    "2026-12-23": 100
    },
    "trend": null
   },
@@ -10457,7 +10910,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 97
+    "2026-12-22": 97,
+    "2026-12-23": 97
    },
    "trend": null
   },
@@ -10477,7 +10931,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 91
+    "2026-12-22": 91,
+    "2026-12-23": 91
    },
    "trend": null
   },
@@ -10508,7 +10963,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 76
+    "2026-12-22": 76,
+    "2026-12-23": 76
    },
    "trend": null
   },
@@ -10540,7 +10996,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 64
+    "2026-12-22": 64,
+    "2026-12-23": 64
    },
    "trend": null
   },
@@ -10572,7 +11029,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 62
+    "2026-12-22": 62,
+    "2026-12-23": 62
    },
    "trend": null
   },
@@ -10601,7 +11059,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 61
+    "2026-12-22": 61,
+    "2026-12-23": 61
    },
    "trend": null
   },
@@ -10620,7 +11079,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 58
+    "2026-12-22": 58,
+    "2026-12-23": 58
    },
    "trend": null
   },
@@ -10643,7 +11103,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 55
+    "2026-12-22": 55,
+    "2026-12-23": 55
    },
    "trend": null
   },
@@ -10676,7 +11137,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 10329
+    "2026-12-22": 10329,
+    "2026-12-23": 10327
    },
    "trend": null
   },
@@ -10697,7 +11159,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 6219
+    "2026-12-22": 6219,
+    "2026-12-23": 6220
    },
    "trend": null
   },
@@ -10730,7 +11193,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 5656
+    "2026-12-22": 5656,
+    "2026-12-23": 5656
    },
    "trend": null
   },
@@ -10760,7 +11224,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 4279
+    "2026-12-22": 4279,
+    "2026-12-23": 4278
    },
    "trend": null
   },
@@ -10783,7 +11248,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 2387
+    "2026-12-22": 2387,
+    "2026-12-23": 2389
    },
    "trend": null
   },
@@ -10811,7 +11277,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 2253
+    "2026-12-22": 2253,
+    "2026-12-23": 2253
    },
    "trend": null
   },
@@ -10833,7 +11300,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 1238
+    "2026-12-22": 1238,
+    "2026-12-23": 1238
    },
    "trend": null
   },
@@ -10865,7 +11333,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 1226
+    "2026-12-22": 1226,
+    "2026-12-23": 1226
    },
    "trend": null
   },
@@ -10900,7 +11369,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 1213
+    "2026-12-22": 1213,
+    "2026-12-23": 1212
    },
    "trend": null
   },
@@ -10926,7 +11396,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 1063
+    "2026-12-22": 1063,
+    "2026-12-23": 1063
    },
    "trend": null
   },
@@ -10955,7 +11426,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 925
+    "2026-12-22": 925,
+    "2026-12-23": 925
    },
    "trend": null
   },
@@ -10977,7 +11449,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 912
+    "2026-12-22": 912,
+    "2026-12-23": 914
    },
    "trend": null
   },
@@ -11007,7 +11480,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 901
+    "2026-12-22": 901,
+    "2026-12-23": 901
    },
    "trend": null
   },
@@ -11037,7 +11511,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 859
+    "2026-12-22": 859,
+    "2026-12-23": 859
    },
    "trend": null
   },
@@ -11061,7 +11536,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 819
+    "2026-12-22": 819,
+    "2026-12-23": 819
    },
    "trend": null
   },
@@ -11092,7 +11568,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 788
+    "2026-12-22": 788,
+    "2026-12-23": 788
    },
    "trend": null
   },
@@ -11116,7 +11593,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 722
+    "2026-12-22": 722,
+    "2026-12-23": 722
    },
    "trend": null
   },
@@ -11148,7 +11626,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 711
+    "2026-12-22": 711,
+    "2026-12-23": 711
    },
    "trend": null
   },
@@ -11167,7 +11646,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 711
+    "2026-12-22": 711,
+    "2026-12-23": 711
    },
    "trend": null
   },
@@ -11191,7 +11671,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 693
+    "2026-12-22": 693,
+    "2026-12-23": 693
    },
    "trend": null
   },
@@ -11213,7 +11694,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 680
+    "2026-12-22": 680,
+    "2026-12-23": 680
    },
    "trend": null
   },
@@ -11243,7 +11725,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 660
+    "2026-12-22": 660,
+    "2026-12-23": 660
    },
    "trend": null
   },
@@ -11264,7 +11747,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 625
+    "2026-12-22": 625,
+    "2026-12-23": 625
    },
    "trend": null
   },
@@ -11290,7 +11774,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 617
+    "2026-12-22": 617,
+    "2026-12-23": 617
    },
    "trend": null
   },
@@ -11318,7 +11803,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 616
+    "2026-12-22": 616,
+    "2026-12-23": 616
    },
    "trend": null
   },
@@ -11344,7 +11830,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 599
+    "2026-12-22": 599,
+    "2026-12-23": 599
    },
    "trend": null
   },
@@ -11366,7 +11853,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 570
+    "2026-12-22": 570,
+    "2026-12-23": 570
    },
    "trend": null
   },
@@ -11398,7 +11886,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 562
+    "2026-12-22": 562,
+    "2026-12-23": 562
    },
    "trend": null
   },
@@ -11430,7 +11919,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 546
+    "2026-12-22": 546,
+    "2026-12-23": 546
    },
    "trend": null
   },
@@ -11457,7 +11947,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 483
+    "2026-12-22": 483,
+    "2026-12-23": 483
    },
    "trend": null
   },
@@ -11487,36 +11978,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 471
-   },
-   "trend": null
-  },
-  {
-   "id": "MDEwOlJlcG9zaXRvcnkzMjI0Nzg5NTQ=",
-   "name": "davemlz/eemont",
-   "desc": "A python package that extends Google Earth Engine.",
-   "topics": [
-    "google-earth-engine",
-    "earth-engine",
-    "google",
-    "remote-sensing",
-    "gis",
-    "geographic-information-systems",
-    "python",
-    "python3",
-    "raster",
-    "satellite-imagery",
-    "satellite-images",
-    "spectral-indices"
-   ],
-   "lang": "Python",
-   "country": "Đức",
-   "cats": [
-    "GIS",
-    "Remote sensing"
-   ],
-   "history": {
-    "2026-12-22": 459
+    "2026-12-22": 471,
+    "2026-12-23": 471
    },
    "trend": null
   },
@@ -11549,7 +12012,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 445
+    "2026-12-22": 445,
+    "2026-12-23": 445
    },
    "trend": null
   },
@@ -11578,7 +12042,28 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 443
+    "2026-12-22": 443,
+    "2026-12-23": 443
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNTYxNjE0MTY=",
+   "name": "CNES/cars",
+   "desc": "CARS is a dedicated and open source 3D tool to produce Digital Surface Models from satellite imaging by photogrammetry. ",
+   "topics": [
+    "python",
+    "photogrammetry",
+    "remote-sensing",
+    "image-processing"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-23": 410
    },
    "trend": null
   },
@@ -11606,7 +12091,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 18496
+    "2026-12-22": 18496,
+    "2026-12-23": 18496
    },
    "trend": null
   },
@@ -11633,7 +12119,8 @@ window.TOPREPO={
     "Digital Twin"
    ],
    "history": {
-    "2026-12-22": 4881
+    "2026-12-22": 4881,
+    "2026-12-23": 4881
    },
    "trend": null
   },
@@ -11664,7 +12151,8 @@ window.TOPREPO={
     "Digital Twin"
    ],
    "history": {
-    "2026-12-22": 1491
+    "2026-12-22": 1491,
+    "2026-12-23": 1499
    },
    "trend": null
   },
@@ -11695,7 +12183,8 @@ window.TOPREPO={
     "Digital Twin"
    ],
    "history": {
-    "2026-12-22": 1438
+    "2026-12-22": 1438,
+    "2026-12-23": 1438
    },
    "trend": null
   },
@@ -11728,7 +12217,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 1220
+    "2026-12-22": 1220,
+    "2026-12-23": 1220
    },
    "trend": null
   },
@@ -11759,7 +12249,8 @@ window.TOPREPO={
     "Digital Twin"
    ],
    "history": {
-    "2026-12-22": 966
+    "2026-12-22": 966,
+    "2026-12-23": 965
    },
    "trend": null
   },
@@ -11787,7 +12278,8 @@ window.TOPREPO={
     "Digital Twin"
    ],
    "history": {
-    "2026-12-22": 747
+    "2026-12-22": 747,
+    "2026-12-23": 747
    },
    "trend": null
   },
@@ -11814,7 +12306,8 @@ window.TOPREPO={
     "Digital Twin"
    ],
    "history": {
-    "2026-12-22": 690
+    "2026-12-22": 690,
+    "2026-12-23": 691
    },
    "trend": null
   },
@@ -11847,7 +12340,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 653
+    "2026-12-22": 653,
+    "2026-12-23": 656
    },
    "trend": null
   },
@@ -11878,7 +12372,8 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 614
+    "2026-12-22": 614,
+    "2026-12-23": 614
    },
    "trend": null
   },
@@ -11909,7 +12404,8 @@ window.TOPREPO={
     "Digital Twin"
    ],
    "history": {
-    "2026-12-22": 595
+    "2026-12-22": 595,
+    "2026-12-23": 595
    },
    "trend": null
   },
@@ -11940,7 +12436,8 @@ window.TOPREPO={
     "Digital Twin"
    ],
    "history": {
-    "2026-12-22": 527
+    "2026-12-22": 527,
+    "2026-12-23": 527
    },
    "trend": null
   },
@@ -11972,7 +12469,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 392
+    "2026-12-22": 392,
+    "2026-12-23": 392
    },
    "trend": null
   },
@@ -12005,7 +12503,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 391
+    "2026-12-22": 391,
+    "2026-12-23": 391
    },
    "trend": null
   },
@@ -12031,7 +12530,8 @@ window.TOPREPO={
     "Digital Twin"
    ],
    "history": {
-    "2026-12-22": 368
+    "2026-12-22": 368,
+    "2026-12-23": 371
    },
    "trend": null
   },
@@ -12052,7 +12552,8 @@ window.TOPREPO={
     "Digital Twin"
    ],
    "history": {
-    "2026-12-22": 335
+    "2026-12-22": 335,
+    "2026-12-23": 335
    },
    "trend": null
   },
@@ -12080,7 +12581,8 @@ window.TOPREPO={
     "Digital Twin"
    ],
    "history": {
-    "2026-12-22": 323
+    "2026-12-22": 323,
+    "2026-12-23": 324
    },
    "trend": null
   },
@@ -12110,7 +12612,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 299
+    "2026-12-22": 299,
+    "2026-12-23": 299
    },
    "trend": null
   },
@@ -12132,7 +12635,8 @@ window.TOPREPO={
     "Digital Twin"
    ],
    "history": {
-    "2026-12-22": 295
+    "2026-12-22": 295,
+    "2026-12-23": 295
    },
    "trend": null
   },
@@ -12165,7 +12669,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 273
+    "2026-12-22": 273,
+    "2026-12-23": 273
    },
    "trend": null
   },
@@ -12199,7 +12704,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 249
+    "2026-12-22": 249,
+    "2026-12-23": 249
    },
    "trend": null
   },
@@ -12228,7 +12734,8 @@ window.TOPREPO={
     "Digital Twin"
    ],
    "history": {
-    "2026-12-22": 235
+    "2026-12-22": 235,
+    "2026-12-23": 235
    },
    "trend": null
   },
@@ -12260,7 +12767,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 226
+    "2026-12-22": 226,
+    "2026-12-23": 226
    },
    "trend": null
   },
@@ -12292,7 +12800,8 @@ window.TOPREPO={
     "Digital Twin"
    ],
    "history": {
-    "2026-12-22": 220
+    "2026-12-22": 220,
+    "2026-12-23": 222
    },
    "trend": null
   },
@@ -12316,7 +12825,8 @@ window.TOPREPO={
     "Digital Twin"
    ],
    "history": {
-    "2026-12-22": 216
+    "2026-12-22": 216,
+    "2026-12-23": 216
    },
    "trend": null
   },
@@ -12350,7 +12860,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 200
+    "2026-12-22": 200,
+    "2026-12-23": 200
    },
    "trend": null
   },
@@ -12379,7 +12890,8 @@ window.TOPREPO={
     "Digital Twin"
    ],
    "history": {
-    "2026-12-22": 199
+    "2026-12-22": 199,
+    "2026-12-23": 199
    },
    "trend": null
   },
@@ -12407,7 +12919,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 196
+    "2026-12-22": 196,
+    "2026-12-23": 198
    },
    "trend": null
   },
@@ -12433,33 +12946,8 @@ window.TOPREPO={
     "Digital Twin"
    ],
    "history": {
-    "2026-12-22": 188
-   },
-   "trend": null
-  },
-  {
-   "id": "MDEwOlJlcG9zaXRvcnkxNzY3NDYxMzk=",
-   "name": "Autodesk-Forge/forge-digital-twin",
-   "desc": "Autodesk Forge application demonstrating various use cases in manufacturing, specifically in context of digital twins.",
-   "topics": [
-    "nodejs",
-    "autodesk",
-    "manufacturing",
-    "digital-twin",
-    "expressjs",
-    "jquery",
-    "autodesk-forge",
-    "autodesk-viewer",
-    "autodesk-model",
-    "autodesk-data-management"
-   ],
-   "lang": "JavaScript",
-   "country": "Chưa rõ",
-   "cats": [
-    "Digital Twin"
-   ],
-   "history": {
-    "2026-12-22": 184
+    "2026-12-22": 188,
+    "2026-12-23": 188
    },
    "trend": null
   },
@@ -12486,7 +12974,35 @@ window.TOPREPO={
     "Digital Twin"
    ],
    "history": {
-    "2026-12-22": 183
+    "2026-12-22": 183,
+    "2026-12-23": 184
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNzY3NDYxMzk=",
+   "name": "Autodesk-Forge/forge-digital-twin",
+   "desc": "Autodesk Forge application demonstrating various use cases in manufacturing, specifically in context of digital twins.",
+   "topics": [
+    "nodejs",
+    "autodesk",
+    "manufacturing",
+    "digital-twin",
+    "expressjs",
+    "jquery",
+    "autodesk-forge",
+    "autodesk-viewer",
+    "autodesk-model",
+    "autodesk-data-management"
+   ],
+   "lang": "JavaScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Digital Twin"
+   ],
+   "history": {
+    "2026-12-22": 184,
+    "2026-12-23": 184
    },
    "trend": null
   },
@@ -12518,7 +13034,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 179
+    "2026-12-22": 179,
+    "2026-12-23": 179
    },
    "trend": null
   },
@@ -12552,7 +13069,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 171
+    "2026-12-22": 171,
+    "2026-12-23": 171
    },
    "trend": null
   },
@@ -12578,7 +13096,40 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 170
+    "2026-12-22": 170,
+    "2026-12-23": 170
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOWXuQYg",
+   "name": "dominikbraun/antitype",
+   "desc": "Spawn a live AI clone of yourself that looks and sounds like you, uses your computer, and answers video calls.",
+   "topics": [
+    "ai-agents",
+    "ai-clone",
+    "apple-silicon",
+    "claude",
+    "computer-use",
+    "desktop-automation",
+    "digital-twin",
+    "livekit",
+    "qwen3",
+    "voice-ai",
+    "voice-cloning",
+    "ai-avatar",
+    "qwen3-tts",
+    "webrtc"
+   ],
+   "lang": "Python",
+   "country": "Đức",
+   "cats": [
+    "AI",
+    "Digital Twin",
+    "Giọng nói"
+   ],
+   "history": {
+    "2026-12-23": 168
    },
    "trend": null
   },
@@ -12611,7 +13162,8 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 160
+    "2026-12-22": 160,
+    "2026-12-23": 160
    },
    "trend": null
   },
@@ -12639,7 +13191,8 @@ window.TOPREPO={
     "Digital Twin"
    ],
    "history": {
-    "2026-12-22": 154
+    "2026-12-22": 154,
+    "2026-12-23": 154
    },
    "trend": null
   },
@@ -12667,7 +13220,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 149
+    "2026-12-22": 149,
+    "2026-12-23": 151
    },
    "trend": null
   },
@@ -12700,7 +13254,8 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 143
+    "2026-12-22": 143,
+    "2026-12-23": 143
    },
    "trend": null
   },
@@ -12732,35 +13287,8 @@ window.TOPREPO={
     "GIS"
    ],
    "history": {
-    "2026-12-22": 137
-   },
-   "trend": null
-  },
-  {
-   "id": "MDEwOlJlcG9zaXRvcnkxNTc3NTUxNDc=",
-   "name": "PlantSimulationLab/Helios",
-   "desc": "Open-source 3D simulator of plants and their environment: functional-structural plant modeling (FSPM), dynamic plant models, ray-traced radiation, photosynthesis, stomatal conductance, energy balance/ET, synthetic auto-annotated LiDAR and camera imagery, and plant digital twins. C++ with a Python API (PyHelios).",
-   "topics": [
-    "crop-modelling",
-    "evapotranspiration",
-    "fspm",
-    "photosynthesis",
-    "plant-modeling",
-    "plant-phenotyping",
-    "ray-tracing",
-    "remote-sensing",
-    "synthetic-data-generation",
-    "3d-plant-simulation",
-    "digital-twin"
-   ],
-   "lang": "C++",
-   "country": "Chưa rõ",
-   "cats": [
-    "Digital Twin",
-    "Remote sensing"
-   ],
-   "history": {
-    "2026-12-22": 123
+    "2026-12-22": 137,
+    "2026-12-23": 138
    },
    "trend": null
   },
@@ -12792,7 +13320,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 31166
+    "2026-12-22": 31166,
+    "2026-12-23": 31171
    },
    "trend": null
   },
@@ -12814,7 +13343,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 19701
+    "2026-12-22": 19701,
+    "2026-12-23": 19714
    },
    "trend": null
   },
@@ -12845,7 +13375,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 13456
+    "2026-12-22": 13456,
+    "2026-12-23": 13459
    },
    "trend": null
   },
@@ -12871,7 +13402,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 5000
+    "2026-12-22": 5000,
+    "2026-12-23": 5000
    },
    "trend": null
   },
@@ -12903,7 +13435,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 4390
+    "2026-12-22": 4390,
+    "2026-12-23": 4389
    },
    "trend": null
   },
@@ -12930,7 +13463,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 4176
+    "2026-12-22": 4176,
+    "2026-12-23": 4176
    },
    "trend": null
   },
@@ -12951,7 +13485,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 3488
+    "2026-12-22": 3488,
+    "2026-12-23": 3489
    },
    "trend": null
   },
@@ -12982,7 +13517,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 3458
+    "2026-12-22": 3458,
+    "2026-12-23": 3458
    },
    "trend": null
   },
@@ -13011,7 +13547,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 3145
+    "2026-12-22": 3145,
+    "2026-12-23": 3146
    },
    "trend": null
   },
@@ -13031,7 +13568,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 2249
+    "2026-12-22": 2249,
+    "2026-12-23": 2249
    },
    "trend": null
   },
@@ -13056,7 +13594,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 2174
+    "2026-12-22": 2174,
+    "2026-12-23": 2175
    },
    "trend": null
   },
@@ -13084,7 +13623,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 2119
+    "2026-12-22": 2119,
+    "2026-12-23": 2119
    },
    "trend": null
   },
@@ -13115,7 +13655,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 1994
+    "2026-12-22": 1994,
+    "2026-12-23": 1994
    },
    "trend": null
   },
@@ -13141,7 +13682,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 1993
+    "2026-12-22": 1993,
+    "2026-12-23": 1993
    },
    "trend": null
   },
@@ -13169,7 +13711,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 1845
+    "2026-12-22": 1845,
+    "2026-12-23": 1845
    },
    "trend": null
   },
@@ -13197,7 +13740,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 1662
+    "2026-12-22": 1662,
+    "2026-12-23": 1662
    },
    "trend": null
   },
@@ -13229,7 +13773,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 1629
+    "2026-12-22": 1629,
+    "2026-12-23": 1629
    },
    "trend": null
   },
@@ -13259,7 +13804,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 1593
+    "2026-12-22": 1593,
+    "2026-12-23": 1593
    },
    "trend": null
   },
@@ -13285,7 +13831,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 1561
+    "2026-12-22": 1561,
+    "2026-12-23": 1561
    },
    "trend": null
   },
@@ -13317,7 +13864,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 1525
+    "2026-12-22": 1525,
+    "2026-12-23": 1525
    },
    "trend": null
   },
@@ -13344,7 +13892,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 1515
+    "2026-12-22": 1515,
+    "2026-12-23": 1515
    },
    "trend": null
   },
@@ -13363,7 +13912,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 1457
+    "2026-12-22": 1457,
+    "2026-12-23": 1459
    },
    "trend": null
   },
@@ -13393,7 +13943,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 1394
+    "2026-12-22": 1394,
+    "2026-12-23": 1394
    },
    "trend": null
   },
@@ -13424,7 +13975,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 1254
+    "2026-12-22": 1254,
+    "2026-12-23": 1254
    },
    "trend": null
   },
@@ -13444,7 +13996,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 1234
+    "2026-12-22": 1234,
+    "2026-12-23": 1234
    },
    "trend": null
   },
@@ -13466,7 +14019,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 1228
+    "2026-12-22": 1228,
+    "2026-12-23": 1228
    },
    "trend": null
   },
@@ -13497,7 +14051,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 1095
+    "2026-12-22": 1095,
+    "2026-12-23": 1095
    },
    "trend": null
   },
@@ -13526,7 +14081,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 947
+    "2026-12-22": 947,
+    "2026-12-23": 947
    },
    "trend": null
   },
@@ -13549,7 +14105,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 915
+    "2026-12-22": 915,
+    "2026-12-23": 915
    },
    "trend": null
   },
@@ -13580,7 +14137,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 835
+    "2026-12-22": 835,
+    "2026-12-23": 835
    },
    "trend": null
   },
@@ -13602,7 +14160,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 826
+    "2026-12-22": 826,
+    "2026-12-23": 828
    },
    "trend": null
   },
@@ -13635,7 +14194,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 794
+    "2026-12-22": 794,
+    "2026-12-23": 794
    },
    "trend": null
   },
@@ -13656,7 +14216,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 738
+    "2026-12-22": 738,
+    "2026-12-23": 738
    },
    "trend": null
   },
@@ -13688,34 +14249,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 734
-   },
-   "trend": null
-  },
-  {
-   "id": "R_kgDOPpLIeQ",
-   "name": "PRBonn/rko_lio",
-   "desc": "A Robust Approach for LiDAR-Inertial Odometry Without Sensor-Specific Modelling",
-   "topics": [
-    "inertial",
-    "lidar",
-    "mapping",
-    "odometry",
-    "slam",
-    "lidar-inertial-odometry",
-    "robotics",
-    "ros",
-    "ros2",
-    "imu"
-   ],
-   "lang": "C++",
-   "country": "Chưa rõ",
-   "cats": [
-    "Robots",
-    "SLAM"
-   ],
-   "history": {
-    "2026-12-22": 720
+    "2026-12-22": 734,
+    "2026-12-23": 734
    },
    "trend": null
   },
@@ -13748,7 +14283,36 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 718
+    "2026-12-22": 718,
+    "2026-12-23": 720
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOPpLIeQ",
+   "name": "PRBonn/rko_lio",
+   "desc": "A Robust Approach for LiDAR-Inertial Odometry Without Sensor-Specific Modelling",
+   "topics": [
+    "inertial",
+    "lidar",
+    "mapping",
+    "odometry",
+    "slam",
+    "lidar-inertial-odometry",
+    "robotics",
+    "ros",
+    "ros2",
+    "imu"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 720,
+    "2026-12-23": 720
    },
    "trend": null
   },
@@ -13781,7 +14345,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 683
+    "2026-12-22": 683,
+    "2026-12-23": 684
    },
    "trend": null
   },
@@ -13808,7 +14373,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 646
+    "2026-12-22": 646,
+    "2026-12-23": 646
    },
    "trend": null
   },
@@ -13829,7 +14395,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 577
+    "2026-12-22": 577,
+    "2026-12-23": 577
    },
    "trend": null
   },
@@ -13861,7 +14428,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 16624
+    "2026-12-22": 16624,
+    "2026-12-23": 16626
    },
    "trend": null
   },
@@ -13892,7 +14460,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 13283
+    "2026-12-22": 13283,
+    "2026-12-23": 13287
    },
    "trend": null
   },
@@ -13914,7 +14483,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 6719
+    "2026-12-22": 6719,
+    "2026-12-23": 6723
    },
    "trend": null
   },
@@ -13939,7 +14509,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 6631
+    "2026-12-22": 6631,
+    "2026-12-23": 6632
    },
    "trend": null
   },
@@ -13966,7 +14537,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 5584
+    "2026-12-22": 5584,
+    "2026-12-23": 5584
    },
    "trend": null
   },
@@ -13991,7 +14563,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 5193
+    "2026-12-22": 5193,
+    "2026-12-23": 5194
    },
    "trend": null
   },
@@ -14010,7 +14583,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 2676
+    "2026-12-22": 2676,
+    "2026-12-23": 2678
    },
    "trend": null
   },
@@ -14037,7 +14611,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 2636
+    "2026-12-22": 2636,
+    "2026-12-23": 2637
    },
    "trend": null
   },
@@ -14068,7 +14643,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 1627
+    "2026-12-22": 1627,
+    "2026-12-23": 1628
    },
    "trend": null
   },
@@ -14099,7 +14675,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 1170
+    "2026-12-22": 1170,
+    "2026-12-23": 1171
    },
    "trend": null
   },
@@ -14131,7 +14708,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 1014
+    "2026-12-22": 1014,
+    "2026-12-23": 1014
    },
    "trend": null
   },
@@ -14162,7 +14740,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 922
+    "2026-12-22": 922,
+    "2026-12-23": 924
    },
    "trend": null
   },
@@ -14193,7 +14772,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 740
+    "2026-12-22": 740,
+    "2026-12-23": 740
    },
    "trend": null
   },
@@ -14221,7 +14801,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 698
+    "2026-12-22": 698,
+    "2026-12-23": 698
    },
    "trend": null
   },
@@ -14244,7 +14825,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 660
+    "2026-12-22": 660,
+    "2026-12-23": 660
    },
    "trend": null
   },
@@ -14275,7 +14857,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 650
+    "2026-12-22": 650,
+    "2026-12-23": 650
    },
    "trend": null
   },
@@ -14307,7 +14890,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 567
+    "2026-12-22": 567,
+    "2026-12-23": 567
    },
    "trend": null
   },
@@ -14338,7 +14922,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 531
+    "2026-12-22": 531,
+    "2026-12-23": 531
    },
    "trend": null
   },
@@ -14369,7 +14954,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 531
+    "2026-12-22": 531,
+    "2026-12-23": 531
    },
    "trend": null
   },
@@ -14396,7 +14982,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 474
+    "2026-12-22": 474,
+    "2026-12-23": 474
    },
    "trend": null
   },
@@ -14422,7 +15009,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 448
+    "2026-12-22": 448,
+    "2026-12-23": 450
    },
    "trend": null
   },
@@ -14455,7 +15043,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 415
+    "2026-12-22": 415,
+    "2026-12-23": 415
    },
    "trend": null
   },
@@ -14486,7 +15075,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 387
+    "2026-12-22": 387,
+    "2026-12-23": 387
    },
    "trend": null
   },
@@ -14504,7 +15094,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 336
+    "2026-12-22": 336,
+    "2026-12-23": 336
    },
    "trend": null
   },
@@ -14526,7 +15117,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 319
+    "2026-12-22": 319,
+    "2026-12-23": 319
    },
    "trend": null
   },
@@ -14548,7 +15140,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 307
+    "2026-12-22": 307,
+    "2026-12-23": 307
    },
    "trend": null
   },
@@ -14571,7 +15164,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 300
+    "2026-12-22": 300,
+    "2026-12-23": 300
    },
    "trend": null
   },
@@ -14597,7 +15191,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 285
+    "2026-12-22": 285,
+    "2026-12-23": 285
    },
    "trend": null
   },
@@ -14621,7 +15216,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 283
+    "2026-12-22": 283,
+    "2026-12-23": 283
    },
    "trend": null
   },
@@ -14648,7 +15244,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 266
+    "2026-12-22": 266,
+    "2026-12-23": 266
    },
    "trend": null
   },
@@ -14672,7 +15269,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 261
+    "2026-12-22": 261,
+    "2026-12-23": 261
    },
    "trend": null
   },
@@ -14703,7 +15301,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 244
+    "2026-12-22": 244,
+    "2026-12-23": 244
    },
    "trend": null
   },
@@ -14727,7 +15326,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 229
+    "2026-12-22": 229,
+    "2026-12-23": 229
    },
    "trend": null
   },
@@ -14758,7 +15358,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 219
+    "2026-12-22": 219,
+    "2026-12-23": 219
    },
    "trend": null
   },
@@ -14789,7 +15390,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 198
+    "2026-12-22": 198,
+    "2026-12-23": 198
    },
    "trend": null
   },
@@ -14821,7 +15423,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 193
+    "2026-12-22": 193,
+    "2026-12-23": 193
    },
    "trend": null
   },
@@ -14852,7 +15455,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 85227
+    "2026-12-22": 85227,
+    "2026-12-23": 85238
    },
    "trend": null
   },
@@ -14871,7 +15475,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 66497
+    "2026-12-22": 66497,
+    "2026-12-23": 66559
    },
    "trend": null
   },
@@ -14902,7 +15507,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 44855
+    "2026-12-22": 44855,
+    "2026-12-23": 44855
    },
    "trend": null
   },
@@ -14928,7 +15534,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 29209
+    "2026-12-22": 29209,
+    "2026-12-23": 29253
    },
    "trend": null
   },
@@ -14947,7 +15554,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 19154
+    "2026-12-22": 19154,
+    "2026-12-23": 19178
    },
    "trend": null
   },
@@ -14978,7 +15586,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 17610
+    "2026-12-22": 17610,
+    "2026-12-23": 17610
    },
    "trend": null
   },
@@ -15002,7 +15611,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 17294
+    "2026-12-22": 17294,
+    "2026-12-23": 17299
    },
    "trend": null
   },
@@ -15029,7 +15639,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 16415
+    "2026-12-22": 16415,
+    "2026-12-23": 16418
    },
    "trend": null
   },
@@ -15054,7 +15665,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 15008
+    "2026-12-22": 15008,
+    "2026-12-23": 15011
    },
    "trend": null
   },
@@ -15084,7 +15696,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 14149
+    "2026-12-22": 14149,
+    "2026-12-23": 14149
    },
    "trend": null
   },
@@ -15112,7 +15725,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 12573
+    "2026-12-22": 12573,
+    "2026-12-23": 12571
    },
    "trend": null
   },
@@ -15135,7 +15749,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 12033
+    "2026-12-22": 12033,
+    "2026-12-23": 12038
    },
    "trend": null
   },
@@ -15167,7 +15782,8 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 10057
+    "2026-12-22": 10057,
+    "2026-12-23": 10059
    },
    "trend": null
   },
@@ -15190,7 +15806,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 9861
+    "2026-12-22": 9861,
+    "2026-12-23": 9862
    },
    "trend": null
   },
@@ -15210,7 +15827,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 8929
+    "2026-12-22": 8929,
+    "2026-12-23": 8936
    },
    "trend": null
   },
@@ -15230,7 +15848,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 6216
+    "2026-12-22": 6216,
+    "2026-12-23": 6223
    },
    "trend": null
   },
@@ -15262,7 +15881,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 5666
+    "2026-12-22": 5666,
+    "2026-12-23": 5668
    },
    "trend": null
   },
@@ -15291,7 +15911,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 5532
+    "2026-12-22": 5532,
+    "2026-12-23": 5534
    },
    "trend": null
   },
@@ -15310,7 +15931,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 5383
+    "2026-12-22": 5383,
+    "2026-12-23": 5385
    },
    "trend": null
   },
@@ -15329,7 +15951,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 5246
+    "2026-12-22": 5246,
+    "2026-12-23": 5247
    },
    "trend": null
   },
@@ -15363,7 +15986,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 4885
+    "2026-12-22": 4885,
+    "2026-12-23": 4887
    },
    "trend": null
   },
@@ -15395,7 +16019,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 4838
+    "2026-12-22": 4838,
+    "2026-12-23": 4838
    },
    "trend": null
   },
@@ -15413,7 +16038,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 4669
+    "2026-12-22": 4669,
+    "2026-12-23": 4674
    },
    "trend": null
   },
@@ -15446,7 +16072,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 4580
+    "2026-12-22": 4580,
+    "2026-12-23": 4590
    },
    "trend": null
   },
@@ -15470,7 +16097,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 4348
+    "2026-12-22": 4348,
+    "2026-12-23": 4348
    },
    "trend": null
   },
@@ -15488,7 +16116,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 4301
+    "2026-12-22": 4301,
+    "2026-12-23": 4304
    },
    "trend": null
   },
@@ -15514,7 +16143,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 4166
+    "2026-12-22": 4166,
+    "2026-12-23": 4190
    },
    "trend": null
   },
@@ -15536,7 +16166,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 4144
+    "2026-12-22": 4144,
+    "2026-12-23": 4146
    },
    "trend": null
   },
@@ -15556,7 +16187,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 4048
+    "2026-12-22": 4048,
+    "2026-12-23": 4049
    },
    "trend": null
   },
@@ -15581,7 +16213,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 3970
+    "2026-12-22": 3970,
+    "2026-12-23": 3975
    },
    "trend": null
   },
@@ -15612,7 +16245,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 3934
+    "2026-12-22": 3934,
+    "2026-12-23": 3940
    },
    "trend": null
   },
@@ -15640,7 +16274,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 3849
+    "2026-12-22": 3849,
+    "2026-12-23": 3849
    },
    "trend": null
   },
@@ -15660,7 +16295,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 3837
+    "2026-12-22": 3837,
+    "2026-12-23": 3837
    },
    "trend": null
   },
@@ -15691,7 +16327,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 3794
+    "2026-12-22": 3794,
+    "2026-12-23": 3797
    },
    "trend": null
   },
@@ -15715,7 +16352,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 19123
+    "2026-12-22": 19123,
+    "2026-12-23": 19132
    },
    "trend": null
   },
@@ -15747,7 +16385,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 16509
+    "2026-12-22": 16509,
+    "2026-12-23": 16521
    },
    "trend": null
   },
@@ -15778,7 +16417,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 9434
+    "2026-12-22": 9434,
+    "2026-12-23": 9438
    },
    "trend": null
   },
@@ -15810,7 +16450,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 8819
+    "2026-12-22": 8819,
+    "2026-12-23": 8830
    },
    "trend": null
   },
@@ -15837,7 +16478,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 8317
+    "2026-12-22": 8317,
+    "2026-12-23": 8317
    },
    "trend": null
   },
@@ -15867,7 +16509,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 6859
+    "2026-12-22": 6859,
+    "2026-12-23": 6860
    },
    "trend": null
   },
@@ -15893,7 +16536,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 6588
+    "2026-12-22": 6588,
+    "2026-12-23": 6591
    },
    "trend": null
   },
@@ -15917,7 +16561,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 5207
+    "2026-12-22": 5207,
+    "2026-12-23": 5208
    },
    "trend": null
   },
@@ -15936,7 +16581,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 4597
+    "2026-12-22": 4597,
+    "2026-12-23": 4597
    },
    "trend": null
   },
@@ -15956,7 +16602,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 3955
+    "2026-12-22": 3955,
+    "2026-12-23": 3956
    },
    "trend": null
   },
@@ -15980,7 +16627,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 3288
+    "2026-12-22": 3288,
+    "2026-12-23": 3288
    },
    "trend": null
   },
@@ -15999,7 +16647,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 2926
+    "2026-12-22": 2926,
+    "2026-12-23": 2929
    },
    "trend": null
   },
@@ -16023,7 +16672,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 2244
+    "2026-12-22": 2244,
+    "2026-12-23": 2245
    },
    "trend": null
   },
@@ -16046,7 +16696,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 2018
+    "2026-12-22": 2018,
+    "2026-12-23": 2018
    },
    "trend": null
   },
@@ -16064,7 +16715,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 1939
+    "2026-12-22": 1939,
+    "2026-12-23": 1939
    },
    "trend": null
   },
@@ -16095,7 +16747,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 1902
+    "2026-12-22": 1902,
+    "2026-12-23": 1902
    },
    "trend": null
   },
@@ -16117,7 +16770,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 1692
+    "2026-12-22": 1692,
+    "2026-12-23": 1692
    },
    "trend": null
   },
@@ -16139,7 +16793,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 1651
+    "2026-12-22": 1651,
+    "2026-12-23": 1652
    },
    "trend": null
   },
@@ -16159,7 +16814,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 1433
+    "2026-12-22": 1433,
+    "2026-12-23": 1433
    },
    "trend": null
   },
@@ -16180,7 +16836,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 1292
+    "2026-12-22": 1292,
+    "2026-12-23": 1292
    },
    "trend": null
   },
@@ -16201,7 +16858,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 1278
+    "2026-12-22": 1278,
+    "2026-12-23": 1278
    },
    "trend": null
   },
@@ -16220,7 +16878,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 1140
+    "2026-12-22": 1140,
+    "2026-12-23": 1141
    },
    "trend": null
   },
@@ -16250,7 +16909,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 1108
+    "2026-12-22": 1108,
+    "2026-12-23": 1109
    },
    "trend": null
   },
@@ -16277,7 +16937,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 1105
+    "2026-12-22": 1105,
+    "2026-12-23": 1106
    },
    "trend": null
   },
@@ -16297,7 +16958,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 1081
+    "2026-12-22": 1081,
+    "2026-12-23": 1081
    },
    "trend": null
   },
@@ -16319,7 +16981,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 1040
+    "2026-12-22": 1040,
+    "2026-12-23": 1040
    },
    "trend": null
   },
@@ -16341,7 +17004,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 908
+    "2026-12-22": 908,
+    "2026-12-23": 908
    },
    "trend": null
   },
@@ -16369,7 +17033,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 902
+    "2026-12-22": 902,
+    "2026-12-23": 902
    },
    "trend": null
   },
@@ -16396,7 +17061,8 @@ window.TOPREPO={
     "Map"
    ],
    "history": {
-    "2026-12-22": 849
+    "2026-12-22": 849,
+    "2026-12-23": 887
    },
    "trend": null
   },
@@ -16417,7 +17083,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 12162
+    "2026-12-22": 12162,
+    "2026-12-23": 12163
    },
    "trend": null
   },
@@ -16440,7 +17107,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 9767
+    "2026-12-22": 9767,
+    "2026-12-23": 9767
    },
    "trend": null
   },
@@ -16472,7 +17140,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 9540
+    "2026-12-22": 9540,
+    "2026-12-23": 9542
    },
    "trend": null
   },
@@ -16493,7 +17162,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 6817
+    "2026-12-22": 6817,
+    "2026-12-23": 6818
    },
    "trend": null
   },
@@ -16514,7 +17184,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 5338
+    "2026-12-22": 5338,
+    "2026-12-23": 5339
    },
    "trend": null
   },
@@ -16536,7 +17207,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 5224
+    "2026-12-22": 5224,
+    "2026-12-23": 5223
    },
    "trend": null
   },
@@ -16557,7 +17229,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 4878
+    "2026-12-22": 4878,
+    "2026-12-23": 4878
    },
    "trend": null
   },
@@ -16581,7 +17254,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 4247
+    "2026-12-22": 4247,
+    "2026-12-23": 4249
    },
    "trend": null
   },
@@ -16612,7 +17286,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 3734
+    "2026-12-22": 3734,
+    "2026-12-23": 3735
    },
    "trend": null
   },
@@ -16637,7 +17312,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 2440
+    "2026-12-22": 2440,
+    "2026-12-23": 2440
    },
    "trend": null
   },
@@ -16668,7 +17344,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 1901
+    "2026-12-22": 1901,
+    "2026-12-23": 1901
    },
    "trend": null
   },
@@ -16696,7 +17373,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 1897
+    "2026-12-22": 1897,
+    "2026-12-23": 1898
    },
    "trend": null
   },
@@ -16716,7 +17394,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 949
+    "2026-12-22": 949,
+    "2026-12-23": 949
    },
    "trend": null
   },
@@ -16744,7 +17423,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 902
+    "2026-12-22": 902,
+    "2026-12-23": 902
    },
    "trend": null
   },
@@ -16775,7 +17455,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 358
+    "2026-12-22": 358,
+    "2026-12-23": 358
    },
    "trend": null
   },
@@ -16805,7 +17486,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 357
+    "2026-12-22": 357,
+    "2026-12-23": 357
    },
    "trend": null
   },
@@ -16834,7 +17516,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 355
+    "2026-12-22": 355,
+    "2026-12-23": 355
    },
    "trend": null
   },
@@ -16859,7 +17542,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 319
+    "2026-12-22": 319,
+    "2026-12-23": 319
    },
    "trend": null
   },
@@ -16890,7 +17574,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 266
+    "2026-12-22": 266,
+    "2026-12-23": 266
    },
    "trend": null
   },
@@ -16915,7 +17600,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 250
+    "2026-12-22": 250,
+    "2026-12-23": 250
    },
    "trend": null
   },
@@ -16937,7 +17623,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 240
+    "2026-12-22": 240,
+    "2026-12-23": 240
    },
    "trend": null
   },
@@ -16963,7 +17650,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 235
+    "2026-12-22": 235,
+    "2026-12-23": 235
    },
    "trend": null
   },
@@ -16996,7 +17684,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 234
+    "2026-12-22": 234,
+    "2026-12-23": 234
    },
    "trend": null
   },
@@ -17016,7 +17705,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 231
+    "2026-12-22": 231,
+    "2026-12-23": 231
    },
    "trend": null
   },
@@ -17041,7 +17731,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 219
+    "2026-12-22": 219,
+    "2026-12-23": 219
    },
    "trend": null
   },
@@ -17070,7 +17761,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 212
+    "2026-12-22": 212,
+    "2026-12-23": 212
    },
    "trend": null
   },
@@ -17094,7 +17786,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 196
+    "2026-12-22": 196,
+    "2026-12-23": 196
    },
    "trend": null
   },
@@ -17117,7 +17810,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 190
+    "2026-12-22": 190,
+    "2026-12-23": 190
    },
    "trend": null
   },
@@ -17140,7 +17834,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 179
+    "2026-12-22": 179,
+    "2026-12-23": 179
    },
    "trend": null
   },
@@ -17169,7 +17864,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 175
+    "2026-12-22": 175,
+    "2026-12-23": 175
    },
    "trend": null
   },
@@ -17194,7 +17890,31 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 173
+    "2026-12-22": 173,
+    "2026-12-23": 173
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzMjA1ODQ2NzQ=",
+   "name": "open-geocomputing/OpenEarthEngineLibrary",
+   "desc": "",
+   "topics": [
+    "google-earth-engine",
+    "gee",
+    "open-source",
+    "remote-sensing",
+    "satellite-imagery",
+    "earth-observation",
+    "earth-engine"
+   ],
+   "lang": "JavaScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-23": 153
    },
    "trend": null
   },
@@ -17220,7 +17940,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 152
+    "2026-12-22": 152,
+    "2026-12-23": 152
    },
    "trend": null
   },
@@ -17246,7 +17967,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 151
+    "2026-12-22": 151,
+    "2026-12-23": 151
    },
    "trend": null
   },
@@ -17270,7 +17992,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 142
+    "2026-12-22": 142,
+    "2026-12-23": 142
    },
    "trend": null
   },
@@ -17298,29 +18021,8 @@ window.TOPREPO={
     "Spatial Data"
    ],
    "history": {
-    "2026-12-22": 141
-   },
-   "trend": null
-  },
-  {
-   "id": "MDEwOlJlcG9zaXRvcnkxMjYzMzUyNzQ=",
-   "name": "EO-College/tomography_tutorial",
-   "desc": "A tutorial for Synthetic Aperture Radar Tomography",
-   "topics": [
-    "python",
-    "gdal",
-    "sar",
-    "remote-sensing",
-    "earth-observation",
-    "tomography"
-   ],
-   "lang": "Jupyter Notebook",
-   "country": "Chưa rõ",
-   "cats": [
-    "Remote sensing"
-   ],
-   "history": {
-    "2026-12-22": 134
+    "2026-12-22": 141,
+    "2026-12-23": 141
    },
    "trend": null
   },
@@ -17340,7 +18042,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 132
+    "2026-12-22": 132,
+    "2026-12-23": 132
    },
    "trend": null
   },
@@ -17365,7 +18068,8 @@ window.TOPREPO={
     "Remote sensing"
    ],
    "history": {
-    "2026-12-22": 117
+    "2026-12-22": 117,
+    "2026-12-23": 117
    },
    "trend": null
   },
@@ -17396,7 +18100,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 2444
+    "2026-12-22": 2444,
+    "2026-12-23": 2444
    },
    "trend": null
   },
@@ -17427,7 +18132,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 2257
+    "2026-12-22": 2257,
+    "2026-12-23": 2259
    },
    "trend": null
   },
@@ -17449,7 +18155,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 1756
+    "2026-12-22": 1756,
+    "2026-12-23": 1756
    },
    "trend": null
   },
@@ -17472,7 +18179,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 1729
+    "2026-12-22": 1729,
+    "2026-12-23": 1729
    },
    "trend": null
   },
@@ -17494,7 +18202,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 1272
+    "2026-12-22": 1272,
+    "2026-12-23": 1273
    },
    "trend": null
   },
@@ -17525,7 +18234,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 1050
+    "2026-12-22": 1050,
+    "2026-12-23": 1050
    },
    "trend": null
   },
@@ -17557,7 +18267,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 982
+    "2026-12-22": 982,
+    "2026-12-23": 982
    },
    "trend": null
   },
@@ -17590,7 +18301,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 860
+    "2026-12-22": 860,
+    "2026-12-23": 864
    },
    "trend": null
   },
@@ -17612,7 +18324,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 798
+    "2026-12-22": 798,
+    "2026-12-23": 798
    },
    "trend": null
   },
@@ -17643,7 +18356,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 732
+    "2026-12-22": 732,
+    "2026-12-23": 732
    },
    "trend": null
   },
@@ -17675,7 +18389,40 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 463
+    "2026-12-22": 463,
+    "2026-12-23": 463
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOVtrnWA",
+   "name": "emrealtindag/ai-path",
+   "desc": "Free, Open Source. in an era where almost everything is generated by ai, i genuinely want to learn how things work from the ground up.",
+   "topics": [
+    "artificial-intelligence",
+    "autonomous-systems",
+    "computer-science",
+    "computer-vision",
+    "control-theory",
+    "cpp",
+    "curriculum",
+    "deep-learning",
+    "embedded-systems",
+    "hpc",
+    "linear-algebra",
+    "machine-learning",
+    "mathematics",
+    "optimization",
+    "python"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 345,
+    "2026-12-23": 393
    },
    "trend": null
   },
@@ -17708,38 +18455,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 345
-   },
-   "trend": null
-  },
-  {
-   "id": "R_kgDOVtrnWA",
-   "name": "emrealtindag/ai-path",
-   "desc": "Free, Open Source. in an era where almost everything is generated by ai, i genuinely want to learn how things work from the ground up.",
-   "topics": [
-    "artificial-intelligence",
-    "autonomous-systems",
-    "computer-science",
-    "computer-vision",
-    "control-theory",
-    "cpp",
-    "curriculum",
-    "deep-learning",
-    "embedded-systems",
-    "hpc",
-    "linear-algebra",
-    "machine-learning",
-    "mathematics",
-    "optimization",
-    "python"
-   ],
-   "lang": "Python",
-   "country": "Chưa rõ",
-   "cats": [
-    "Drone"
-   ],
-   "history": {
-    "2026-12-22": 345
+    "2026-12-22": 345,
+    "2026-12-23": 345
    },
    "trend": null
   },
@@ -17761,7 +18478,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 293
+    "2026-12-22": 293,
+    "2026-12-23": 293
    },
    "trend": null
   },
@@ -17792,7 +18510,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 284
+    "2026-12-22": 284,
+    "2026-12-23": 284
    },
    "trend": null
   },
@@ -17814,7 +18533,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 270
+    "2026-12-22": 270,
+    "2026-12-23": 270
    },
    "trend": null
   },
@@ -17837,7 +18557,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 260
+    "2026-12-22": 260,
+    "2026-12-23": 260
    },
    "trend": null
   },
@@ -17861,7 +18582,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 242
+    "2026-12-22": 242,
+    "2026-12-23": 242
    },
    "trend": null
   },
@@ -17887,7 +18609,8 @@ window.TOPREPO={
     "Drone"
    ],
    "history": {
-    "2026-12-22": 204
+    "2026-12-22": 204,
+    "2026-12-23": 204
    },
    "trend": null
   },
@@ -17912,7 +18635,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 190
+    "2026-12-22": 190,
+    "2026-12-23": 190
    },
    "trend": null
   },
@@ -17944,7 +18668,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 10922
+    "2026-12-22": 10922,
+    "2026-12-23": 10922
    },
    "trend": null
   },
@@ -17971,7 +18696,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 3372
+    "2026-12-22": 3372,
+    "2026-12-23": 3378
    },
    "trend": null
   },
@@ -17990,7 +18716,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 3372
+    "2026-12-22": 3372,
+    "2026-12-23": 3374
    },
    "trend": null
   },
@@ -18022,7 +18749,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 2388
+    "2026-12-22": 2388,
+    "2026-12-23": 2390
    },
    "trend": null
   },
@@ -18050,7 +18778,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 1723
+    "2026-12-22": 1723,
+    "2026-12-23": 1723
    },
    "trend": null
   },
@@ -18079,7 +18808,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 1589
+    "2026-12-22": 1589,
+    "2026-12-23": 1589
    },
    "trend": null
   },
@@ -18098,7 +18828,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 1120
+    "2026-12-22": 1120,
+    "2026-12-23": 1120
    },
    "trend": null
   },
@@ -18122,7 +18853,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 1009
+    "2026-12-22": 1009,
+    "2026-12-23": 1012
    },
    "trend": null
   },
@@ -18148,7 +18880,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 943
+    "2026-12-22": 943,
+    "2026-12-23": 944
    },
    "trend": null
   },
@@ -18170,7 +18903,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 902
+    "2026-12-22": 902,
+    "2026-12-23": 903
    },
    "trend": null
   },
@@ -18194,7 +18928,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 868
+    "2026-12-22": 868,
+    "2026-12-23": 868
    },
    "trend": null
   },
@@ -18222,7 +18957,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 682
+    "2026-12-22": 682,
+    "2026-12-23": 682
    },
    "trend": null
   },
@@ -18251,7 +18987,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 657
+    "2026-12-22": 657,
+    "2026-12-23": 657
    },
    "trend": null
   },
@@ -18282,7 +19019,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 640
+    "2026-12-22": 640,
+    "2026-12-23": 640
    },
    "trend": null
   },
@@ -18313,7 +19051,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 625
+    "2026-12-22": 625,
+    "2026-12-23": 625
    },
    "trend": null
   },
@@ -18339,7 +19078,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 615
+    "2026-12-22": 615,
+    "2026-12-23": 615
    },
    "trend": null
   },
@@ -18369,7 +19109,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 607
+    "2026-12-22": 607,
+    "2026-12-23": 607
    },
    "trend": null
   },
@@ -18396,7 +19137,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 598
+    "2026-12-22": 598,
+    "2026-12-23": 598
    },
    "trend": null
   },
@@ -18425,7 +19167,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 557
+    "2026-12-22": 557,
+    "2026-12-23": 557
    },
    "trend": null
   },
@@ -18445,7 +19188,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 511
+    "2026-12-22": 511,
+    "2026-12-23": 511
    },
    "trend": null
   },
@@ -18465,7 +19209,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 507
+    "2026-12-22": 507,
+    "2026-12-23": 507
    },
    "trend": null
   },
@@ -18490,7 +19235,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 505
+    "2026-12-22": 505,
+    "2026-12-23": 505
    },
    "trend": null
   },
@@ -18513,7 +19259,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 499
+    "2026-12-22": 499,
+    "2026-12-23": 499
    },
    "trend": null
   },
@@ -18536,7 +19283,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 436
+    "2026-12-22": 436,
+    "2026-12-23": 436
    },
    "trend": null
   },
@@ -18561,7 +19309,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 416
+    "2026-12-22": 416,
+    "2026-12-23": 416
    },
    "trend": null
   },
@@ -18593,7 +19342,8 @@ window.TOPREPO={
     "SLAM"
    ],
    "history": {
-    "2026-12-22": 410
+    "2026-12-22": 410,
+    "2026-12-23": 410
    },
    "trend": null
   },
@@ -18616,7 +19366,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 400
+    "2026-12-22": 400,
+    "2026-12-23": 400
    },
    "trend": null
   },
@@ -18647,7 +19398,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 382
+    "2026-12-22": 382,
+    "2026-12-23": 382
    },
    "trend": null
   },
@@ -18666,7 +19418,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 363
+    "2026-12-22": 363,
+    "2026-12-23": 363
    },
    "trend": null
   },
@@ -18688,7 +19441,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 338
+    "2026-12-22": 338,
+    "2026-12-23": 338
    },
    "trend": null
   },
@@ -18719,7 +19473,8 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 315
+    "2026-12-22": 315,
+    "2026-12-23": 315
    },
    "trend": null
   },
@@ -18738,7 +19493,207 @@ window.TOPREPO={
     "Robots"
    ],
    "history": {
-    "2026-12-22": 308
+    "2026-12-22": 308,
+    "2026-12-23": 304
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOT2LqbA",
+   "name": "scenario-labs/skills",
+   "desc": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+   "topics": [
+    "agent-skills",
+    "blender",
+    "claude-code",
+    "claude-skills",
+    "codex",
+    "game-assets",
+    "game-development",
+    "generative-ai",
+    "image-generation",
+    "mcp",
+    "model-context-protocol",
+    "skills-sh",
+    "unity",
+    "unreal-engine",
+    "video-generation"
+   ],
+   "lang": "Python",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "AI",
+    "MCP",
+    "Video"
+   ],
+   "history": {
+    "2026-12-22": 5894,
+    "2026-12-23": 5962
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOUbKeFQ",
+   "name": "HuskerMinion/techo5",
+   "desc": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
+   "topics": [
+    "cronos",
+    "echo-show",
+    "esphome",
+    "home-assistant",
+    "mt8163",
+    "voice-assistant",
+    "alexa-alternative",
+    "alpine-linux",
+    "echo-show-5",
+    "firmware",
+    "linux",
+    "local-first",
+    "microwakeword",
+    "ota-updates",
+    "privacy"
+   ],
+   "lang": "Go",
+   "country": "Chưa rõ",
+   "cats": [
+    "Khác"
+   ],
+   "history": {
+    "2026-12-22": 1859,
+    "2026-12-23": 1901
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOPjhuBw",
+   "name": "HiveForensics-AI/knolo-core",
+   "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+   "topics": [
+    "deterministic-search",
+    "knolo",
+    "agent-skills",
+    "ai-agents",
+    "knowledge-bases",
+    "knowledge-sharing",
+    "llm",
+    "local-first-ai",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "multi-agent-systems",
+    "provenance",
+    "rag",
+    "retrieval-engineering"
+   ],
+   "lang": "JavaScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "LLM",
+    "MCP",
+    "RAG"
+   ],
+   "history": {
+    "2026-12-22": 1298,
+    "2026-12-23": 1347
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOVTFxXw",
+   "name": "anomalyco/rune",
+   "desc": "Rune: Native UI framework",
+   "topics": [],
+   "lang": "Rust",
+   "country": "Chưa rõ",
+   "cats": [
+    "Khác"
+   ],
+   "history": {
+    "2026-12-22": 13770,
+    "2026-12-23": 14001
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzMjI0Nzg5NTQ=",
+   "name": "davemlz/eemont",
+   "desc": "A python package that extends Google Earth Engine.",
+   "topics": [
+    "google-earth-engine",
+    "earth-engine",
+    "google",
+    "remote-sensing",
+    "gis",
+    "geographic-information-systems",
+    "python",
+    "python3",
+    "raster",
+    "satellite-imagery",
+    "satellite-images",
+    "spectral-indices"
+   ],
+   "lang": "Python",
+   "country": "Đức",
+   "cats": [
+    "GIS",
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 459,
+    "2026-12-23": 459
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNTc3NTUxNDc=",
+   "name": "PlantSimulationLab/Helios",
+   "desc": "Open-source 3D simulator of plants and their environment: functional-structural plant modeling (FSPM), dynamic plant models, ray-traced radiation, photosynthesis, stomatal conductance, energy balance/ET, synthetic auto-annotated LiDAR and camera imagery, and plant digital twins. C++ with a Python API (PyHelios).",
+   "topics": [
+    "crop-modelling",
+    "evapotranspiration",
+    "fspm",
+    "photosynthesis",
+    "plant-modeling",
+    "plant-phenotyping",
+    "ray-tracing",
+    "remote-sensing",
+    "synthetic-data-generation",
+    "3d-plant-simulation",
+    "digital-twin"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Digital Twin",
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 123,
+    "2026-12-23": 123
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMjYzMzUyNzQ=",
+   "name": "EO-College/tomography_tutorial",
+   "desc": "A tutorial for Synthetic Aperture Radar Tomography",
+   "topics": [
+    "python",
+    "gdal",
+    "sar",
+    "remote-sensing",
+    "earth-observation",
+    "tomography"
+   ],
+   "lang": "Jupyter Notebook",
+   "country": "Chưa rõ",
+   "cats": [
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 134,
+    "2026-12-23": 134
    },
    "trend": null
   }
