@@ -19,3 +19,7 @@ Tải ZIP từ nút Code, giải nén và mở `index.html`, hoặc chạy `pyth
 ## Kiểm thử
 
 Sau khi có data.js, chạy `python -m pip install playwright`, `python -m playwright install chromium` và `python tests/browser.py`. Bộ kiểm thử dùng ba chiều rộng màn hình và chặn truy cập mạng để kiểm tra bản cục bộ.
+
+## Giấy phép
+
+© 2026 Long Ngo · [Giấy phép MIT](LICENSE) áp dụng cho mã nguồn TopRepo.
