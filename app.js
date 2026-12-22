@@ -18,7 +18,7 @@ const fmt=n=>n.toLocaleString('vi-VN');
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const fold=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('đ','d');
 const colors={Python:'#3679b4',TypeScript:'#3178c6',JavaScript:'#eed539',Go:'#00acc6',Rust:'#d78b64','C++':'#ee5689',Java:'#bd7324'};
-const options=['Tất cả','AI','Agent','MCP','LLM','RAG','Video','Giọng nói','Khác'];
+const options=['Tất cả','AI','Agent','MCP','LLM','RAG','Video','Giọng nói','Map','GIS','GeoAI','Spatial Data','Remote sensing','EarthAI','Digital Twin','SLAM','Drone','Robots','Khác'];
 let data=window.TOPREPO||{updated:"1970-01-01",rows:[]},cat=options[0],only=false,limit=25,book=new Set();
 try{book=new Set(JSON.parse(localStorage.toprepoSaved||'[]'))}catch{}
 function show(dataset,source){
@@ -39,15 +39,18 @@ function render(){
  const prev=new Date(Date.parse(day)-86400000*(period||1)).toISOString().slice(0,10);
  const q=fold($('query').value.trim());
  let total=0;
- const rows=data.rows.map(r=>{
+ const matches=data.rows.map(r=>{
    const stars=r.history[day],compare=r.history[prev];
    total+=stars;
    return {...r,stars,gain:compare!=null?stars-compare:period<=1?r.trend:null,external:compare==null&&r.trend!=null};
- }).filter(r=>(!only||book.has(r.name))&&(cat===options[0]||r.cats.includes(cat))&&
+ }).filter(r=>(!only||book.has(r.name))&&
    (!$('lang').value||r.lang===$('lang').value)&&(!$('country').value||r.country===$('country').value)&&
-   fold([r.name,r.desc,r.topics,r.cats].join(' ')).includes(q))
+   fold([r.name,r.desc,r.topics,r.cats].join(' ')).includes(q));
+ const rows=matches.filter(r=>cat===options[0]||r.cats.includes(cat))
  .sort((a,b)=>(period&&((b.gain??-Infinity)-(a.gain??-Infinity)))||b.stars-a.stars);
- $('cats').innerHTML=options.filter(c=>c===options[0]||data.rows.some(r=>r.cats.includes(c))).map(c=>'<button class="'+(cat===c?'active':'')+'">'+c+'</button>').join('');
+ const counts=new Map([[options[0],matches.length]]);
+ for(const row of matches)for(const c of row.cats)counts.set(c,(counts.get(c)||0)+1);
+ $('cats').innerHTML=options.map(c=>`<button class="${cat===c?'active':''}" aria-pressed="${cat===c}" data-count="${fmt(counts.get(c)||0)}">${c}</button>`).join('');
  $('stats').innerHTML='<strong>'+fmt(data.rows.length)+'</strong> repo <em></em>'+icon('star')+' <strong>'+fmt(total)+'</strong> tổng sao';
  $('all').classList.toggle('active',!only);$('saved').classList.toggle('active',only);
  $('count').textContent=book.size||'';
