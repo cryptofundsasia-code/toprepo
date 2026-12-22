@@ -1,5 +1,5 @@
 window.TOPREPO={
- "updated": "2026-12-22T15:17+07:00",
+ "updated": "2026-12-22T15:40+07:00",
  "rows": [
   {
    "id": "R_kgDOQ536sA",
@@ -30,7 +30,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 53799
+    "2026-12-22": 53827
    },
    "trend": 753
   },
@@ -52,7 +52,7 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 9547
+    "2026-12-22": 9585
    },
    "trend": 1926
   },
@@ -72,7 +72,7 @@ window.TOPREPO={
     "Khác"
    ],
    "history": {
-    "2026-12-22": 7383
+    "2026-12-22": 7422
    },
    "trend": 1839
   },
@@ -97,7 +97,7 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 4430
+    "2026-12-22": 4453
    },
    "trend": 1134
   },
@@ -129,7 +129,7 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 133684
+    "2026-12-22": 133716
    },
    "trend": 1640
   },
@@ -159,7 +159,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 12815
+    "2026-12-22": 12831
    },
    "trend": 793
   },
@@ -188,7 +188,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 41974
+    "2026-12-22": 41986
    },
    "trend": 311
   },
@@ -210,7 +210,7 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 12148
+    "2026-12-22": 12160
    },
    "trend": 678
   },
@@ -243,7 +243,7 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 5881
+    "2026-12-22": 5894
    },
    "trend": 115
   },
@@ -270,7 +270,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 326487
+    "2026-12-22": 326494
    },
    "trend": 616
   },
@@ -301,7 +301,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 23562
+    "2026-12-22": 23566
    },
    "trend": 442
   },
@@ -332,7 +332,7 @@ window.TOPREPO={
     "Khác"
    ],
    "history": {
-    "2026-12-22": 1849
+    "2026-12-22": 1859
    },
    "trend": 159
   },
@@ -366,7 +366,7 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 1288
+    "2026-12-22": 1298
    },
    "trend": 471
   },
@@ -381,7 +381,7 @@ window.TOPREPO={
     "Khác"
    ],
    "history": {
-    "2026-12-22": 13749
+    "2026-12-22": 13770
    },
    "trend": 221
   },
@@ -402,7 +402,7 @@ window.TOPREPO={
     "AI"
    ],
    "history": {
-    "2026-12-22": 11834
+    "2026-12-22": 11842
    },
    "trend": 396
   },
@@ -436,7 +436,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 78405
+    "2026-12-22": 78423
    },
    "trend": 137
   },
@@ -451,7 +451,7 @@ window.TOPREPO={
     "Khác"
    ],
    "history": {
-    "2026-12-22": 12735
+    "2026-12-22": 12750
    },
    "trend": 505
   },
@@ -485,7 +485,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 188669
+    "2026-12-22": 188672
    },
    "trend": null
   },
@@ -517,7 +517,7 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 180513
+    "2026-12-22": 180514
    },
    "trend": null
   },
@@ -550,7 +550,7 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 123777
+    "2026-12-22": 123780
    },
    "trend": null
   },
@@ -582,7 +582,7 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 110361
+    "2026-12-22": 110363
    },
    "trend": null
   },
@@ -614,7 +614,7 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 100240
+    "2026-12-22": 100246
    },
    "trend": null
   },
@@ -672,7 +672,7 @@ window.TOPREPO={
     "Agent"
    ],
    "history": {
-    "2026-12-22": 86598
+    "2026-12-22": 86605
    },
    "trend": null
   },
@@ -704,7 +704,7 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 81608
+    "2026-12-22": 81609
    },
    "trend": null
   },
@@ -722,7 +722,7 @@ window.TOPREPO={
     "AI"
    ],
    "history": {
-    "2026-12-22": 77686
+    "2026-12-22": 77688
    },
    "trend": null
   },
@@ -782,7 +782,7 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 48455
+    "2026-12-22": 48456
    },
    "trend": null
   },
@@ -957,7 +957,7 @@ window.TOPREPO={
     "AI"
    ],
    "history": {
-    "2026-12-22": 31549
+    "2026-12-22": 31551
    },
    "trend": null
   },
@@ -1045,7 +1045,8 @@ window.TOPREPO={
    "lang": "Python",
    "country": "Chưa rõ",
    "cats": [
-    "AI"
+    "AI",
+    "Robots"
    ],
    "history": {
     "2026-12-22": 30589
@@ -1141,7 +1142,7 @@ window.TOPREPO={
     "AI"
    ],
    "history": {
-    "2026-12-22": 29448
+    "2026-12-22": 29449
    },
    "trend": null
   },
@@ -1342,7 +1343,7 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 23128
+    "2026-12-22": 23126
    },
    "trend": null
   },
@@ -1466,7 +1467,8 @@ window.TOPREPO={
    "country": "Chưa rõ",
    "cats": [
     "AI",
-    "LLM"
+    "LLM",
+    "Robots"
    ],
    "history": {
     "2026-12-22": 22285
@@ -1654,7 +1656,7 @@ window.TOPREPO={
     "Agent"
    ],
    "history": {
-    "2026-12-22": 298538
+    "2026-12-22": 298549
    },
    "trend": null
   },
@@ -1718,7 +1720,7 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 222856
+    "2026-12-22": 222862
    },
    "trend": null
   },
@@ -1746,7 +1748,7 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 217957
+    "2026-12-22": 217962
    },
    "trend": null
   },
@@ -1778,7 +1780,7 @@ window.TOPREPO={
     "Agent"
    ],
    "history": {
-    "2026-12-22": 203349
+    "2026-12-22": 203415
    },
    "trend": null
   },
@@ -1813,7 +1815,7 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 163723
+    "2026-12-22": 163730
    },
    "trend": null
   },
@@ -1847,7 +1849,7 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 151072
+    "2026-12-22": 151074
    },
    "trend": null
   },
@@ -1869,7 +1871,7 @@ window.TOPREPO={
     "Agent"
    ],
    "history": {
-    "2026-12-22": 145336
+    "2026-12-22": 145335
    },
    "trend": null
   },
@@ -1897,7 +1899,7 @@ window.TOPREPO={
     "Agent"
    ],
    "history": {
-    "2026-12-22": 132203
+    "2026-12-22": 132207
    },
    "trend": null
   },
@@ -1965,7 +1967,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 123621
+    "2026-12-22": 123620
    },
    "trend": null
   },
@@ -1998,7 +2000,7 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 113121
+    "2026-12-22": 113124
    },
    "trend": null
   },
@@ -2032,7 +2034,7 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 111724
+    "2026-12-22": 111731
    },
    "trend": null
   },
@@ -2057,7 +2059,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 110172
+    "2026-12-22": 110175
    },
    "trend": null
   },
@@ -2090,7 +2092,7 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 100716
+    "2026-12-22": 100724
    },
    "trend": null
   },
@@ -2123,7 +2125,7 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 95783
+    "2026-12-22": 95784
    },
    "trend": null
   },
@@ -2157,7 +2159,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 95539
+    "2026-12-22": 95542
    },
    "trend": null
   },
@@ -2258,7 +2260,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 84907
+    "2026-12-22": 84910
    },
    "trend": null
   },
@@ -2292,7 +2294,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 83863
+    "2026-12-22": 83862
    },
    "trend": null
   },
@@ -2321,7 +2323,7 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 83833
+    "2026-12-22": 83840
    },
    "trend": null
   },
@@ -2350,7 +2352,7 @@ window.TOPREPO={
     "Agent"
    ],
    "history": {
-    "2026-12-22": 76792
+    "2026-12-22": 76793
    },
    "trend": null
   },
@@ -2382,7 +2384,7 @@ window.TOPREPO={
     "Agent"
    ],
    "history": {
-    "2026-12-22": 75064
+    "2026-12-22": 75065
    },
    "trend": null
   },
@@ -2415,7 +2417,7 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 75012
+    "2026-12-22": 75011
    },
    "trend": null
   },
@@ -2447,7 +2449,7 @@ window.TOPREPO={
     "Agent"
    ],
    "history": {
-    "2026-12-22": 74940
+    "2026-12-22": 74946
    },
    "trend": null
   },
@@ -2479,7 +2481,7 @@ window.TOPREPO={
     "Agent"
    ],
    "history": {
-    "2026-12-22": 71616
+    "2026-12-22": 71620
    },
    "trend": null
   },
@@ -2512,7 +2514,7 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 70818
+    "2026-12-22": 70819
    },
    "trend": null
   },
@@ -2573,7 +2575,7 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 68663
+    "2026-12-22": 68667
    },
    "trend": null
   },
@@ -2605,7 +2607,7 @@ window.TOPREPO={
     "Agent"
    ],
    "history": {
-    "2026-12-22": 67700
+    "2026-12-22": 67701
    },
    "trend": null
   },
@@ -2649,7 +2651,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 58023
+    "2026-12-22": 58026
    },
    "trend": null
   },
@@ -2681,7 +2683,7 @@ window.TOPREPO={
     "Agent"
    ],
    "history": {
-    "2026-12-22": 56165
+    "2026-12-22": 56166
    },
    "trend": null
   },
@@ -2746,7 +2748,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 507136
+    "2026-12-22": 507165
    },
    "trend": null
   },
@@ -2777,7 +2779,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 214928
+    "2026-12-22": 214931
    },
    "trend": null
   },
@@ -2810,7 +2812,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 163509
+    "2026-12-22": 163511
    },
    "trend": null
   },
@@ -2842,7 +2844,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 163101
+    "2026-12-22": 163109
    },
    "trend": null
   },
@@ -2876,7 +2878,7 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 161701
+    "2026-12-22": 161702
    },
    "trend": null
   },
@@ -2906,7 +2908,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 159940
+    "2026-12-22": 159942
    },
    "trend": null
   },
@@ -2940,7 +2942,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 122832
+    "2026-12-22": 122838
    },
    "trend": null
   },
@@ -2972,7 +2974,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 110215
+    "2026-12-22": 110216
    },
    "trend": null
   },
@@ -3003,7 +3005,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 109033
+    "2026-12-22": 109055
    },
    "trend": null
   },
@@ -3022,7 +3024,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 99469
+    "2026-12-22": 99470
    },
    "trend": null
   },
@@ -3052,7 +3054,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 95984
+    "2026-12-22": 95989
    },
    "trend": null
   },
@@ -3085,7 +3087,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 89976
+    "2026-12-22": 89980
    },
    "trend": null
   },
@@ -3111,7 +3113,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 86834
+    "2026-12-22": 86833
    },
    "trend": null
   },
@@ -3145,7 +3147,7 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 82444
+    "2026-12-22": 82443
    },
    "trend": null
   },
@@ -3177,7 +3179,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 81995
+    "2026-12-22": 81997
    },
    "trend": null
   },
@@ -3255,7 +3257,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 64054
+    "2026-12-22": 64056
    },
    "trend": null
   },
@@ -3288,7 +3290,7 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 61926
+    "2026-12-22": 61927
    },
    "trend": null
   },
@@ -3312,7 +3314,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 61075
+    "2026-12-22": 61074
    },
    "trend": null
   },
@@ -3399,7 +3401,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 50388
+    "2026-12-22": 50390
    },
    "trend": null
   },
@@ -3430,7 +3432,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 50256
+    "2026-12-22": 50257
    },
    "trend": null
   },
@@ -3463,7 +3465,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 49108
+    "2026-12-22": 49132
    },
    "trend": null
   },
@@ -3527,7 +3529,7 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 191017
+    "2026-12-22": 191018
    },
    "trend": null
   },
@@ -3559,7 +3561,7 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 170123
+    "2026-12-22": 170125
    },
    "trend": null
   },
@@ -3592,7 +3594,7 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 150239
+    "2026-12-22": 150240
    },
    "trend": null
   },
@@ -3641,7 +3643,7 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 127024
+    "2026-12-22": 127027
    },
    "trend": null
   },
@@ -3672,7 +3674,7 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 99316
+    "2026-12-22": 99322
    },
    "trend": null
   },
@@ -3702,7 +3704,7 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 90703
+    "2026-12-22": 90704
    },
    "trend": null
   },
@@ -3723,7 +3725,7 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 90594
+    "2026-12-22": 90598
    },
    "trend": null
   },
@@ -3755,7 +3757,7 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 84917
+    "2026-12-22": 84916
    },
    "trend": null
   },
@@ -3785,7 +3787,7 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 83370
+    "2026-12-22": 83378
    },
    "trend": null
   },
@@ -3813,7 +3815,7 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 81911
+    "2026-12-22": 81909
    },
    "trend": null
   },
@@ -3845,7 +3847,7 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 76668
+    "2026-12-22": 76669
    },
    "trend": null
   },
@@ -3874,7 +3876,7 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 69438
+    "2026-12-22": 69475
    },
    "trend": null
   },
@@ -3907,7 +3909,7 @@ window.TOPREPO={
     "MCP"
    ],
    "history": {
-    "2026-12-22": 65499
+    "2026-12-22": 65501
    },
    "trend": null
   },
@@ -3927,7 +3929,7 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 148846
+    "2026-12-22": 148848
    },
    "trend": null
   },
@@ -3987,7 +3989,7 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 58560
+    "2026-12-22": 58561
    },
    "trend": null
   },
@@ -4103,7 +4105,7 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 42488
+    "2026-12-22": 42487
    },
    "trend": null
   },
@@ -4225,7 +4227,7 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 39822
+    "2026-12-22": 39824
    },
    "trend": null
   },
@@ -4258,7 +4260,7 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 39712
+    "2026-12-22": 39713
    },
    "trend": null
   },
@@ -4291,7 +4293,7 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 38514
+    "2026-12-22": 38513
    },
    "trend": null
   },
@@ -4315,7 +4317,7 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 37175
+    "2026-12-22": 37174
    },
    "trend": null
   },
@@ -4335,7 +4337,7 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 35412
+    "2026-12-22": 35413
    },
    "trend": null
   },
@@ -4387,7 +4389,7 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 33743
+    "2026-12-22": 33745
    },
    "trend": null
   },
@@ -4420,7 +4422,7 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 33204
+    "2026-12-22": 33205
    },
    "trend": null
   },
@@ -4453,7 +4455,7 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 30813
+    "2026-12-22": 30814
    },
    "trend": null
   },
@@ -4546,7 +4548,7 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 28718
+    "2026-12-22": 28717
    },
    "trend": null
   },
@@ -4579,7 +4581,7 @@ window.TOPREPO={
     "RAG"
    ],
    "history": {
-    "2026-12-22": 28026
+    "2026-12-22": 28025
    },
    "trend": null
   },
@@ -4598,7 +4600,7 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 80831
+    "2026-12-22": 80838
    },
    "trend": null
   },
@@ -4630,7 +4632,7 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 70115
+    "2026-12-22": 70117
    },
    "trend": null
   },
@@ -4678,7 +4680,7 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 47407
+    "2026-12-22": 47408
    },
    "trend": null
   },
@@ -4793,7 +4795,7 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 33361
+    "2026-12-22": 33364
    },
    "trend": null
   },
@@ -4819,7 +4821,7 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 30472
+    "2026-12-22": 30473
    },
    "trend": null
   },
@@ -4975,7 +4977,7 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 22738
+    "2026-12-22": 22739
    },
    "trend": null
   },
@@ -4999,7 +5001,7 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 21655
+    "2026-12-22": 21656
    },
    "trend": null
   },
@@ -5058,7 +5060,7 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 20470
+    "2026-12-22": 20472
    },
    "trend": null
   },
@@ -5146,7 +5148,7 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 18461
+    "2026-12-22": 18463
    },
    "trend": null
   },
@@ -5702,7 +5704,7 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 90311
+    "2026-12-22": 90320
    },
    "trend": null
   },
@@ -5724,7 +5726,7 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 65274
+    "2026-12-22": 65277
    },
    "trend": null
   },
@@ -5754,7 +5756,7 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 44435
+    "2026-12-22": 44436
    },
    "trend": null
   },
@@ -5787,7 +5789,7 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 31807
+    "2026-12-22": 31815
    },
    "trend": null
   },
@@ -5810,7 +5812,7 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 25631
+    "2026-12-22": 25630
    },
    "trend": null
   },
@@ -5927,7 +5929,7 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 16786
+    "2026-12-22": 16787
    },
    "trend": null
   },
@@ -5958,7 +5960,7 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 13569
+    "2026-12-22": 13570
    },
    "trend": null
   },
@@ -5983,7 +5985,7 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 12900
+    "2026-12-22": 12901
    },
    "trend": null
   },
@@ -6039,7 +6041,7 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 8491
+    "2026-12-22": 8490
    },
    "trend": null
   },
@@ -6561,7 +6563,7 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 4214
+    "2026-12-22": 4215
    },
    "trend": null
   },
@@ -6605,7 +6607,7 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 3953
+    "2026-12-22": 3954
    },
    "trend": null
   },
@@ -6773,7 +6775,7 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 56348
+    "2026-12-22": 56349
    },
    "trend": null
   },
@@ -6818,7 +6820,7 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 27043
+    "2026-12-22": 27044
    },
    "trend": null
   },
@@ -7111,7 +7113,7 @@ window.TOPREPO={
     "Video"
    ],
    "history": {
-    "2026-12-22": 6728
+    "2026-12-22": 6729
    },
    "trend": null
   },
@@ -7223,7 +7225,7 @@ window.TOPREPO={
     "Giọng nói"
    ],
    "history": {
-    "2026-12-22": 4823
+    "2026-12-22": 4824
    },
    "trend": null
   },
@@ -7421,7 +7423,7 @@ window.TOPREPO={
     "LLM"
    ],
    "history": {
-    "2026-12-22": 2803
+    "2026-12-22": 2807
    },
    "trend": null
   },
@@ -7683,6 +7685,11060 @@ window.TOPREPO={
    ],
    "history": {
     "2026-12-22": 1642
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk5MzExMzU=",
+   "name": "Leaflet/Leaflet",
+   "desc": "🍃 number one JavaScript library for interactive maps 🇺🇦",
+   "topics": [
+    "javascript",
+    "leaflet",
+    "maps"
+   ],
+   "lang": "JavaScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 46106
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzMjQ4MjkzNzk=",
+   "name": "organicmaps/organicmaps",
+   "desc": "🍃 Organic Maps is a free Android & iOS offline maps app for more than 12M travelers, tourists, hikers, and cyclists. It uses crowd-sourced OpenStreetMap data and is developed with love by the community. No ads, no tracking, no data collection, no crapware. Please donate to support the development!",
+   "topics": [
+    "ios",
+    "android",
+    "privacy",
+    "cpp",
+    "java",
+    "objective-c",
+    "maps",
+    "mobile-app",
+    "mobile",
+    "offline-maps",
+    "cyclists",
+    "hikers",
+    "travelers",
+    "tourists",
+    "offline"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 16411
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk0ODc2NDY1Mg==",
+   "name": "react-native-maps/react-native-maps",
+   "desc": "React Native Mapview component for iOS + Android",
+   "topics": [
+    "react-native",
+    "maps",
+    "google-maps"
+   ],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 16019
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxOTA4MjcxNQ==",
+   "name": "microg/GmsCore",
+   "desc": "Free implementation of Play Services",
+   "topics": [
+    "java",
+    "android",
+    "microg",
+    "google-cloud-messaging",
+    "maps",
+    "auth",
+    "geolocation",
+    "google",
+    "cloud-messaging",
+    "push-notifications",
+    "kotlin",
+    "kotlin-android",
+    "firebase",
+    "mobile"
+   ],
+   "lang": "Java",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 15861
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk0ODAzMDIwNA==",
+   "name": "visgl/deck.gl",
+   "desc": "WebGL2 powered visualization framework",
+   "topics": [
+    "webgl",
+    "data-visualization",
+    "javascript",
+    "visualization",
+    "python",
+    "geospatial-analysis",
+    "maps"
+   ],
+   "lang": "TypeScript",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 14913
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk0NzIzMjQ4",
+   "name": "openlayers/openlayers",
+   "desc": "OpenLayers",
+   "topics": [
+    "openlayers",
+    "javascript",
+    "maps"
+   ],
+   "lang": "JavaScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 12715
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk4NjI5NDE3",
+   "name": "mapbox/mapbox-gl-js",
+   "desc": "Interactive, thoroughly customizable maps in the browser, powered by vector tiles and WebGL",
+   "topics": [
+    "3d",
+    "javascript",
+    "maps",
+    "webgl",
+    "priority"
+   ],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 12527
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOLk7NSQ",
+   "name": "Freika/dawarich",
+   "desc": "Your favorite self-hostable alternative to Google Timeline (Google Location History)",
+   "topics": [
+    "google-maps",
+    "maps",
+    "self-hosted",
+    "homelab",
+    "owntracks",
+    "gpslogger",
+    "timeline",
+    "memory",
+    "hacktoberfest"
+   ],
+   "lang": "Ruby",
+   "country": "Đức",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 11192
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk5OTUyMTM0",
+   "name": "python-visualization/folium",
+   "desc": "Python Data. Leaflet.js Maps. ",
+   "topics": [
+    "data-science",
+    "data-visualization",
+    "javascript",
+    "maps",
+    "python"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 7423
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOK5QfTg",
+   "name": "hyperknot/openfreemap",
+   "desc": "Free and open-source map hosting solution with custom styles for websites and apps, using OpenStreetMap data",
+   "topics": [
+    "maplibre",
+    "maplibre-gl-js",
+    "maps",
+    "openstreetmap",
+    "osm",
+    "vector-tiles",
+    "geospatial",
+    "gis",
+    "mapping"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Map",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 6792
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzNjkzNTE1MjY=",
+   "name": "mark-when/antemeridiem",
+   "desc": "Ante Meridiem - markwhen and markdown editor",
+   "topics": [
+    "markdown",
+    "timeline",
+    "calendar",
+    "maps",
+    "markwhen",
+    "events",
+    "visualization",
+    "gantt",
+    "editor",
+    "gantt-chart",
+    "gantt-diagram",
+    "project",
+    "project-management",
+    "vscode",
+    "vscode-extension"
+   ],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 4889
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk1MDk2ODY5Mg==",
+   "name": "maptalks/maptalks.js",
+   "desc": "A light and plugable JavaScript library for integrated 2D/3D maps.",
+   "topics": [
+    "javascript",
+    "maps",
+    "map",
+    "gis",
+    "maptalks"
+   ],
+   "lang": "HTML",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 4539
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNzUxMTk5",
+   "name": "geoserver/geoserver",
+   "desc": "Official GeoServer repository",
+   "topics": [
+    "web",
+    "mapping",
+    "web-mapping",
+    "java",
+    "geoserver",
+    "wms",
+    "wfs",
+    "wps",
+    "wcs",
+    "maps"
+   ],
+   "lang": "Java",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 4517
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDORMn7qQ",
+   "name": "yousifamanuel/terraink",
+   "desc": "Terraink: The Cartographic Poster Engine that creates unique and customizable map posters",
+   "topics": [
+    "maps",
+    "poster",
+    "terraink",
+    "openstreetmap",
+    "reactjs",
+    "webapp",
+    "wallpaper"
+   ],
+   "lang": "TypeScript",
+   "country": "Đức",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 4356
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk2NTIwOTQ3Nw==",
+   "name": "WebODM/WebODM",
+   "desc": "User-friendly, commercial-grade software for processing aerial imagery. ✈️ Download it for free!",
+   "topics": [
+    "drone",
+    "photogrammetry",
+    "point-cloud",
+    "maps",
+    "uav"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone",
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 4341
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMDUzNjM3MjY=",
+   "name": "maplibre/martin",
+   "desc": "Blazing fast and lightweight PostGIS, MBtiles and PMtiles tile server, tile generation, and mbtiles tooling.",
+   "topics": [
+    "rust",
+    "webserver",
+    "postgresql",
+    "postgis",
+    "mapbox-vector-tile",
+    "mapbox-gl",
+    "mapbox-gl-js",
+    "vector-tiles",
+    "leaflet",
+    "maps",
+    "mbtiles",
+    "pmtiles",
+    "maplibre",
+    "maplibre-gl-js"
+   ],
+   "lang": "Rust",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 4148
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOLKY-tQ",
+   "name": "open-wanderer/wanderer",
+   "desc": "wanderer is a self-hosted trail database. Save your adventures!",
+   "topics": [
+    "gps",
+    "meilisearch",
+    "pocketbase",
+    "selfhosted",
+    "sveltekit",
+    "biking",
+    "hiking",
+    "maps"
+   ],
+   "lang": "Go",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 4116
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNTg1NzU2Nzk=",
+   "name": "antvis/L7",
+   "desc": "🌎 A high-performance engine for geospatial visual analytics, built for compliance, simplicity, and clarity.",
+   "topics": [
+    "webgl",
+    "gis",
+    "data-visualization",
+    "mapbox",
+    "geospatial",
+    "map",
+    "3d",
+    "geojson",
+    "antv",
+    "point",
+    "polygon",
+    "amap",
+    "javascript",
+    "maps"
+   ],
+   "lang": "TypeScript",
+   "country": "Trung Quốc",
+   "cats": [
+    "GIS",
+    "Map",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 4101
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMDExMzAzMA==",
+   "name": "googlemaps/android-maps-utils",
+   "desc": "Maps SDK for Android Utility Library",
+   "topics": [
+    "android",
+    "maps",
+    "kml",
+    "geojson",
+    "heat-maps",
+    "google-maps",
+    "utility-library",
+    "marker-clustering"
+   ],
+   "lang": "Kotlin",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 3620
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk4MzgyNzg5NA==",
+   "name": "zcreativelabs/react-simple-maps",
+   "desc": "Composable SVG map charts for data visualization in React",
+   "topics": [
+    "nodejs",
+    "react",
+    "svg",
+    "visualization",
+    "mapping",
+    "choropleth",
+    "choropleth-map",
+    "choropleth-maps",
+    "d3-geo",
+    "data-visualisation",
+    "data-visualization",
+    "dataviz",
+    "dataviz-tools",
+    "datavizualization",
+    "geospatial"
+   ],
+   "lang": "TypeScript",
+   "country": "Thụy Sĩ",
+   "cats": [
+    "Map",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 3394
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk2OTk5NDA0Mw==",
+   "name": "openmaptiles/openmaptiles",
+   "desc": "OpenMapTiles Vector Tile Schema Implementation",
+   "topics": [
+    "vector-tiles",
+    "openstreetmap",
+    "maps",
+    "openstreetmap-data",
+    "tiles"
+   ],
+   "lang": "PLpgSQL",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 3272
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyMTUxNTQyNzY=",
+   "name": "kylecorry31/Trail-Sense",
+   "desc": "An offline multi-tool Android app for hiking, backpacking, camping, wilderness survival, foraging, and hunting.",
+   "topics": [
+    "android",
+    "barometer",
+    "altimeter",
+    "compass",
+    "gps",
+    "sensors",
+    "survival",
+    "wilderness",
+    "hiking",
+    "weather-forecasting",
+    "navigation",
+    "weather",
+    "camping",
+    "backpacking",
+    "astronomy"
+   ],
+   "lang": "Kotlin",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 3111
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOS7JZew",
+   "name": "PimpinPumpkin/Vela",
+   "desc": "Maps and turn-by-turn navigation for Android without Google Play Services: the best of open map data, with Google lookups by choice. Runs on degoogled phones and can avoid Flock cameras",
+   "topics": [
+    "android",
+    "degoogle",
+    "degoogled",
+    "foss",
+    "grapheneos",
+    "maps",
+    "navigation",
+    "android-auto",
+    "jetpack-compose",
+    "maplibre",
+    "openstreetmap",
+    "privacy",
+    "newpipe",
+    "osm",
+    "overture"
+   ],
+   "lang": "Kotlin",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 3108
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk0NDY1MzMzNA==",
+   "name": "googlemaps/google-maps-services-js",
+   "desc": "Node.js client library for Google Maps API Web Services",
+   "topics": [
+    "javascript",
+    "nodejs",
+    "google",
+    "maps",
+    "geocode",
+    "elevation",
+    "directions",
+    "places",
+    "client-library",
+    "hacktoberfest"
+   ],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 3060
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMTkwODI5NDg=",
+   "name": "fleaflet/flutter_map",
+   "desc": "Flutter's №1 non-commercially aimed map client: it's easy-to-use, versatile, vendor-free, fully cross-platform, and 100% pure-Flutter",
+   "topics": [
+    "flutter",
+    "library",
+    "maps",
+    "flutter-map"
+   ],
+   "lang": "Dart",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 3030
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzMTI5ODIzMzU=",
+   "name": "headwaymaps/headway",
+   "desc": "Self-hostable maps stack, powered by OpenStreetMap.",
+   "topics": [
+    "geocoding",
+    "maps",
+    "openstreetmap",
+    "routing",
+    "directions",
+    "geospatial",
+    "navigation"
+   ],
+   "lang": "Rust",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 3026
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOIXgbug",
+   "name": "f5/unovis",
+   "desc": "Modular data visualization framework for React, Angular, Svelte, Vue, and vanilla TypeScript or JavaScript",
+   "topics": [
+    "data-visualization",
+    "charts",
+    "maps",
+    "graphs",
+    "angular",
+    "react",
+    "svelte",
+    "vue",
+    "solid"
+   ],
+   "lang": "TypeScript",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 2879
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk2NzcyNjkyMQ==",
+   "name": "maplibre/maputnik",
+   "desc": "An open source visual editor for the 'MapLibre Style Specification'",
+   "topics": [
+    "maps",
+    "cartography",
+    "mapping",
+    "vector-tiles",
+    "geo",
+    "geospatial",
+    "maputnik",
+    "gis",
+    "maplibre",
+    "maplibre-gl-js",
+    "hacktoberfest"
+   ],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Map",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 2683
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzMTQ1NTM0MjY=",
+   "name": "maplibre/maplibre-native",
+   "desc": "MapLibre Native - Interactive vector tile maps for iOS, Android and other platforms.",
+   "topics": [
+    "vector-tiles",
+    "maplibre",
+    "maps"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 2359
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOGPvCOw",
+   "name": "onthegomap/planetiler",
+   "desc": "Flexible tool to build planet-scale vector tilesets from OpenStreetMap data fast",
+   "topics": [
+    "vector-tiles",
+    "openstreetmap",
+    "osm",
+    "maps",
+    "overture"
+   ],
+   "lang": "Java",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 2299
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMzcwODgyNg==",
+   "name": "MRPT/mrpt",
+   "desc": ":zap: The Mobile Robot Programming Toolkit (MRPT)",
+   "topics": [
+    "mrpt",
+    "c-plus-plus",
+    "mobile-robotics",
+    "slam",
+    "autonomous-driving",
+    "computer-vision",
+    "mobile-robots",
+    "maps",
+    "robot-programming",
+    "robot-motion-estimate",
+    "robot-framework",
+    "particle-filter",
+    "robotics"
+   ],
+   "lang": "C++",
+   "country": "Tây Ban Nha",
+   "cats": [
+    "Map",
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 2188
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzNzk4ODM1MDI=",
+   "name": "joewdavies/geoblender",
+   "desc": "Tutorials for making 3D-looking maps with Blender and QGIS",
+   "topics": [
+    "blender",
+    "qgis",
+    "gis",
+    "maps"
+   ],
+   "lang": "HTML",
+   "country": "Tây Ban Nha",
+   "cats": [
+    "GIS",
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 1891
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk5MDEyNzc=",
+   "name": "pelicanmapping/osgearth",
+   "desc": "3D Maps & Terrain SDK (C++)",
+   "topics": [
+    "osgearth",
+    "openscenegraph",
+    "gis",
+    "3d-graphics",
+    "terrain-visualization",
+    "cpp17",
+    "maps",
+    "opengl",
+    "openstreetmap"
+   ],
+   "lang": "C",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "GIS",
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 1845
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNjQwODg3OA==",
+   "name": "Leaflet/Leaflet.heat",
+   "desc": "A tiny, simple and fast heatmap plugin for Leaflet.",
+   "topics": [
+    "heatmap",
+    "leaflet",
+    "leaflet-plugins",
+    "maps",
+    "visualization"
+   ],
+   "lang": "JavaScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 1665
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk1MjgyNTk2",
+   "name": "SciTools/cartopy",
+   "desc": "Cartopy - a cartographic python library with matplotlib support",
+   "topics": [
+    "cartopy",
+    "matplotlib",
+    "python",
+    "geometry",
+    "maps",
+    "spatial",
+    "projections"
+   ],
+   "lang": "Python",
+   "country": "Anh",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 1630
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOK2rSRg",
+   "name": "placemark/placemark",
+   "desc": "A flexible web-based editor, converter, visualization tool, for geospatial data",
+   "topics": [
+    "geojson",
+    "geospatial",
+    "maps"
+   ],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 1483
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk0MTU5ODE3Ng==",
+   "name": "Viglino/ol-ext",
+   "desc": "Cool extensions for Openlayers (ol) - animated clusters, CSS popup, Font Awesome symbol renderer, charts for statistical map (pie/bar), layer switcher, wikipedia layer, animations, canvas filters.",
+   "topics": [
+    "javascript",
+    "maps",
+    "openlayers",
+    "animation",
+    "layer-switcher",
+    "chart",
+    "ol"
+   ],
+   "lang": "JavaScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 1363
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOGyP-Uw",
+   "name": "googlemaps/android-maps-compose",
+   "desc": "Jetpack Compose composables for the Maps SDK for Android",
+   "topics": [
+    "android",
+    "kotlin",
+    "jetpack-compose",
+    "google-maps",
+    "maps",
+    "language-extension"
+   ],
+   "lang": "Kotlin",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 1319
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyMjk0NDA4MTI=",
+   "name": "hishizuka/pizero_bikecomputer",
+   "desc": "An open-source bike computer with GPS and ANT+ capabilities, based on the Raspberry Pi Zero (W, WH, 2 W) or the Compute Module Zero (CM0). It also includes offline maps and navigation.",
+   "topics": [
+    "raspberry-pi",
+    "power-meter",
+    "cycling",
+    "python",
+    "gps",
+    "fit",
+    "tcx",
+    "sensor",
+    "antplus",
+    "pyqt5",
+    "bike",
+    "bicycle",
+    "offline-maps",
+    "gps-tracking",
+    "bicycle-computer"
+   ],
+   "lang": "Python",
+   "country": "Nhật Bản",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 1301
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOHqhHvQ",
+   "name": "JamesLMilner/terra-draw",
+   "desc": "A library for drawing on maps that supports Mapbox, MapLibre, Google Maps, OpenLayers and Leaflet out the box ",
+   "topics": [
+    "draw",
+    "geojson",
+    "google-maps-api",
+    "leaflet",
+    "map",
+    "mapbox-gl",
+    "maps",
+    "drawing",
+    "maplibre",
+    "polygon",
+    "geodesic",
+    "geojson-editor",
+    "geometry",
+    "maplibre-gl-js"
+   ],
+   "lang": "TypeScript",
+   "country": "Anh",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 1158
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOTCSrMw",
+   "name": "bilawalsidhu/gods-eye-view",
+   "desc": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
+   "topics": [
+    "3d-globe",
+    "cesium",
+    "flight-tracking",
+    "geospatial",
+    "geospatial-intelligence",
+    "gis",
+    "osint",
+    "photogrammetry",
+    "satellite-tracking",
+    "spatial-intelligence",
+    "webgl",
+    "worldview"
+   ],
+   "lang": "JavaScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 69949
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzNjA2NzM4",
+   "name": "CesiumGS/cesium",
+   "desc": "An open-source JavaScript library for world-class 3D globes and maps :earth_americas:",
+   "topics": [
+    "3d",
+    "geospatial",
+    "gis",
+    "3d-tiles",
+    "cesium",
+    "3d-globe",
+    "gltf",
+    "czml",
+    "webgl"
+   ],
+   "lang": "JavaScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 16107
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDORezhhQ",
+   "name": "BigBodyCobain/Shadowbroker",
+   "desc": "Open-source intelligence for the global theater. Track everything from the corporate/private jets of the wealthy, and spy satellites, to seismic events in one unified interface. Hook an AI agent up to have it parse through data and find previously unseen correlations. The knowledge is available to all but rarely aggregated in the open, until now.",
+   "topics": [
+    "osint",
+    "osint-resources",
+    "asdb",
+    "cctv",
+    "cctv-cameras",
+    "cctv-surveillance",
+    "earthquake-visualization",
+    "elonjet",
+    "sattelite",
+    "sattelite-imagery",
+    "sdr",
+    "ads-b",
+    "adsb",
+    "aircraft",
+    "aircraft-tracking"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS"
+   ],
+   "history": {
+    "2026-12-22": 11984
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOThuJPg",
+   "name": "DeanChensj/jiangshan-map",
+   "desc": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
+   "topics": [
+    "ancient-china",
+    "cartography",
+    "china-map",
+    "chinese-history",
+    "classical-chinese-poetry",
+    "digital-humanities",
+    "gis",
+    "historical-atlas",
+    "historical-map",
+    "interactive-map"
+   ],
+   "lang": "JavaScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 11086
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMzMwMTAzOA==",
+   "name": "Turfjs/turf",
+   "desc": "A modular geospatial engine written in JavaScript and TypeScript",
+   "topics": [
+    "javascript",
+    "algorithm",
+    "computational-geometry",
+    "geojson",
+    "turf",
+    "gis",
+    "typescript",
+    "geospatial",
+    "mapping"
+   ],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 10588
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOSpqjmQ",
+   "name": "opengeos/GeoLibre",
+   "desc": "A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, and inside Jupyter notebooks.",
+   "topics": [
+    "data-science",
+    "geospatial",
+    "maplibre",
+    "maplibre-gl-js",
+    "tauri-app",
+    "duckdb",
+    "geolibre",
+    "gis",
+    "cesium",
+    "mapbox"
+   ],
+   "lang": "TypeScript",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "GIS",
+    "Map",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 9390
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk1ODEzMjU0NA==",
+   "name": "RediSearch/RediSearch",
+   "desc": "A query and indexing engine for Redis, providing secondary indexing, full-text search, vector similarity search and aggregations.",
+   "topics": [
+    "redis",
+    "redis-module",
+    "search",
+    "search-engine",
+    "inverted-index",
+    "fulltext",
+    "vector-database",
+    "geospatial",
+    "gis"
+   ],
+   "lang": "Rust",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 6255
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk2NDA0NTkzNQ==",
+   "name": "gboeing/osmnx",
+   "desc": "Download, model, analyze, and visualize street networks and other geospatial features from OpenStreetMap.",
+   "topics": [
+    "openstreetmap",
+    "gis",
+    "street-networks",
+    "overpass-api",
+    "networkx",
+    "spatial-analysis",
+    "geospatial",
+    "urban-planning",
+    "transportation",
+    "geography",
+    "osmnx",
+    "networks",
+    "spatial-data",
+    "urban",
+    "osm"
+   ],
+   "lang": "Python",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "GIS",
+    "Map",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 5949
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk1ODIyNTc5NA==",
+   "name": "sacridini/Awesome-Geospatial",
+   "desc": "Long list of geospatial tools and resources",
+   "topics": [
+    "awesome-list",
+    "awesome",
+    "spatial-analysis",
+    "spatial-data",
+    "data-analysis",
+    "geospatial-analysis",
+    "remote-sensing",
+    "deep-learning",
+    "earth-observation",
+    "geospatial",
+    "machine-learning",
+    "geoprocessing",
+    "gis",
+    "geotools",
+    "map"
+   ],
+   "lang": "Astro",
+   "country": "Đức",
+   "cats": [
+    "EarthAI",
+    "GIS",
+    "GeoAI",
+    "Map",
+    "Remote sensing",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 5422
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk4Mjk3OTcx",
+   "name": "mbloch/mapshaper",
+   "desc": "Tools for editing Shapefile, GeoJSON, TopoJSON and CSV files",
+   "topics": [
+    "geojson",
+    "topojson",
+    "shapefile",
+    "gis",
+    "csv",
+    "svg"
+   ],
+   "lang": "JavaScript",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "GIS"
+   ],
+   "history": {
+    "2026-12-22": 4226
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNDU4Mzc5MzA=",
+   "name": "gee-community/geemap",
+   "desc": "A Python package for interactive geospatial analysis and visualization with Google Earth Engine.",
+   "topics": [
+    "google-earth-engine",
+    "gis",
+    "remote-sensing",
+    "image-processing",
+    "python",
+    "jupyter-notebook",
+    "ipyleaflet",
+    "mapping",
+    "earth-engine",
+    "ipywidgets",
+    "folium",
+    "jupyter",
+    "colab",
+    "geospatial",
+    "landsat"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Remote sensing",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 4099
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNDI0NTczNw==",
+   "name": "mesa/mesa",
+   "desc": "Mesa is an open-source Python library for agent-based modeling, ideal for simulating complex systems and exploring emergent behaviors.",
+   "topics": [
+    "mesa",
+    "agent-based-modeling",
+    "agent-based-simulation",
+    "simulation-framework",
+    "simulation",
+    "simulation-environment",
+    "complex-systems",
+    "complexity-analysis",
+    "modeling-agents",
+    "spatial-models",
+    "gis"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS"
+   ],
+   "history": {
+    "2026-12-22": 4027
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNTU2MzI3",
+   "name": "mapnik/mapnik",
+   "desc": "Mapnik is an open source toolkit for developing mapping applications",
+   "topics": [
+    "mapnik",
+    "c-plus-plus",
+    "mapping",
+    "cartography",
+    "gis",
+    "wiki",
+    "python",
+    "rendering",
+    "beautiful-maps"
+   ],
+   "lang": "C++",
+   "country": "Anh",
+   "cats": [
+    "GIS",
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 3979
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzNDYxODg0MjE=",
+   "name": "opengeos/leafmap",
+   "desc": "A Python package for interactive mapping and geospatial analysis with minimal coding in a Jupyter environment",
+   "topics": [
+    "ipyleaflet",
+    "folium",
+    "mapping",
+    "python",
+    "geopython",
+    "jupyter-notebook",
+    "jupyter",
+    "gis",
+    "dataviz",
+    "data-science",
+    "whiteboxtools",
+    "geospatial",
+    "geospatial-analysis",
+    "leafmap",
+    "streamlit"
+   ],
+   "lang": "Python",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "GIS",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 3823
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOVEENKg",
+   "name": "opengeos/RustGIS",
+   "desc": "A fast, free and open-source GIS in pure Rust.",
+   "topics": [
+    "geospatial",
+    "gis",
+    "remote-sensing",
+    "rust",
+    "rust-lang"
+   ],
+   "lang": "Rust",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "GIS",
+    "Remote sensing",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 3395
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzNjkyOTAwNQ==",
+   "name": "CesiumGS/3d-tiles",
+   "desc": "Specification for streaming massive heterogeneous 3D geospatial datasets :earth_americas:",
+   "topics": [
+    "3d-tiles",
+    "gltf",
+    "ogc",
+    "terrain",
+    "photogrammetry",
+    "point-cloud",
+    "vector-data",
+    "3d-models",
+    "geospatial",
+    "gis",
+    "specification",
+    "spatial-data"
+   ],
+   "lang": "Batchfile",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 2668
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNDExNjYwNA==",
+   "name": "rasterio/rasterio",
+   "desc": "Rasterio reads and writes geospatial raster datasets",
+   "topics": [
+    "python",
+    "gis",
+    "raster",
+    "gdal",
+    "cli",
+    "cython",
+    "mapbox-satellite-oss"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS"
+   ],
+   "history": {
+    "2026-12-22": 2608
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyMzcyNzI1NDQ=",
+   "name": "NASA-AMMOS/3DTilesRendererJS",
+   "desc": "Renderer for 3D Tiles in Javascript using three.js, Babylon.js, and r3f",
+   "topics": [
+    "3d-tiles",
+    "3dtiles",
+    "graphics",
+    "b3dm",
+    "threejs",
+    "rendering",
+    "geometry",
+    "terrain",
+    "cesium",
+    "gltf",
+    "tile-set",
+    "tileset",
+    "gis",
+    "geospatial",
+    "visualization"
+   ],
+   "lang": "JavaScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 2579
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk0NjE3MTgxNg==",
+   "name": "geoman-io/leaflet-geoman",
+   "desc": "🍂🗺️ The most powerful leaflet plugin for drawing and editing geometry layers",
+   "topics": [
+    "leaflet-plugin",
+    "leaflet",
+    "leaflet-draw",
+    "geojson",
+    "polyline",
+    "polygon",
+    "leaflet-plugins",
+    "multipolygon",
+    "leaflet-pm",
+    "drawing",
+    "mapbox",
+    "google-maps",
+    "osm",
+    "gis",
+    "geospatial-data"
+   ],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Map",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 2440
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk0NDA3MTI5",
+   "name": "postgis/postgis",
+   "desc": "PostGIS spatial database extension to PostgreSQL [mirror]",
+   "topics": [
+    "postgis",
+    "postgresql",
+    "geospatial",
+    "plpgsql",
+    "c",
+    "gis"
+   ],
+   "lang": "PLpgSQL",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 2288
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk1MDM3MDE5MA==",
+   "name": "locationtech/jts",
+   "desc": "The JTS Topology Suite is a Java library for creating and manipulating vector geometry.",
+   "topics": [
+    "jts-topology-suite",
+    "jts",
+    "geometry",
+    "geometry-algorithms",
+    "geometry-library",
+    "java",
+    "java-library",
+    "computational-geometry",
+    "gis",
+    "ogc",
+    "ogc-wkt",
+    "geometric-algorithms",
+    "triangulation",
+    "voronoi"
+   ],
+   "lang": "Java",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS"
+   ],
+   "history": {
+    "2026-12-22": 2252
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk1Mzk5MDAzMw==",
+   "name": "Esri/arcgis-python-api",
+   "desc": "Documentation and samples for ArcGIS API for Python",
+   "topics": [
+    "arcgis",
+    "gis",
+    "spatial-data",
+    "spatial-data-analysis",
+    "data-science",
+    "mapping",
+    "python",
+    "jupyter",
+    "jupyterlab-extension"
+   ],
+   "lang": "Python",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "GIS",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 2251
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMDY5MTM5OA==",
+   "name": "proj4js/proj4js",
+   "desc": "JavaScript library to transform coordinates from one coordinate system to another, including datum transformations",
+   "topics": [
+    "epsg",
+    "gis",
+    "geospatial",
+    "javascript",
+    "datum-transformations"
+   ],
+   "lang": "JavaScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 2250
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDONrvznQ",
+   "name": "c2g-dev/city2graph",
+   "desc": "Transform geospatial relations into graphs for Graph Neural Networks and spatial network analysis",
+   "topics": [
+    "network-analysis",
+    "spatial-analysis",
+    "geographical-information-system",
+    "graph-neural-networks",
+    "pytorch-geometric",
+    "geographic-data-science",
+    "graph-representation-learning",
+    "mobility",
+    "transportation",
+    "gis",
+    "urban-morphometrics",
+    "gnn",
+    "overturemaps",
+    "geospatial-analysis",
+    "geoai"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "GeoAI",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 2090
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyOTMyNjA0Nw==",
+   "name": "georust/geo",
+   "desc": "Rust geospatial primitives & algorithms",
+   "topics": [
+    "rust",
+    "geospatial",
+    "geography",
+    "geometry",
+    "gis"
+   ],
+   "lang": "Rust",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 1977
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNzUyNTIy",
+   "name": "geotools/geotools",
+   "desc": "Official GeoTools repository",
+   "topics": [
+    "geotools",
+    "java",
+    "geospatial",
+    "gis",
+    "shapefile",
+    "postgis",
+    "sqlserver",
+    "mysql",
+    "oracle-spatial",
+    "geojson",
+    "mongodb"
+   ],
+   "lang": "Java",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 1938
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk3MDE3NjU=",
+   "name": "GeoNode/geonode",
+   "desc": "GeoNode is an open source platform that facilitates the creation, sharing, and collaborative use of geospatial data.",
+   "topics": [
+    "python",
+    "django",
+    "gis",
+    "sdi",
+    "spatial-data-infrastructure"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS"
+   ],
+   "history": {
+    "2026-12-22": 1748
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNzQ1Mzc5Mg==",
+   "name": "Mapsui/Mapsui",
+   "desc": "Mapsui is a .NET Map component for: MAUI, Avalonia, Uno Platform, Blazor, WPF, WinUI, Windows Forms, Eto Forms, .NET for Android and .NET for iOS",
+   "topics": [
+    "map",
+    "gis",
+    "geospatial",
+    "geo",
+    "xamarin",
+    "wpf",
+    "osm",
+    "mapsui",
+    "mapping",
+    "openstreetmap",
+    "maui",
+    "avalonia",
+    "eto-forms",
+    "uno-platform",
+    "blazor"
+   ],
+   "lang": "C#",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Map",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 1591
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk1OTMxMzcyNg==",
+   "name": "go-spatial/tegola",
+   "desc": "Tegola is a Mapbox Vector Tile server written in Go",
+   "topics": [
+    "postgis",
+    "vector-tiles",
+    "openlayers",
+    "gis",
+    "mvt",
+    "golang",
+    "mapbox-vector-tile",
+    "wkb"
+   ],
+   "lang": "Go",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 1510
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNzE4NTI4NA==",
+   "name": "opengisch/QField",
+   "desc": "A simplified touch optimized interface for QGIS",
+   "topics": [
+    "qgis",
+    "qml",
+    "mobile",
+    "android",
+    "ios",
+    "windows",
+    "gis",
+    "linux",
+    "macos",
+    "qfield"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS"
+   ],
+   "history": {
+    "2026-12-22": 1435
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyODAyOTY3NjI=",
+   "name": "joshuafuller/ATAK-Maps",
+   "desc": "Map sources for ATAK: satellite, topo, street, nautical, aeronautical and overlay maps, each tested the way ATAK loads tiles.",
+   "topics": [
+    "atak",
+    "gis",
+    "offline-maps",
+    "tak",
+    "tile-server",
+    "atak-maps",
+    "map-sources",
+    "mobac"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS"
+   ],
+   "history": {
+    "2026-12-22": 1402
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk0MzA2ODI3NQ==",
+   "name": "iTowns/itowns",
+   "desc": "A Three.js-based framework written in Javascript/WebGL for visualizing 3D geospatial data",
+   "topics": [
+    "webgl",
+    "javascript",
+    "3d",
+    "gis",
+    "visualization",
+    "immersion-vr",
+    "globe",
+    "pointcloud",
+    "wms",
+    "wfs",
+    "webmapping",
+    "itowns",
+    "vector-tiles"
+   ],
+   "lang": "JavaScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS"
+   ],
+   "history": {
+    "2026-12-22": 1280
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNzIwNjE1NzM=",
+   "name": "opengeos/Awesome-GEE",
+   "desc": "A curated list of Google Earth Engine resources",
+   "topics": [
+    "google-earth-engine",
+    "earth-engine",
+    "gis",
+    "remote-sensing",
+    "python",
+    "javascript",
+    "mapping",
+    "jupyter-notebook",
+    "ipyleaflet",
+    "geospatial",
+    "earthengine"
+   ],
+   "lang": "Chưa rõ",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "GIS",
+    "Remote sensing",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 1271
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNjIyNjk2NTg=",
+   "name": "samapriya/awesome-gee-community-datasets",
+   "desc": "Community Datasets added by users and made available for use at large",
+   "topics": [
+    "googleearthengine",
+    "community-datasets",
+    "catalog",
+    "awesome-list",
+    "earth-engine",
+    "geospatial",
+    "geospatial-data",
+    "gis",
+    "google-earth-engine",
+    "open-datasets",
+    "remote-sensing",
+    "community-catalog"
+   ],
+   "lang": "HTML",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Remote sensing",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 1263
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOKGI82g",
+   "name": "opengeos/geoai",
+   "desc": "GeoAI: Artificial Intelligence for Geospatial Data",
+   "topics": [
+    "ai",
+    "data-science",
+    "geoai",
+    "geopython",
+    "geospatial",
+    "jupyter",
+    "python",
+    "deep-learning",
+    "earth-observation",
+    "pytorch",
+    "remote-sensing",
+    "segmentation"
+   ],
+   "lang": "Python",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "AI",
+    "EarthAI",
+    "GeoAI",
+    "Remote sensing",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 3553
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOV158Ug",
+   "name": "NVIDIA/GeoNeMo",
+   "desc": "The GeoNeMo Toolkit turns general-purpose AI agents into Geospatial Agents. It gives them the skills, knowledge, tools and agent designs to understand and act on geospatial data.",
+   "topics": [
+    "cuda",
+    "geoai",
+    "geospatial-ai",
+    "geospatial-intelligence",
+    "gpu-acceleration"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "GeoAI"
+   ],
+   "history": {
+    "2026-12-22": 334
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDONXmkcg",
+   "name": "decision-labs/geoai.js",
+   "desc": "🛰️ GeoAI.js is a javascript library for use with transformers.js to perform GeoAI on the frontend",
+   "topics": [
+    "drone",
+    "geoai",
+    "javascript",
+    "maps",
+    "satelliteimagery",
+    "transformersjs",
+    "frontend",
+    "nodejs"
+   ],
+   "lang": "TypeScript",
+   "country": "Đức",
+   "cats": [
+    "Drone",
+    "GeoAI",
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 203
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOQllznA",
+   "name": "opengeos/qgis-samgeo-plugin",
+   "desc": "QGIS plugin for the SamGeo Python package",
+   "topics": [
+    "deep-learning",
+    "geoai",
+    "geospatial",
+    "qgis",
+    "qgis-plugin",
+    "samgeo",
+    "segementation"
+   ],
+   "lang": "Python",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "GIS",
+    "GeoAI",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 136
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDORxCYqA",
+   "name": "montimaj/agribound",
+   "desc": "An AI-powered field boundary delineation toolkit combining satellite foundation models, embeddings, and global training data for accurate agricultural parcel/field boundary mapping.",
+   "topics": [
+    "agriculture",
+    "computer-vision",
+    "field-boundary",
+    "geoai",
+    "geospatial",
+    "geospatial-foundation-model",
+    "pre-trained-model",
+    "satellite-embeddings"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "EarthAI",
+    "GeoAI",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 107
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOTcy8lg",
+   "name": "muend/geoai-skills",
+   "desc": "Measured Agent Skills for geospatial AI — 18 skills that stop when the data cannot support the claim. Routing benchmark, held-out split, and known defects published.",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "geoai",
+    "geospatial",
+    "gis",
+    "github-copilot",
+    "google-earth-engine",
+    "lidar",
+    "machine-learning",
+    "postgis",
+    "remote-sensing",
+    "spatial-analysis",
+    "spatial-data-science"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "EarthAI",
+    "GIS",
+    "GeoAI",
+    "Remote sensing",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 79
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDONVtCxw",
+   "name": "opengeos/GeoAI-Tutorials",
+   "desc": "A collection of Jupyter notebook examples for using GeoAI",
+   "topics": [
+    "geoai",
+    "geopython",
+    "jupyter-notebook",
+    "leafmap"
+   ],
+   "lang": "Jupyter Notebook",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "GeoAI"
+   ],
+   "history": {
+    "2026-12-22": 75
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOKQGWww",
+   "name": "odhondt/eo_tools",
+   "desc": "A lightweight and flexible Python toolbox for efficient Sentinel-1 SLC processing, from selective data access to geospatial integration.",
+   "topics": [
+    "earth-observation",
+    "insar",
+    "interferometry",
+    "remote-sensing",
+    "sar",
+    "sentinel-1",
+    "synthetic-aperture-radar",
+    "geospatial",
+    "analysis-ready",
+    "cloud-computing",
+    "geoai",
+    "polarimetry"
+   ],
+   "lang": "Jupyter Notebook",
+   "country": "Chưa rõ",
+   "cats": [
+    "GeoAI",
+    "Remote sensing",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 73
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOMKoOkw",
+   "name": "NASA-EarthRISE/EarthRISE-Applied-Artificial-Intelligence-and-Deep-Learning-Book",
+   "desc": "A practitioner's guide to applied deep learning for Earth observation, covering semantic segmentation, object detection, time series, foundation models, and ethics.",
+   "topics": [
+    "geoai",
+    "deep-learning",
+    "earth-observation",
+    "foundation-models",
+    "machine-learning",
+    "nasa",
+    "open-science",
+    "open-source",
+    "quarto-book",
+    "remote-sensing",
+    "semantic-segmentation"
+   ],
+   "lang": "Jupyter Notebook",
+   "country": "Chưa rõ",
+   "cats": [
+    "EarthAI",
+    "GeoAI",
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 70
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOQZ93AQ",
+   "name": "giswqs/GeoAI-Book",
+   "desc": "An open-access book on GeoAI",
+   "topics": [
+    "geoai",
+    "open-source",
+    "python"
+   ],
+   "lang": "Jupyter Notebook",
+   "country": "Chưa rõ",
+   "cats": [
+    "GeoAI"
+   ],
+   "history": {
+    "2026-12-22": 66
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNDc1MDcwNDY=",
+   "name": "orthoseg/orthoseg",
+   "desc": "Train your own neural networks to segment orthophotos.",
+   "topics": [
+    "image-segmentation",
+    "segment-orthophotos",
+    "segmentation",
+    "keras-tensorflow",
+    "aerial-imagery",
+    "satellite-imagery",
+    "drone",
+    "neural-network",
+    "python",
+    "wms",
+    "convolutional-neural-networks",
+    "deep-learning",
+    "image-classification",
+    "machine-learning",
+    "tensorflow"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone",
+    "EarthAI",
+    "GeoAI",
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 52
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNzcyMTU3ODI=",
+   "name": "ipea/geobr",
+   "desc": "Easy access to official spatial data sets of Brazil in R and Python",
+   "topics": [
+    "r",
+    "rstats",
+    "python",
+    "spatial-data",
+    "geopackage",
+    "shapefile",
+    "sf",
+    "geopandas",
+    "brazil",
+    "datasets",
+    "qgis-plugin",
+    "geoparquet"
+   ],
+   "lang": "Python",
+   "country": "Brazil",
+   "cats": [
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 978
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk1MTEzNzM=",
+   "name": "neo4j-contrib/spatial",
+   "desc": "Neo4j Spatial is a library of utilities for Neo4j that faciliates the enabling of spatial operations on data. In particular you can add spatial indexes to already located data, and perform spatial operations on the data like searching for data within specified regions or within a specified distance of a point of interest.",
+   "topics": [
+    "neo4j",
+    "neo4j-database",
+    "geoserver",
+    "spatial-data",
+    "neo4j-spatial-plugin",
+    "gis",
+    "postgis",
+    "geotools",
+    "procedures",
+    "neo4j-procedures",
+    "hacktoberfest"
+   ],
+   "lang": "Java",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 831
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyMDU5OTcxODc=",
+   "name": "r-spatial/rgee",
+   "desc": "Google Earth Engine for R",
+   "topics": [
+    "earth-engine",
+    "googleearthengine",
+    "google-earth-engine",
+    "r",
+    "spatial-data",
+    "spatial-analysis",
+    "earthengine"
+   ],
+   "lang": "R",
+   "country": "Chưa rõ",
+   "cats": [
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 779
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyMzQzMTM2OTA=",
+   "name": "wmgeolab/geoBoundaries",
+   "desc": "geoBoundaries : A Political Administrative Boundaries Dataset (www.geoboundaries.org)",
+   "topics": [
+    "database",
+    "spatial-data"
+   ],
+   "lang": "Chưa rõ",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 439
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOHQyfUQ",
+   "name": "scverse/spatialdata",
+   "desc": "An open and interoperable data framework for spatial omics data",
+   "topics": [
+    "scverse",
+    "spatial",
+    "spatial-analysis",
+    "spatial-data"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 414
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOMsc9Yw",
+   "name": "pwwang/scplotter",
+   "desc": "scplotter is an R package that is built upon plotthis. It provides a set of functions to visualize single-cell sequencing and spatial data in an easy and efficient way.",
+   "topics": [
+    "single-cell-analysis",
+    "single-cell-rna-seq",
+    "single-cell-sequencing",
+    "visualization",
+    "giotto",
+    "seurat",
+    "spatial-data",
+    "spatial-data-analysis",
+    "scanpy"
+   ],
+   "lang": "Jupyter Notebook",
+   "country": "Chưa rõ",
+   "cats": [
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 334
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNzI3MDUzMg==",
+   "name": "fitodic/centerline",
+   "desc": "Calculate the polygon's centerline",
+   "topics": [
+    "centerline",
+    "polygon",
+    "python",
+    "screenshot",
+    "border",
+    "shapefile",
+    "linear-structures",
+    "cli",
+    "voronoi",
+    "gis",
+    "spatial-data"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 299
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzNzcwMzg5MzU=",
+   "name": "UdayLab/PAMI",
+   "desc": "PAMI is a Python library containing 100+ algorithms to discover useful patterns in various databases across multiple computing platforms. (Active)",
+   "topics": [
+    "frequent-itemsets",
+    "frequent-pattern-mining",
+    "python",
+    "sequence-mining",
+    "periodic-patterns",
+    "periodicity",
+    "pattern-mining",
+    "pattern-recognition",
+    "frequent-subgraphs",
+    "stream-mining",
+    "spatial-data",
+    "spatiotemporal-data-analysis",
+    "spatiotemporal-data"
+   ],
+   "lang": "Jupyter Notebook",
+   "country": "Nhật Bản",
+   "cats": [
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 297
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk4MTUwMTgyNA==",
+   "name": "pysal/libpysal",
+   "desc": "Core components of Python Spatial Analysis Library",
+   "topics": [
+    "gis",
+    "spatial-data",
+    "spatial-statistics"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 294
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOK5IIuA",
+   "name": "JianYang-Lab/gsMap",
+   "desc": "Integrating GWAS and spatial transcriptomics for spatially resolved mapping of cells associated with human complex traits.",
+   "topics": [
+    "gwas",
+    "spatial-transcriptomics",
+    "bioinformatics-tool",
+    "spatial-data",
+    "spatial-data-analysis",
+    "statistical-genetics"
+   ],
+   "lang": "Python",
+   "country": "Trung Quốc",
+   "cats": [
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 234
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyMjgzOTk1Ng==",
+   "name": "spatstat/spatstat",
+   "desc": "Umbrella package of the 'spatstat' family................                        ",
+   "topics": [
+    "r",
+    "spatial-analysis",
+    "spatial-data",
+    "spatstat",
+    "spatial-data-analysis",
+    "statistics",
+    "statistical-methods",
+    "statistical-tests",
+    "statistical-models",
+    "kernel-density",
+    "point-process",
+    "spatial-statistics",
+    "poisson-process",
+    "gibbs-process",
+    "cox-point-process"
+   ],
+   "lang": "R",
+   "country": "Chưa rõ",
+   "cats": [
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 210
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNDYxNDA0MjE=",
+   "name": "mattijn/topojson",
+   "desc": "Encode spatial data as topology in Python! 🌍 https://mattijn.github.io/topojson",
+   "topics": [
+    "topojson",
+    "topology",
+    "topojson-format",
+    "geojson",
+    "python",
+    "simplification",
+    "spatial-data"
+   ],
+   "lang": "Python",
+   "country": "Hà Lan",
+   "cats": [
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 198
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOM4PZlA",
+   "name": "dfsnow/opentimes",
+   "desc": "Free travel times between U.S. Census geographies",
+   "topics": [
+    "accessibility",
+    "python",
+    "spatial-data",
+    "travel-times",
+    "big-data",
+    "travel-time-estimation",
+    "osm"
+   ],
+   "lang": "Python",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 174
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOICpK2w",
+   "name": "awslabs/visual-asset-management-system",
+   "desc": "Visual Asset Management System (VAMS) is a purpose-built, AWS native accelerator solution for the management and distribution of traditional to specialized visual assets used in physical AI and spatial computing. ",
+   "topics": [
+    "2d",
+    "3d",
+    "datalake",
+    "digital-asset-management",
+    "extended-reality",
+    "metadata",
+    "pipelines",
+    "spatial-computing",
+    "spatial-data",
+    "physical-ai"
+   ],
+   "lang": "Python",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "AI",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 163
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOGatgag",
+   "name": "maps-as-data/MapReader",
+   "desc": "A computer vision pipeline for exploring and analyzing images at scale",
+   "topics": [
+    "hut23",
+    "hut23-96",
+    "computer-vision",
+    "deep-learning",
+    "machine-learning",
+    "pytorch",
+    "article",
+    "digital-humanities",
+    "maps",
+    "spatial-data"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "GeoAI",
+    "Map",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 154
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMTMzMjI5OTg=",
+   "name": "GEOLYTIX/xyz",
+   "desc": "An open source javascript framework for spatial data and application interfaces.",
+   "topics": [
+    "spatial-data",
+    "openlayers",
+    "postgis",
+    "mvt",
+    "nodejs",
+    "javascript",
+    "xyz"
+   ],
+   "lang": "JavaScript",
+   "country": "Anh",
+   "cats": [
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 134
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNjMxNzI0NDg=",
+   "name": "italo-goncalves/geoML",
+   "desc": "Spatial modeling using machine learning concepts",
+   "topics": [
+    "machine-learning",
+    "spatial-data",
+    "spatial-statistics"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "GeoAI",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 118
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOMPWelw",
+   "name": "MeteoSwiss/opendata",
+   "desc": "MeteoSwiss' continuosly updated Open Data documentation",
+   "topics": [
+    "ogd",
+    "opendata",
+    "atmosphere",
+    "climate-data",
+    "meteorological-data",
+    "phenology-data",
+    "pollen-measurements",
+    "weather-data",
+    "weather-forecasting",
+    "weather-radar",
+    "climate-scenarios",
+    "spatial-data",
+    "weather-station",
+    "radio-soundings",
+    "precipitation-analysis"
+   ],
+   "lang": "Jupyter Notebook",
+   "country": "Thụy Sĩ",
+   "cats": [
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 118
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxODc2NDk1OA==",
+   "name": "tzaeschke/tinspin-indexes",
+   "desc": "Spatial index library with R*Tree, STR-Tree, Quadtree, CritBit, KD-Tree, CoverTree and PH-Tree",
+   "topics": [
+    "java",
+    "tree",
+    "crit-bit-trees",
+    "quadtree",
+    "patricia",
+    "indexing",
+    "index",
+    "spatial",
+    "spatial-data",
+    "str-tree",
+    "tinspin-indexes",
+    "r-tree",
+    "ph-tree",
+    "r-star-tree",
+    "octree"
+   ],
+   "lang": "Java",
+   "country": "Chưa rõ",
+   "cats": [
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 117
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk5MTQ0MTk0OQ==",
+   "name": "unep-grid/mapx",
+   "desc": "MapX ",
+   "topics": [
+    "maps",
+    "spatial-data",
+    "dashboard",
+    "storymaps",
+    "vector",
+    "geoserver",
+    "wms",
+    "postgres",
+    "nodejs",
+    "r",
+    "shiny-apps",
+    "webpack",
+    "docker",
+    "maplibre"
+   ],
+   "lang": "JavaScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Map",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 100
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzMTkxMTMzNg==",
+   "name": "datacarpentry/semester-biology",
+   "desc": "Forkable teaching materials for course on working with data in R",
+   "topics": [
+    "teaching-materials",
+    "biology",
+    "data-science",
+    "data-carpentry",
+    "sql",
+    "r",
+    "spatial-data"
+   ],
+   "lang": "HTML",
+   "country": "Chưa rõ",
+   "cats": [
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 97
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzNzc0MDkwNDE=",
+   "name": "longitude-one/doctrine-spatial",
+   "desc": "Doctrine extension to persist spatial data objects. ",
+   "topics": [
+    "doctrine",
+    "extension",
+    "spatial-data",
+    "postgis"
+   ],
+   "lang": "PHP",
+   "country": "Pháp",
+   "cats": [
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 91
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOI8Z9vA",
+   "name": "camlab-bioml/rakaia",
+   "desc": "Scalable spatial omics in the browser for hundreds of samples at once | 10x, IMC, IF, H&E, CosMX, & more | https://rakaia.io/",
+   "topics": [
+    "browser",
+    "imaging-mass-cytometry",
+    "multiplexed-imaging",
+    "spatial-proteomics",
+    "spatial-transcriptomics",
+    "spatial-biology",
+    "spatial-data",
+    "viewer",
+    "omics",
+    "spatial-analysis",
+    "zarr",
+    "histology",
+    "visium",
+    "xenium",
+    "spatial"
+   ],
+   "lang": "Python",
+   "country": "Canada",
+   "cats": [
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 76
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNTI5Njk4NDE=",
+   "name": "stefanb/gurs-rpe",
+   "desc": "Slovenija - Register prostorskih enot / Slovenia - Register of Spatial Units (CC-BY 4.0, Geodetska Uprava RS)",
+   "topics": [
+    "slovenia",
+    "slovenija",
+    "opendata",
+    "geojson-data",
+    "municipalities",
+    "municipality-map",
+    "map",
+    "spatial-data",
+    "administrative-areas",
+    "administrative-units",
+    "administrative-divisions",
+    "statistical-area",
+    "school-district",
+    "streets",
+    "settlements"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 64
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk0NTczMjAwMg==",
+   "name": "jnidzwetzki/bboxdb",
+   "desc": "BBoxDB is a scalable, highly available, and distributed data store for multi-dimensional big data. The software supports operations like multi-dimensional range queries and spatial joins. In addition, data streams are supported.",
+   "topics": [
+    "bigdata",
+    "key-value-database",
+    "multi-dimensional",
+    "storage-engine",
+    "storage-manager",
+    "multidimensional-data",
+    "key-value-store",
+    "sstables",
+    "range-query",
+    "distributed-storage-manager",
+    "spatial-data",
+    "gis",
+    "partitioning",
+    "spatial-join",
+    "nosql"
+   ],
+   "lang": "Java",
+   "country": "Đức",
+   "cats": [
+    "GIS",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 62
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOO1a6yQ",
+   "name": "wherobots/wkls",
+   "desc": "Easy programmatic access to geographic administrative boundaries",
+   "topics": [
+    "geospatial",
+    "overture",
+    "overturemaps",
+    "python",
+    "wkt",
+    "wkt-strings",
+    "administrative-boundaries",
+    "gis",
+    "spatial-data",
+    "geojson",
+    "svg",
+    "wkb"
+   ],
+   "lang": "Python",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "GIS",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 61
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOMapbaQ",
+   "name": "taipei-native/Carto",
+   "desc": "A Cities: Skylines II mod to extract spatial data.",
+   "topics": [
+    "cities-skylines-2",
+    "spatial-data",
+    "modding"
+   ],
+   "lang": "C#",
+   "country": "Đài Loan",
+   "cats": [
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 58
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk3ODEzMjY0MA==",
+   "name": "hypertidy/silicate",
+   "desc": "A general form for complex data",
+   "topics": [
+    "rstats",
+    "triangulation",
+    "topology",
+    "hierarchical-data",
+    "structural-primitives",
+    "simplicial-complex",
+    "spatial-data"
+   ],
+   "lang": "HTML",
+   "country": "Úc",
+   "cats": [
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 55
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMjk3MTIwMTc=",
+   "name": "satellite-image-deep-learning/techniques",
+   "desc": "Techniques for deep learning with satellite & aerial imagery",
+   "topics": [
+    "deep-learning",
+    "deep-neural-networks",
+    "satellite-imagery",
+    "pytorch",
+    "python",
+    "machine-learning",
+    "sentinel",
+    "satellite-images",
+    "dataset",
+    "remote-sensing",
+    "datasets",
+    "convolutional-neural-networks",
+    "image-classification",
+    "satellite-data",
+    "earth-observation"
+   ],
+   "lang": "Chưa rõ",
+   "country": "Anh",
+   "cats": [
+    "EarthAI",
+    "GeoAI",
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 10329
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk2MTQ4MzE3",
+   "name": "OSGeo/gdal",
+   "desc": "GDAL is an open source MIT licensed translator library for raster and vector geospatial data formats.",
+   "topics": [
+    "raster",
+    "geospatial-data",
+    "vector",
+    "remote-sensing"
+   ],
+   "lang": "C++",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "Remote sensing",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 6219
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzMzQ0MTI0NTI=",
+   "name": "obss/sahi",
+   "desc": "Framework agnostic sliced/tiled inference + interactive ui + error analysis plots",
+   "topics": [
+    "object-detection",
+    "instance-segmentation",
+    "computer-vision",
+    "small-object-detection",
+    "large-image",
+    "pytorch",
+    "python",
+    "coco",
+    "deep-learning",
+    "machine-learning",
+    "remote-sensing",
+    "huggingface",
+    "fiftyone",
+    "satellite",
+    "tiling"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "EarthAI",
+    "GeoAI",
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 5656
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzNjk0Mjg5MzU=",
+   "name": "torchgeo/torchgeo",
+   "desc": "TorchGeo: datasets, samplers, transforms, and pre-trained models for geospatial data",
+   "topics": [
+    "pytorch",
+    "torchvision",
+    "datasets",
+    "models",
+    "transforms",
+    "remote-sensing",
+    "deep-learning",
+    "earth-observation",
+    "computer-vision",
+    "geospatial",
+    "satellite-imagery"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "EarthAI",
+    "GeoAI",
+    "Remote sensing",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 4279
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNTU5NDg3ODg=",
+   "name": "wenhwu/awesome-remote-sensing-change-detection",
+   "desc": "A comprehensive and up-to-date compilation of datasets, tools, methods, review papers, and competitions for remote sensing change detection.",
+   "topics": [
+    "awesome",
+    "change-detection",
+    "remote-sensing",
+    "dataset",
+    "deep-learning"
+   ],
+   "lang": "Chưa rõ",
+   "country": "Chưa rõ",
+   "cats": [
+    "EarthAI",
+    "GeoAI",
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 2387
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk4MDczMzEwOQ==",
+   "name": "azavea/raster-vision",
+   "desc": "An open source library and framework for deep learning on satellite and aerial imagery.",
+   "topics": [
+    "deep-learning",
+    "computer-vision",
+    "remote-sensing",
+    "geospatial",
+    "object-detection",
+    "semantic-segmentation",
+    "classification",
+    "machine-learning",
+    "pytorch"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "EarthAI",
+    "GeoAI",
+    "Remote sensing",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 2253
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOIgCJ4w",
+   "name": "satellite-image-deep-learning/datasets",
+   "desc": "Datasets for deep learning with satellite & aerial imagery",
+   "topics": [
+    "datasets",
+    "remote-sensing",
+    "earth-observation",
+    "satellite-data",
+    "satellite-imagery",
+    "sentinel"
+   ],
+   "lang": "Chưa rõ",
+   "country": "Anh",
+   "cats": [
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 1238
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzNTU3MjAxMDg=",
+   "name": "awesome-spectral-indices/awesome-spectral-indices",
+   "desc": "A ready-to-use curated list of Spectral Indices for Remote Sensing applications.",
+   "topics": [
+    "python",
+    "gis",
+    "raster",
+    "remote-sensing",
+    "satellite-imagery",
+    "google-earth-engine",
+    "earth-engine",
+    "geographic-information-systems",
+    "javascript",
+    "awesome",
+    "landsat",
+    "sentinel",
+    "modis",
+    "landsat-8",
+    "sentinel-2"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 1226
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxODcyNDcwMDc=",
+   "name": "OSGeo/grass",
+   "desc": "GRASS - free and open-source geospatial processing engine",
+   "topics": [
+    "grass-gis",
+    "geospatial",
+    "geospatial-analysis",
+    "raster",
+    "vector",
+    "timeseries-analysis",
+    "earth-observation",
+    "gis",
+    "hacktoberfest",
+    "open-science",
+    "remote-sensing",
+    "science",
+    "spatial",
+    "data-science",
+    "machine-learning"
+   ],
+   "lang": "C",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "EarthAI",
+    "GIS",
+    "GeoAI",
+    "Remote sensing",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 1213
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOQCc5sg",
+   "name": "jayin92/Skyfall-GS",
+   "desc": "[ECCV 2026] Skyfall-GS: Synthesizing Immersive 3D Urban Scenes from Satellite Imagery",
+   "topics": [
+    "3d-reconstruction",
+    "3dgs",
+    "computer-graphics",
+    "computer-vision",
+    "diffusion-models",
+    "earth-observation",
+    "remote-sensing",
+    "satellite"
+   ],
+   "lang": "Python",
+   "country": "Đài Loan",
+   "cats": [
+    "EarthAI",
+    "GeoAI",
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 1063
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOH8vWcA",
+   "name": "microsoft/farmvibes-ai",
+   "desc": "FarmVibes.AI: Multi-Modal GeoSpatial ML Models for Agriculture and Sustainability",
+   "topics": [
+    "agriculture",
+    "ai",
+    "geospatial",
+    "geospatial-analytics",
+    "stac",
+    "sustainability",
+    "multi-modal",
+    "remote-sensing",
+    "weather"
+   ],
+   "lang": "Jupyter Notebook",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "EarthAI",
+    "GeoAI",
+    "Remote sensing",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 925
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOOhtq-g",
+   "name": "ucam-eo/tessera",
+   "desc": "[CVPR26] TESSERA is a foundation model that can process time-series satellite imagery for applications such as land classification and canopy height prediction. Developed at the University of Cambridge, it enables efficient extraction of temporal patterns from Earth observation",
+   "topics": [
+    "foundation-models",
+    "machine-learning",
+    "remote-sensing",
+    "satellite-imagery"
+   ],
+   "lang": "Python",
+   "country": "Anh",
+   "cats": [
+    "EarthAI",
+    "GeoAI",
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 912
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNzIxMDg0NzE=",
+   "name": "chrieke/awesome-geospatial-companies",
+   "desc": ":globe_with_meridians: List & Map of 750+ companies for geospatial jobs (GIS, Earth Observation, UAV, Satellite, Digital Farming, ..)",
+   "topics": [
+    "geospatial",
+    "companies",
+    "earth-observation",
+    "remote-sensing",
+    "satellite",
+    "uav",
+    "farming",
+    "gis",
+    "map",
+    "jobs"
+   ],
+   "lang": "Python",
+   "country": "Đức",
+   "cats": [
+    "Drone",
+    "GIS",
+    "Map",
+    "Remote sensing",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 901
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyMzQ1MTU1OA==",
+   "name": "insarlab/MintPy",
+   "desc": "Miami InSAR time-series software in Python",
+   "topics": [
+    "insar",
+    "deformation",
+    "geodesy",
+    "volcano",
+    "earthquake",
+    "tectonics",
+    "remote-sensing",
+    "time-series",
+    "geoscience",
+    "geophysics",
+    "sentinel-1",
+    "radar",
+    "sar",
+    "nisar"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 859
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOH-t5iQ",
+   "name": "sstary/SSRS",
+   "desc": "Semantic Segmentation for Remote Sensing",
+   "topics": [
+    "remote-sensing",
+    "semantic-segmentation",
+    "mamba",
+    "multimodal-fusion",
+    "unsupervised-domain-adaptation",
+    "very-high-resolution",
+    "segment-anything-modal",
+    "transformer"
+   ],
+   "lang": "Python",
+   "country": "Trung Quốc",
+   "cats": [
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 819
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzNDIxMzQzMA==",
+   "name": "pyRiemann/pyRiemann",
+   "desc": "Machine learning for multivariate data through the Riemannian geometry of positive definite matrices in Python",
+   "topics": [
+    "eeg",
+    "brain-computer-interface",
+    "python",
+    "machine-learning",
+    "riemannian-geometry",
+    "statistics",
+    "signal-processing",
+    "time-series",
+    "covariance-estimation",
+    "covariance-matrix",
+    "positive-definite-matrices",
+    "symmetric-matrices",
+    "hermitian-matrices",
+    "image-processing",
+    "radar-image"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 788
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk1MTkxODc4Mw==",
+   "name": "r-lidar/lidR",
+   "desc": "Airborne LiDAR data manipulation and visualisation for forestry application",
+   "topics": [
+    "point-cloud",
+    "lidar",
+    "las",
+    "laz",
+    "r",
+    "als",
+    "forestry",
+    "remote-sensing"
+   ],
+   "lang": "R",
+   "country": "Canada",
+   "cats": [
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 722
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyMTk0NDE3NzQ=",
+   "name": "layumi/University1652-Baseline",
+   "desc": "ACM Multimedia2020 University-1652: A Multi-view Multi-source Benchmark for Drone-based Geo-localization :helicopter: annotates 1652 buildings in 72 universities around the world.",
+   "topics": [
+    "drone",
+    "image-retrieval",
+    "cross-view",
+    "pytorch",
+    "cvusa",
+    "geo-localization",
+    "multi-source-benchmark",
+    "satellite",
+    "awesome-list",
+    "dataset",
+    "cvact",
+    "gem-pooling",
+    "remote-sensing",
+    "uav",
+    "place-recognition"
+   ],
+   "lang": "Python",
+   "country": "Trung Quốc",
+   "cats": [
+    "Drone",
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 711
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMDY0MTMxMDM=",
+   "name": "sentinel-hub/custom-scripts",
+   "desc": "A repository of custom scripts to be used with Sentinel Hub",
+   "topics": [
+    "sentinel-hub",
+    "remote-sensing",
+    "earth-observation"
+   ],
+   "lang": "JavaScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 711
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNjU2NzUwMg==",
+   "name": "spectralpython/spectral",
+   "desc": "Python module for hyperspectral image processing",
+   "topics": [
+    "python",
+    "hyperspectral-image-classification",
+    "hyperspectral",
+    "visualization",
+    "image-processing",
+    "target-detection",
+    "anomaly-detection",
+    "remote-sensing"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 693
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk5MDQwNDk0MA==",
+   "name": "planetlabs/notebooks",
+   "desc": "interactive notebooks from Planet Engineering",
+   "topics": [
+    "jupyter-notebooks",
+    "satellite-imagery",
+    "remote-sensing",
+    "python",
+    "data-analysis",
+    "api"
+   ],
+   "lang": "Jupyter Notebook",
+   "country": "Chưa rõ",
+   "cats": [
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 680
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzOTk4Njc1Mjk=",
+   "name": "earthaccess-dev/earthaccess",
+   "desc": "Python Library for NASA Earthdata APIs",
+   "topics": [
+    "nasa",
+    "nasa-api",
+    "openscience",
+    "data",
+    "access",
+    "cmr",
+    "cloud-computing",
+    "gis",
+    "open-science",
+    "pangeo",
+    "remote-sensing",
+    "climate-data",
+    "nasa-data"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 660
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDORWQGyg",
+   "name": "PolyX-Research/Awesome-Remote-Sensing-Agents",
+   "desc": "🚀Official Repository of Intelligent Remote Sensing Agents: A Survey",
+   "topics": [
+    "agent",
+    "ai-agents",
+    "large-language-models",
+    "remote-sensing"
+   ],
+   "lang": "Chưa rõ",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 625
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk5NTU2MzE3Mg==",
+   "name": "johntruckenbrodt/pyroSAR",
+   "desc": "framework for large-scale SAR satellite data processing",
+   "topics": [
+    "radar",
+    "sar",
+    "gdal",
+    "spatialite",
+    "sar-satellite-data",
+    "python",
+    "remote-sensing",
+    "snap",
+    "satellite-data",
+    "earth-observation"
+   ],
+   "lang": "Python",
+   "country": "Đức",
+   "cats": [
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 617
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzOTgwMTgyMTI=",
+   "name": "AlexeyPechnikov/pygmtsar",
+   "desc": "PyGMTSAR (Python InSAR): Powerful and Accessible Satellite Interferometry",
+   "topics": [
+    "earth-observation",
+    "earth-science",
+    "earthquake",
+    "flooding",
+    "insar",
+    "natural-disasters",
+    "python3",
+    "remote-sensing",
+    "sbas-insar",
+    "scientific-computing",
+    "scientific-visualization",
+    "sentinel-1"
+   ],
+   "lang": "HTML",
+   "country": "Chưa rõ",
+   "cats": [
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 616
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzNTUzMTAyMg==",
+   "name": "opendatacube/datacube-core",
+   "desc": "Open Data Cube analyses continental scale Earth Observation data through time",
+   "topics": [
+    "python",
+    "gis",
+    "scientific-computing",
+    "remote-sensing",
+    "netcdf",
+    "numpy",
+    "raster",
+    "gdal",
+    "hacktoberfest"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 599
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk4NzU0MTk2Mg==",
+   "name": "gee-community/geetools",
+   "desc": "A collection of tools to work with Google Earth Engine Python API",
+   "topics": [
+    "earthengine",
+    "geospatial",
+    "google-earth-engine",
+    "python",
+    "remote-sensing"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Remote sensing",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 570
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk5ODUzOTUwNw==",
+   "name": "e-sensing/sits",
+   "desc": "Satellite image time series in R",
+   "topics": [
+    "remote-sensing",
+    "big-earth-data",
+    "geospatial",
+    "cbers",
+    "image-time-series",
+    "land-cover-classification",
+    "landsat",
+    "sentinel-2",
+    "eo-datacubes",
+    "earth-observation",
+    "satellite-image-time-series",
+    "planetary-computer",
+    "r-spatial",
+    "stac-catalog",
+    "rspatial"
+   ],
+   "lang": "R",
+   "country": "Chưa rõ",
+   "cats": [
+    "Remote sensing",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 562
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMjMwOTcxNjM=",
+   "name": "GeoscienceAustralia/dea-notebooks",
+   "desc": "Open-source Jupyter Notebooks and Python tools for geospatial analysis with Digital Earth Australia, Open Data Cube, and Xarray",
+   "topics": [
+    "digitalearthaustralia",
+    "opendatacube",
+    "geoscienceaustralia",
+    "jupyter-notebook",
+    "python",
+    "xarray",
+    "earthobservation",
+    "remotesensing",
+    "documentation",
+    "earth-observation",
+    "remote-sensing",
+    "geospatial-data",
+    "satellite-imagery",
+    "landsat",
+    "sentinel-2"
+   ],
+   "lang": "Jupyter Notebook",
+   "country": "Úc",
+   "cats": [
+    "Remote sensing",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 546
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOHIVdbw",
+   "name": "ViTAE-Transformer/ViTAE-Transformer-Remote-Sensing",
+   "desc": "A comprehensive list [SAMRS@NeurIPS'23, RVSA@TGRS'22, RSP@TGRS'22] of our research works related to remote sensing, including papers, codes, and citations. Note: The repo for [TGRS'22] \"An Empirical Study of Remote Sensing Pretraining\" has been moved to: https://github.com/ViTAE-Transformer/RSP",
+   "topics": [
+    "remote-sensing",
+    "deep-learning",
+    "change-detection",
+    "classification",
+    "object-detection",
+    "self-supervised-learning",
+    "semantic-segmentation",
+    "transfer-learning",
+    "vision-transformer"
+   ],
+   "lang": "TeX",
+   "country": "Chưa rõ",
+   "cats": [
+    "EarthAI",
+    "GeoAI",
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 483
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOHwOIvw",
+   "name": "ViTAE-Transformer/Remote-Sensing-RVSA",
+   "desc": "The official repo for [TGRS'22] \"Advancing Plain Vision Transformer Towards Remote Sensing Foundation Model\"",
+   "topics": [
+    "deep-learning",
+    "foundation-model",
+    "object-detection",
+    "remote-sensing",
+    "self-supervised-learning",
+    "semantic-segmentation",
+    "transfer-learning",
+    "foundation-models",
+    "remote-sensing-foundation-model",
+    "scene-classification",
+    "pytorch",
+    "vision-transformer"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "EarthAI",
+    "GeoAI",
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 471
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzMjI0Nzg5NTQ=",
+   "name": "davemlz/eemont",
+   "desc": "A python package that extends Google Earth Engine.",
+   "topics": [
+    "google-earth-engine",
+    "earth-engine",
+    "google",
+    "remote-sensing",
+    "gis",
+    "geographic-information-systems",
+    "python",
+    "python3",
+    "raster",
+    "satellite-imagery",
+    "satellite-images",
+    "spectral-indices"
+   ],
+   "lang": "Python",
+   "country": "Đức",
+   "cats": [
+    "GIS",
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 459
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyMDM4MTkyNDg=",
+   "name": "CS-SI/eodag",
+   "desc": "Earth Observation Data Access Gateway",
+   "topics": [
+    "remote-sensing",
+    "spatial-imagery",
+    "catalog",
+    "search",
+    "satellite-imagery",
+    "earth-observation",
+    "sentinel",
+    "copernicus",
+    "geographic-data",
+    "landsat",
+    "cbers",
+    "modis",
+    "geospatial",
+    "gis",
+    "downloader"
+   ],
+   "lang": "Python",
+   "country": "Pháp",
+   "cats": [
+    "GIS",
+    "Remote sensing",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 445
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNjIwNDM5OTA=",
+   "name": "opengeos/geospatial",
+   "desc": "A Python package for installing commonly used packages for geospatial analysis and data visualization with only one command.",
+   "topics": [
+    "python",
+    "geospatial",
+    "gis",
+    "remote-sensing",
+    "image-processing",
+    "jupyter",
+    "xarray",
+    "geemap",
+    "leafmap",
+    "geopandas",
+    "rasterio"
+   ],
+   "lang": "Dockerfile",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "GIS",
+    "Remote sensing",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 443
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOLL5ypw",
+   "name": "xming521/WeClone",
+   "desc": "🧬 Open-source infrastructure for AI Twins. 让分身更像你，让助手更懂你。",
+   "topics": [
+    "llm",
+    "chat-history",
+    "telegram",
+    "agent",
+    "ai-clone",
+    "digital-twin",
+    "mcp",
+    "memory",
+    "personal-ai"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "Digital Twin",
+    "LLM",
+    "MCP"
+   ],
+   "history": {
+    "2026-12-22": 18496
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzNDE0NDI5ODU=",
+   "name": "dgiot/dgiot",
+   "desc": "Open Source Industrial IoT Platform | 300+ protocols | 6-min deploy | Modbus OPC UA MQTT | 12K Stars",
+   "topics": [
+    "iot",
+    "iot-platform",
+    "mqtt",
+    "industrial-iot",
+    "modbus",
+    "digital-twin",
+    "edge-computing",
+    "erlang",
+    "low-code",
+    "opc-ua",
+    "scada"
+   ],
+   "lang": "Erlang",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "Digital Twin"
+   ],
+   "history": {
+    "2026-12-22": 4881
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOUu9wcA",
+   "name": "Mastershort/neonplan3d",
+   "desc": "The original 3D floor plan for Home Assistant: draw your home in the built-in editor and see and control lights, covers, climate, media, sensors and cameras live in neon 3D – panel and dashboard card, runs on old wall tablets too.",
+   "topics": [
+    "3d",
+    "floorplan",
+    "hacs",
+    "home-assistant",
+    "homeassistant-integration",
+    "threejs",
+    "3d-visualization",
+    "custom-card",
+    "dashboard",
+    "digital-twin",
+    "editor",
+    "floor-plan",
+    "floorplan-card",
+    "home-automation",
+    "lovelace"
+   ],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Digital Twin"
+   ],
+   "history": {
+    "2026-12-22": 1491
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzOTQyMDczMjQ=",
+   "name": "Edgenesis/shifu",
+   "desc": "Kubernetes-native IoT gateway",
+   "topics": [
+    "iot",
+    "internet-of-things",
+    "iot-platform",
+    "kubernetes",
+    "edge",
+    "digital-twin",
+    "w3c",
+    "web-of-things",
+    "wot",
+    "cloud",
+    "cloud-native",
+    "industrial-iot",
+    "iot-middleware",
+    "iiot",
+    "industrial-edge"
+   ],
+   "lang": "Go",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "Digital Twin"
+   ],
+   "history": {
+    "2026-12-22": 1438
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOSU8dlg",
+   "name": "Ch1rpys/Mirrai",
+   "desc": "不在身边的时候，TA 还在这里。Upload real chat logs, rebuild a digital persona — open-source AI companion with persona distillation, an emotion engine, 11 LLM providers, and a graduation mechanism.",
+   "topics": [
+    "ai-chatbot",
+    "ai-companion",
+    "chatbot",
+    "claude",
+    "deepseek",
+    "digital-human",
+    "digital-twin",
+    "docker",
+    "llm",
+    "ollama",
+    "openai",
+    "persona",
+    "react",
+    "self-hosted",
+    "trpc"
+   ],
+   "lang": "TypeScript",
+   "country": "Trung Quốc",
+   "cats": [
+    "AI",
+    "Digital Twin",
+    "LLM"
+   ],
+   "history": {
+    "2026-12-22": 1220
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk4Nzg0OTczOQ==",
+   "name": "eclipse-ditto/ditto",
+   "desc": "Eclipse Ditto™: Digital Twin framework of Eclipse IoT - main repository",
+   "topics": [
+    "eclipseiot",
+    "iot",
+    "internet-of-things",
+    "digital-twin",
+    "eclipse-ditto",
+    "ditto",
+    "hacktoberfest",
+    "java",
+    "mongodb",
+    "digital-twins",
+    "digital-shadow",
+    "w3c",
+    "web-of-things",
+    "wot",
+    "javascript"
+   ],
+   "lang": "Java",
+   "country": "Chưa rõ",
+   "cats": [
+    "Digital Twin"
+   ],
+   "history": {
+    "2026-12-22": 966
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNTI4NDI3Mjg=",
+   "name": "iTwin/itwinjs-core",
+   "desc": "Monorepo for iTwin.js Library",
+   "topics": [
+    "imodel",
+    "bentley",
+    "bim",
+    "webgl",
+    "nodejs",
+    "sqlite",
+    "autodesk",
+    "monorepo",
+    "rush",
+    "typescript",
+    "digital-twin",
+    "itwin"
+   ],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Digital Twin"
+   ],
+   "history": {
+    "2026-12-22": 747
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNDMzNDIwNDU=",
+   "name": "nasa/nos3",
+   "desc": "NASA Operational Simulator for Space Systems",
+   "topics": [
+    "42",
+    "cfs",
+    "cosmos",
+    "digital-twin",
+    "nasa",
+    "simulator",
+    "nos",
+    "nos3",
+    "fprime",
+    "openc3",
+    "yamcs"
+   ],
+   "lang": "C",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "Digital Twin"
+   ],
+   "history": {
+    "2026-12-22": 690
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOMnxMtg",
+   "name": "kunifujiwara/VoxCity",
+   "desc": "Python framework for integrating geospatial data, 3D city modeling, and urban simulation.",
+   "topics": [
+    "3d-city-model",
+    "3d-city-models",
+    "geospatial-data",
+    "urban-environment",
+    "urban-simulation",
+    "urban-analytics",
+    "urban-planning",
+    "google-earth-engine",
+    "openstreetmap",
+    "python",
+    "envi-met",
+    "voxel",
+    "voxelization",
+    "microclimate",
+    "solar-radiation"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Digital Twin",
+    "Map",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 653
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOUFmqRg",
+   "name": "jzjzzzzzzz/agent-me",
+   "desc": "Distill your knowledge, memories, and decisions into an open-source, inspectable AI Agent Twin.",
+   "topics": [
+    "rag",
+    "agentic-ai",
+    "ai-agents",
+    "llm",
+    "multi-agent",
+    "ai",
+    "ai-agent",
+    "digital-twin",
+    "knowledge-graph",
+    "memory",
+    "personal-ai"
+   ],
+   "lang": "HTML",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "Agent",
+    "Digital Twin",
+    "LLM",
+    "RAG"
+   ],
+   "history": {
+    "2026-12-22": 614
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOKIEn8A",
+   "name": "partcad/partcad",
+   "desc": "Open source PLM and Digital Thread for modular physical products, since 2023. It's a programming language and a package manager for things. It comes with a set of AI-friendly tools to maintain product information and to facilitate efficient and effective workflows at all product lifecycle phases.",
+   "topics": [
+    "build123d",
+    "cadquery",
+    "mechanical-design",
+    "mechanical-engineering",
+    "3d",
+    "modelling",
+    "python",
+    "3d-models",
+    "openscad",
+    "manufacturability",
+    "cad",
+    "digital-thread",
+    "digital-twin",
+    "digital-twins",
+    "iges"
+   ],
+   "lang": "Python",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "Digital Twin"
+   ],
+   "history": {
+    "2026-12-22": 595
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOMVcjHA",
+   "name": "pathsim/pathsim",
+   "desc": "A Python native dynamical system simulation framework in the block diagram paradigm.",
+   "topics": [
+    "blockdiagram",
+    "control-systems",
+    "hierarchical-modeling",
+    "nonlinear-dynamics",
+    "simulation",
+    "system-simulation",
+    "transient-analysis",
+    "simulation-framework",
+    "python",
+    "framework",
+    "block-diagram",
+    "digital-twin",
+    "dynamical-systems",
+    "numerical-methods",
+    "ode-solver"
+   ],
+   "lang": "Python",
+   "country": "Đức",
+   "cats": [
+    "Digital Twin"
+   ],
+   "history": {
+    "2026-12-22": 527
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOWVDXgQ",
+   "name": "kofij91/unity-industrial-collection",
+   "desc": "Unity Industrial Collection packages the company's real-time 3D engine for Windows plant and factory teams, with digital twin workflows and IoT data integration for equipment monitoring.",
+   "topics": [
+    "unity-industrial-collection",
+    "unity-industrial-collection-desktop",
+    "unity-industrial-collection-review",
+    "unity-industrial-collection-tutorial",
+    "unity",
+    "digital-twin",
+    "game-development",
+    "il2cpp",
+    "industrial",
+    "industry-40",
+    "linux",
+    "macos",
+    "plc",
+    "robotics",
+    "shader"
+   ],
+   "lang": "Rust",
+   "country": "Chưa rõ",
+   "cats": [
+    "Digital Twin",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 392
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOKzxEYA",
+   "name": "Gaia3D/mago-3d-tiler",
+   "desc": "Official mago-3d-tiler repository, Java Version 3D Tiles Generator",
+   "topics": [
+    "3d-tiles",
+    "3dtiles",
+    "assimp",
+    "citygml4j",
+    "geospatial",
+    "geotools",
+    "gis",
+    "gltf",
+    "joml",
+    "lwjgl3",
+    "mago",
+    "mago3d",
+    "opengl",
+    "proj4j",
+    "jgltf"
+   ],
+   "lang": "Java",
+   "country": "Chưa rõ",
+   "cats": [
+    "Digital Twin",
+    "GIS",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 391
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOVGnOqA",
+   "name": "AirsupHQ/factory-skill",
+   "desc": "Describe a factory in one line. Claude builds it as a live 3D simulation you can run. Open source agent skill: real discrete event simulation, tilt-shift miniature.",
+   "topics": [
+    "agent-skills",
+    "claude",
+    "claude-code",
+    "claude-skills",
+    "digital-twin",
+    "discrete-event-simulation",
+    "factory",
+    "manufacturing",
+    "simulation",
+    "threejs"
+   ],
+   "lang": "JavaScript",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "Digital Twin"
+   ],
+   "history": {
+    "2026-12-22": 368
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOUotZ9A",
+   "name": "amirmushichge/unreal-home-wizard",
+   "desc": "Turn room and home photographs into reviewable, walkable Unreal Engine projects with Codex.",
+   "topics": [
+    "architecture",
+    "codex",
+    "digital-twin",
+    "photogrammetry",
+    "unreal-engine"
+   ],
+   "lang": "PowerShell",
+   "country": "Chưa rõ",
+   "cats": [
+    "Digital Twin"
+   ],
+   "history": {
+    "2026-12-22": 335
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOVPkqzA",
+   "name": "Open-Industry-Project/Open-Industry-Project",
+   "desc": "Free and open-source 3D industrial simulation platform for designing, programming and testing automated systems. Includes real-time physics, a built-in PLC, custom components and virtual commissioning. Runs in your browser or on desktop.",
+   "topics": [
+    "digital-twin",
+    "iec-61131-3",
+    "industrial-automation",
+    "plc",
+    "simulator",
+    "virtual-commissioning",
+    "conveyor",
+    "ladder-logic",
+    "material-handling",
+    "plc-simulator",
+    "plc-training",
+    "structured-text"
+   ],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Digital Twin"
+   ],
+   "history": {
+    "2026-12-22": 323
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOQua_Bw",
+   "name": "arounamounchili/linkforge",
+   "desc": "The LLVM for Robot Descriptions. A programmable IR engine to compose, validate, and compile URDF/XACRO/SRDF models from Python or Blender.",
+   "topics": [
+    "blender-extension",
+    "robotics",
+    "ros2",
+    "simulation",
+    "urdf",
+    "xacro",
+    "gazebo",
+    "ros2-control",
+    "physics",
+    "digital-twin",
+    "mujoco",
+    "validation",
+    "srdf"
+   ],
+   "lang": "Python",
+   "country": "Đức",
+   "cats": [
+    "Digital Twin",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 299
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOUqBaGQ",
+   "name": "mkturkcan/valdrada",
+   "desc": "Valdrada is a real-time digital twin of New York City built from public data.",
+   "topics": [
+    "digital-twin",
+    "new-york",
+    "new-york-city",
+    "simulation",
+    "three-js",
+    "threejs"
+   ],
+   "lang": "JavaScript",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "Digital Twin"
+   ],
+   "history": {
+    "2026-12-22": 295
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOJClmaw",
+   "name": "dengxiaoning/cesium_dev_kit",
+   "desc": "A Cesium development kit for 3D GIS: plotting, measurement, spatial analysis, terrain editing, custom materials, weather/radar effects, Three.js integration. TypeScript, tree-shakable ESM subpaths, 70+ live demos.",
+   "topics": [
+    "vue3",
+    "cesium",
+    "vite",
+    "3d-tiles",
+    "cesiumjs",
+    "datav",
+    "geospatial",
+    "gis",
+    "heatmap",
+    "measurement",
+    "plotting",
+    "shader",
+    "spatial-analysis",
+    "terrain-editing",
+    "threejs"
+   ],
+   "lang": "TypeScript",
+   "country": "Trung Quốc",
+   "cats": [
+    "Digital Twin",
+    "GIS",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 273
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDORoPTvg",
+   "name": "ros-claw/rosclaw",
+   "desc": "Physical AI runtime for embodied agents — governed action, verified experience, physical memory, and skill evolution.",
+   "topics": [
+    "agent",
+    "automation",
+    "embodied-ai",
+    "llm",
+    "openclaw",
+    "physical-ai",
+    "robot",
+    "robotics",
+    "ros",
+    "ros2",
+    "vla",
+    "vln",
+    "agent-runtime",
+    "autonomous-robotics",
+    "digital-twin"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "Digital Twin",
+    "LLM",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 249
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOVAt5bg",
+   "name": "therealMRBK/NextFloor",
+   "desc": "NextFloor: draw your home in Home Assistant and watch it live in 3D. Free forever – every feature, every furniture pack, no Pro, no shop. Build your own furniture, plugins welcome. No cloud, no account.",
+   "topics": [
+    "3d",
+    "floorplan",
+    "hacs",
+    "hacs-integration",
+    "home-assistant",
+    "threejs",
+    "dashboard",
+    "digital-twin",
+    "floor-plan",
+    "home-assistant-custom",
+    "homeassistant",
+    "lovelace",
+    "smart-home"
+   ],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Digital Twin"
+   ],
+   "history": {
+    "2026-12-22": 235
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOSwC5Uw",
+   "name": "cyanfish-x/tellux",
+   "desc": "Open-source 3D Earth Engine built on Three.js for digital globes, digital twins, 3D maps — terrain, 3D Tiles, atmosphere & clouds.",
+   "topics": [
+    "3d-engine",
+    "3d-tiles",
+    "atmosphere",
+    "cesium",
+    "digital-twin",
+    "geospatial",
+    "gis",
+    "terrain",
+    "threejs",
+    "typescript",
+    "volumetric-clouds",
+    "webgl",
+    "webgpu",
+    "digital-earth"
+   ],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Digital Twin",
+    "GIS",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 226
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOUS3Mog",
+   "name": "mohammadrezwankhan/datacenter-twin-lab",
+   "desc": "Explore data center power continuity, energy ledgers & infrastructure assumptions through reproducible synthetic models.",
+   "topics": [
+    "data-center",
+    "electrical-engineering",
+    "python",
+    "simulation",
+    "synthetic-data",
+    "engineering-education",
+    "power-systems",
+    "reproducible-research",
+    "ai-infrastructure",
+    "interactive-learning",
+    "digital-twin",
+    "interactive-dashboard",
+    "typescript",
+    "battery-energy-storage",
+    "energy-efficiency"
+   ],
+   "lang": "TypeScript",
+   "country": "Pháp",
+   "cats": [
+    "AI",
+    "Digital Twin"
+   ],
+   "history": {
+    "2026-12-22": 220
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDORxtVGg",
+   "name": "game4automation/realvirtual-WEB",
+   "desc": "Browser-based 3D-HMI for industrial automation — Three.js/TypeScript viewer for realvirtual digital twins",
+   "topics": [
+    "industrial-automation",
+    "threejs",
+    "typescript",
+    "digital-twin",
+    "3d-hmi",
+    "webgl",
+    "plc",
+    "machine-intelligence"
+   ],
+   "lang": "TypeScript",
+   "country": "Đức",
+   "cats": [
+    "Digital Twin"
+   ],
+   "history": {
+    "2026-12-22": 216
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOSRjCuA",
+   "name": "omnilink-tech/omnisim",
+   "desc": "An open-source robotics workshop for agents: simulate complete robots on high-fidelity physics, build digital twins, make the parts on CNC, laser and 3D-printer twins, connect simulation to real robots, and let AI agents program, test and debug it all, just by talking to it.",
+   "topics": [
+    "ai-agents",
+    "mcp",
+    "mujoco",
+    "physics-simulation",
+    "reinforcement-learning",
+    "robot-simulator",
+    "robotics",
+    "ros2",
+    "simulation",
+    "webots",
+    "agentic-ai",
+    "autonomous-agents",
+    "digital-twin",
+    "gpu-physics",
+    "humanoid-robotics"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "Digital Twin",
+    "MCP",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 200
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMzYwNzE2Mzc=",
+   "name": "eclipse-thingweb/node-wot",
+   "desc": "A fast and extensible framework to connect any device with your browser and backend applications",
+   "topics": [
+    "iot",
+    "nodejs",
+    "web",
+    "web-of-things",
+    "wot",
+    "coap",
+    "digital-twin",
+    "http",
+    "industrial-iot",
+    "internet-of-things",
+    "modbus",
+    "opc-ua",
+    "typescript"
+   ],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Digital Twin"
+   ],
+   "history": {
+    "2026-12-22": 199
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOVJIDzQ",
+   "name": "mbzuai-nlp/ChemLab-Assets",
+   "desc": "simulation-ready chemistry lab instruments: part-level geometry, joints, executable behaviour models and machine-readable contracts",
+   "topics": [
+    "3d-assets",
+    "chemistry",
+    "dataset",
+    "digital-twin",
+    "embodied-ai",
+    "isaac-lab",
+    "laboratory-automation",
+    "robotics",
+    "simulation",
+    "urdf"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "Digital Twin",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 196
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOH1yTzw",
+   "name": "INTO-CPS-Association/DTaaS",
+   "desc": ":factory: :left_right_arrow: :busts_in_silhouette: Digital Twin as a Service",
+   "topics": [
+    "digitaltwins",
+    "cyberphysical-systems",
+    "industry40",
+    "dt-platform",
+    "dt-services",
+    "model-based-design",
+    "cyber-physical-systems",
+    "digital-shadow",
+    "digital-twin",
+    "digital-twins"
+   ],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Digital Twin"
+   ],
+   "history": {
+    "2026-12-22": 188
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNzY3NDYxMzk=",
+   "name": "Autodesk-Forge/forge-digital-twin",
+   "desc": "Autodesk Forge application demonstrating various use cases in manufacturing, specifically in context of digital twins.",
+   "topics": [
+    "nodejs",
+    "autodesk",
+    "manufacturing",
+    "digital-twin",
+    "expressjs",
+    "jquery",
+    "autodesk-forge",
+    "autodesk-viewer",
+    "autodesk-model",
+    "autodesk-data-management"
+   ],
+   "lang": "JavaScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Digital Twin"
+   ],
+   "history": {
+    "2026-12-22": 184
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOOx2Ghw",
+   "name": "nikonikoCW/Meteor3DEditor",
+   "desc": "基于 Three.js 和 Vue3 的三维引擎低代码编辑开发平台，专注于数字孪生和物联网数据大屏可视化开发。A low-code editing and development platform for 3D engines based on Three.js and Vue3, focusing on digital twin and IoT data visualization on large screens.",
+   "topics": [
+    "3d-visualization",
+    "digital-twin",
+    "editor",
+    "low-code",
+    "scene-editor",
+    "scene",
+    "threejs",
+    "bi",
+    "iot",
+    "webgl",
+    "3d"
+   ],
+   "lang": "JavaScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Digital Twin"
+   ],
+   "history": {
+    "2026-12-22": 183
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNDUzMjU1OTY=",
+   "name": "lge-ros2/cloisim",
+   "desc": "Unity 6 multi-robot simulator for ROS 2 with NVIDIA PhysX 5: SDFormat/SDF worlds, LiDAR, camera, depth, IMU, GPS sensor simulation.",
+   "topics": [
+    "amr",
+    "autonomous-robots",
+    "camera",
+    "cloisim",
+    "digital-twin",
+    "lidar",
+    "multi-robot-simulator",
+    "robot-simulator",
+    "robotics",
+    "robotics-simulation",
+    "sdf",
+    "sdformat",
+    "sensor-simulation",
+    "simulator",
+    "unity"
+   ],
+   "lang": "C#",
+   "country": "Hàn Quốc",
+   "cats": [
+    "Digital Twin",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 179
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOSSRpOQ",
+   "name": "wq19901103wq/wechat-mac-rpa",
+   "desc": "基于多模态视觉感知与 LLM Agent 的 macOS 微信自动化框架 | Visual RPA for WeChat",
+   "topics": [
+    "agent",
+    "ai-agent",
+    "apple-script",
+    "automation",
+    "computer-vision",
+    "desktop-automation",
+    "gui-automation",
+    "llm",
+    "macos",
+    "multimodal-ai",
+    "rpa",
+    "wechat",
+    "wechat-bot",
+    "ai-automation",
+    "chatbot"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "Agent",
+    "Digital Twin",
+    "LLM"
+   ],
+   "history": {
+    "2026-12-22": 171
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOUyBWcw",
+   "name": "Zhangweihui666/silver-tourism-digital-twin",
+   "desc": "Semantic digital twin and 500-agent simulation laboratory for age-friendly research in historic districts.",
+   "topics": [
+    "accessibility",
+    "age-friendly",
+    "agent-based-simulation",
+    "digital-twin",
+    "gaussian-splatting",
+    "openstreetmap",
+    "threejs",
+    "tourism-research",
+    "historic-district"
+   ],
+   "lang": "JavaScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Digital Twin",
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 170
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOTtSnjg",
+   "name": "fatasia/DeepMonkey-Studio",
+   "desc": "从 Vibe Coding 到 Vibe World：AI原生的可编程三维世界，面向元宇宙、Science、世界模型的开源底座",
+   "topics": [
+    "3d",
+    "ai-agents",
+    "bim",
+    "cad",
+    "digital-twin",
+    "industrial-automation",
+    "iot",
+    "mcp",
+    "metaverse",
+    "plc",
+    "react",
+    "rust",
+    "scada",
+    "simulation",
+    "threejs"
+   ],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "Digital Twin",
+    "MCP"
+   ],
+   "history": {
+    "2026-12-22": 160
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDORMjPow",
+   "name": "syzygyhack/open-foundry",
+   "desc": "open-source ontology platform for operational digital twins",
+   "topics": [
+    "digital-twin",
+    "ontology",
+    "apache-age",
+    "authorization",
+    "data-governance",
+    "fhir",
+    "graphql",
+    "knowledge-graph",
+    "openfga",
+    "postgresql",
+    "rebac",
+    "typescript"
+   ],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Digital Twin"
+   ],
+   "history": {
+    "2026-12-22": 154
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOWVGVVg",
+   "name": "crateosai/warehouse-twin",
+   "desc": "Open-source framework for building warehouse digital twins, replaying operational data and simulating warehouse processes in 3D.",
+   "topics": [
+    "3d-visualization",
+    "digital-twin",
+    "epcis",
+    "intralogistics",
+    "logistics",
+    "robotics",
+    "simulation",
+    "supply-chain",
+    "warehouse",
+    "warehouse-automation",
+    "warehouse-management"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Digital Twin",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 149
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOSlTm3g",
+   "name": "sixb-ai/sixb",
+   "desc": "Open-source TypeScript framework for building operational software used by humans and AI agents.",
+   "topics": [
+    "agents",
+    "ai-agents",
+    "bun",
+    "enterprise-ai",
+    "event-driven",
+    "llm",
+    "ontology",
+    "typescript",
+    "workflow-automation",
+    "workflow-engine",
+    "workflows",
+    "business-automation",
+    "data-integration",
+    "developer-tools",
+    "digital-twin"
+   ],
+   "lang": "TypeScript",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "AI",
+    "Digital Twin",
+    "LLM"
+   ],
+   "history": {
+    "2026-12-22": 143
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOI6Aw7w",
+   "name": "QuantumNovice/awesome-civil-engineering",
+   "desc": "Awesome civil engineering software and programming reosurces",
+   "topics": [
+    "python",
+    "awesome-list",
+    "contributions-welcome",
+    "civil-engineering",
+    "javascript",
+    "rust",
+    "aec",
+    "awesome",
+    "bim",
+    "cad",
+    "digital-twin",
+    "finite-element-analysis",
+    "geotechnical-engineering",
+    "gis",
+    "hydraulics"
+   ],
+   "lang": "Python",
+   "country": "Hàn Quốc",
+   "cats": [
+    "Digital Twin",
+    "GIS"
+   ],
+   "history": {
+    "2026-12-22": 137
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNTc3NTUxNDc=",
+   "name": "PlantSimulationLab/Helios",
+   "desc": "Open-source 3D simulator of plants and their environment: functional-structural plant modeling (FSPM), dynamic plant models, ray-traced radiation, photosynthesis, stomatal conductance, energy balance/ET, synthetic auto-annotated LiDAR and camera imagery, and plant digital twins. C++ with a Python API (PyHelios).",
+   "topics": [
+    "crop-modelling",
+    "evapotranspiration",
+    "fspm",
+    "photosynthesis",
+    "plant-modeling",
+    "plant-phenotyping",
+    "ray-tracing",
+    "remote-sensing",
+    "synthetic-data-generation",
+    "3d-plant-simulation",
+    "digital-twin"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Digital Twin",
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 123
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk1NDM3NjIyMA==",
+   "name": "AtsushiSakai/PythonRobotics",
+   "desc": "Python sample codes and textbook for robotics algorithms.",
+   "topics": [
+    "python",
+    "robotics",
+    "algorithm",
+    "path-planning",
+    "control",
+    "animation",
+    "localization",
+    "slam",
+    "cvxpy",
+    "ekf",
+    "autonomous-vehicles",
+    "autonomous-driving",
+    "mapping",
+    "autonomous-navigation",
+    "robot"
+   ],
+   "lang": "Python",
+   "country": "Nhật Bản",
+   "cats": [
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 31166
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOSDnhmQ",
+   "name": "Robbyant/lingbot-map",
+   "desc": "[ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction",
+   "topics": [
+    "3d-reconstruction",
+    "3d-vision",
+    "multi-view-stereo",
+    "reconstruction",
+    "slam",
+    "computer-vision"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 19701
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOS2IjYg",
+   "name": "makerspet/oomwoo",
+   "desc": "Open-source vacuum robot cleaner",
+   "topics": [
+    "3d-printing",
+    "arduino",
+    "diy-electronics",
+    "diy-project",
+    "esp32",
+    "esp32-arduino",
+    "home-assistant",
+    "lidar",
+    "lidar-slam",
+    "raspberry-pi",
+    "ros2",
+    "slam",
+    "vacuum-cleaner",
+    "vacuum-robot"
+   ],
+   "lang": "Python",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 13456
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNzYyNjk4NjY=",
+   "name": "TixiaoShan/LIO-SAM",
+   "desc": "LIO-SAM: Tightly-coupled Lidar Inertial Odometry via Smoothing and Mapping",
+   "topics": [
+    "lidar-odometry",
+    "lidar-slam",
+    "loam-velodyne",
+    "lidar-inertial",
+    "3d-mapping",
+    "slam",
+    "ouster-slam",
+    "velodyne-slam",
+    "ouster",
+    "velodyne"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 5000
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMDM0NDI4OTg=",
+   "name": "MichaelGrupp/evo",
+   "desc": "Python package for the evaluation of odometry and SLAM",
+   "topics": [
+    "slam",
+    "odometry",
+    "evaluation",
+    "metrics",
+    "robotics",
+    "trajectory",
+    "benchmark",
+    "ros",
+    "kitti",
+    "tum",
+    "mapping",
+    "euroc",
+    "ros2",
+    "trajectory-analysis",
+    "trajectory-evaluation"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 4390
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyMjg1MDExMA==",
+   "name": "introlab/rtabmap",
+   "desc": "RTAB-Map library and standalone application",
+   "topics": [
+    "slam",
+    "scanning",
+    "mapping",
+    "localization",
+    "project-tango",
+    "robotics",
+    "android",
+    "ios",
+    "ros",
+    "ros2"
+   ],
+   "lang": "C++",
+   "country": "Canada",
+   "cats": [
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 4176
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzMTYxMzM2",
+   "name": "RainerKuemmerle/g2o",
+   "desc": "g2o: A General Framework for Graph Optimization",
+   "topics": [
+    "g2o",
+    "slam",
+    "c-plus-plus",
+    "graph-optimization",
+    "cpp"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 3488
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNzk4NTg2NzE=",
+   "name": "luigifreda/pyslam",
+   "desc": "pySLAM is a hybrid Python/C++ Visual SLAM pipeline supporting monocular, stereo, and RGB-D cameras. It provides a broad set of modern local and global feature extractors, multiple loop-closure strategies, a volumetric reconstruction module, integrated depth-prediction models, and semantic segmentation capabilities for enhanced scene understanding.",
+   "topics": [
+    "3d-reconstruction",
+    "depth-prediction",
+    "feature-matching",
+    "global-features",
+    "local-features",
+    "rgbd-slam",
+    "scene-understanding",
+    "semantic-mapping",
+    "semantic-segmentation",
+    "semantic-understanding",
+    "slam",
+    "stereo-slam",
+    "end-to-end-reconstruction",
+    "depth-estimation",
+    "instance-segmentation"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 3458
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk1NjQwNDc1Mw==",
+   "name": "jslee02/awesome-robotics-libraries",
+   "desc": ":sunglasses: A curated list of robotics libraries and software",
+   "topics": [
+    "robotics-libraries",
+    "multibody-dynamics",
+    "simulation",
+    "robotics",
+    "motion-planning",
+    "slam",
+    "awesome-list",
+    "optimization",
+    "machine-learning",
+    "awesome",
+    "robotics-library",
+    "robotics-simulation"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 3145
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOPbt_IQ",
+   "name": "nv-tlabs/vipe",
+   "desc": "ViPE: Video Pose Engine for Geometric 3D Perception",
+   "topics": [
+    "3d",
+    "camera",
+    "depth-estimation",
+    "slam"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 2249
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOIlHN9g",
+   "name": "3D-Vision-World/awesome-NeRF-and-3DGS-SLAM",
+   "desc": "A comprehensive list of Implicit Representations, NeRF and 3D Gaussian Splatting papers relating to SLAM/Robotics domain, including papers, videos, codes, and related websites",
+   "topics": [
+    "slam",
+    "lidar-slam",
+    "nerf",
+    "robotics",
+    "vslam",
+    "3dgs",
+    "awesome",
+    "gaussiansplatting"
+   ],
+   "lang": "Chưa rõ",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 2174
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk2MTYxMTI0OA==",
+   "name": "ROBOTIS-GIT/turtlebot3",
+   "desc": "ROS packages for Turtlebot3",
+   "topics": [
+    "robotis",
+    "robot",
+    "dynamixel",
+    "turtlebot3",
+    "turtlebot",
+    "mobile",
+    "ros",
+    "package",
+    "gazebo",
+    "slam",
+    "navigation"
+   ],
+   "lang": "C++",
+   "country": "Hàn Quốc",
+   "cats": [
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 2119
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOHl367w",
+   "name": "ShisatoYano/AutonomousVehicleControlBeginnersGuide",
+   "desc": "Learn autonomous driving by building it: Python simulations and an open textbook where one self-driving system grows chapter by chapter.",
+   "topics": [
+    "algorithm",
+    "autonomous-driving",
+    "autonomous-navigation",
+    "autonomous-vehicles",
+    "localization",
+    "mapping",
+    "object-detection",
+    "object-tracking",
+    "path-planning",
+    "path-tracking",
+    "perception",
+    "python",
+    "slam",
+    "education",
+    "kalman-filter"
+   ],
+   "lang": "Python",
+   "country": "Nhật Bản",
+   "cats": [
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 1994
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOGZ5tHA",
+   "name": "koide3/glim",
+   "desc": "GLIM: versatile and extensible point cloud-based 3D localization and mapping framework",
+   "topics": [
+    "slam",
+    "3d",
+    "gpu",
+    "lidar",
+    "mapping",
+    "ros",
+    "imu",
+    "localization",
+    "ros2"
+   ],
+   "lang": "C++",
+   "country": "Nhật Bản",
+   "cats": [
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 1993
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzMzA5NzI3MDQ=",
+   "name": "changh95/visual-slam-roadmap",
+   "desc": "Roadmap to become a Visual-SLAM developer in 2026",
+   "topics": [
+    "visual-slam",
+    "slam",
+    "roadmap",
+    "robotics",
+    "computer-vision",
+    "awesome",
+    "awesome-list",
+    "visual-inertial-odometry",
+    "vio",
+    "rgb-d",
+    "deep-learning"
+   ],
+   "lang": "Astro",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 1845
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOGoSjkw",
+   "name": "symforce-org/symforce",
+   "desc": "Fast symbolic computation, code generation, and nonlinear optimization for robotics",
+   "topics": [
+    "robotics",
+    "python",
+    "cpp",
+    "code-generation",
+    "optimization",
+    "symbolic-computation",
+    "slam",
+    "computer-vision",
+    "motion-planning",
+    "structure-from-motion",
+    "autonomous-vehicles"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 1662
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOGXS1mw",
+   "name": "pypose/pypose",
+   "desc": "A library for differentiable robotics on manifolds.",
+   "topics": [
+    "robotics",
+    "pytorch",
+    "python",
+    "learning",
+    "lie-group",
+    "optimization",
+    "deep-learning",
+    "computer-graphics",
+    "geometric-deep-learning",
+    "physics",
+    "slam",
+    "control",
+    "planning",
+    "autonomous-robots",
+    "kalman-filter"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 1629
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzMzQ2MjU4MQ==",
+   "name": "petercorke/robotics-toolbox-matlab",
+   "desc": "Robotics Toolbox for MATLAB",
+   "topics": [
+    "matlab",
+    "robotics",
+    "kinematics",
+    "dynamics",
+    "slam",
+    "motion-planning",
+    "mobile-robots",
+    "matlab-toolbox",
+    "jacobian",
+    "arm-robot",
+    "kalman-filter",
+    "rigid-body-dynamics",
+    "trajectory-generation"
+   ],
+   "lang": "MATLAB",
+   "country": "Úc",
+   "cats": [
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 1593
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyMTg0NzA4MDQ=",
+   "name": "Awesome-Image-Registration-Organization/awesome-image-registration",
+   "desc": "image registration related books, papers, videos, and toolboxes ",
+   "topics": [
+    "awesome",
+    "awesome-list",
+    "image",
+    "image-processing",
+    "image-registration",
+    "medical-images",
+    "natural-images",
+    "remote-sensing-image",
+    "point-cloud-registration",
+    "slam"
+   ],
+   "lang": "Chưa rõ",
+   "country": "Trung Quốc",
+   "cats": [
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 1561
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOGLy2aQ",
+   "name": "Vincentqyw/cv-arxiv-daily",
+   "desc": "🎓Automatically Update CV Papers Daily using Github Actions",
+   "topics": [
+    "cv",
+    "paper",
+    "robotics",
+    "slam",
+    "sfm",
+    "arxiv",
+    "deep-learning",
+    "paperwithcode",
+    "image-matching",
+    "3d-reconstruction",
+    "structure-from-motion",
+    "nerf",
+    "lidar",
+    "localization",
+    "mapping"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 1525
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOGNm9ow",
+   "name": "NVIDIA-ISAAC-ROS/isaac_ros_visual_slam",
+   "desc": "Visual SLAM/odometry package based on NVIDIA-accelerated cuVSLAM",
+   "topics": [
+    "ros",
+    "visual-odometry",
+    "perception",
+    "slam",
+    "robotics",
+    "localization",
+    "ros2-humble",
+    "ros2",
+    "gpu",
+    "jetson"
+   ],
+   "lang": "C++",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 1515
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOUFy38A",
+   "name": "amap-cvlab/ABot-Recon",
+   "desc": "Streaming 3D reconstruction from only video input: Revisiting Local Context for Long-Horizon Streaming 3D Reconstruction",
+   "topics": [
+    "3d-reconstruction",
+    "slam",
+    "abot-recon"
+   ],
+   "lang": "Python",
+   "country": "Trung Quốc",
+   "cats": [
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 1457
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNTUzNDc0NjQ=",
+   "name": "szenergy/awesome-lidar",
+   "desc": "😎 Awesome LIDAR list. The list includes LIDAR manufacturers, datasets, point cloud-processing algorithms, point cloud frameworks and simulators.",
+   "topics": [
+    "awesome-list",
+    "awesome",
+    "lidar",
+    "pointcloud",
+    "point-cloud",
+    "3d-lidar",
+    "3d",
+    "autonomous-driving",
+    "obstacle-detection",
+    "slam",
+    "simulator",
+    "szenergy",
+    "sze",
+    "szegyetem"
+   ],
+   "lang": "Chưa rõ",
+   "country": "Chưa rõ",
+   "cats": [
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 1394
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk4NzI5NDcyNA==",
+   "name": "stereolabs/zed-sdk",
+   "desc": "⚡️The spatial perception framework for rapidly building smart robots and spaces",
+   "topics": [
+    "zed-camera",
+    "stereo-vision",
+    "slam",
+    "3d-reconstruction",
+    "computer-vision",
+    "depth-camera",
+    "depth-estimation",
+    "human-pose-estimation",
+    "machine-learning",
+    "object-detection",
+    "perception",
+    "point-cloud",
+    "realtime",
+    "stereo",
+    "stereolabs"
+   ],
+   "lang": "C++",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 1254
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk0MDEzMTM2NzI=",
+   "name": "SJTU-ViSYS/M2DGR",
+   "desc": "M2DGR： a Multi-modal and Multi-scenario Dataset for Ground Robots(RA-L2021 & ICRA2022)",
+   "topics": [
+    "slam",
+    "dataset",
+    "robotics"
+   ],
+   "lang": "Chưa rõ",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 1234
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOHWaNIw",
+   "name": "sair-lab/AirSLAM",
+   "desc": "[TRO 2025] AirVO upgrades to AirSLAM",
+   "topics": [
+    "odometry",
+    "slam",
+    "visual-odometry",
+    "superpoint",
+    "superglue",
+    "visual-slam"
+   ],
+   "lang": "C++",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 1228
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNTYyODk0Mjg=",
+   "name": "MOLAorg/mola",
+   "desc": "A Modular Optimization framework for Localization and mApping (MOLA)",
+   "topics": [
+    "slam",
+    "lidar",
+    "lidar-point-cloud",
+    "localization",
+    "mobile-robots",
+    "graph-slam",
+    "toolkit",
+    "cxx",
+    "cxx17",
+    "visual-slam",
+    "computer-vision",
+    "datasets",
+    "lidar-inertial-odometry",
+    "lidar-odometry",
+    "lidar-slam"
+   ],
+   "lang": "C++",
+   "country": "Tây Ban Nha",
+   "cats": [
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 1095
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOS5Yttw",
+   "name": "sjtuyinjie/Ultra-Fusion",
+   "desc": "Ultra-Fusion: A Resilient Tightly-Coupled Multi-Sensor Fusion SLAM Framework under Sensor Degradation and Spatiotemporal Perturbation",
+   "topics": [
+    "lio",
+    "lvio",
+    "slam",
+    "vio",
+    "gaussiansplatting",
+    "autonomous-driving",
+    "foundation-models",
+    "robotics",
+    "sota",
+    "uav",
+    "unified-framework"
+   ],
+   "lang": "Shell",
+   "country": "Trung Quốc",
+   "cats": [
+    "Drone",
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 947
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzNjg1MzYzMDE=",
+   "name": "jedeschaud/ct_icp",
+   "desc": "CT-ICP: Continuous-Time LiDAR Odometry",
+   "topics": [
+    "lidar",
+    "odometry",
+    "robotics",
+    "ros",
+    "slam",
+    "ct-icp"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 915
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOMv2VMw",
+   "name": "MIT-SPARK/KISS-Matcher",
+   "desc": "KISS-Matcher: Fast, Robust, and Scalable Registration + ROS2 SLAM examples",
+   "topics": [
+    "point-cloud-registration",
+    "pointcloud-registration",
+    "registration",
+    "3d-mapping",
+    "feature-extraction",
+    "feature-matching",
+    "lidar",
+    "rgb-d",
+    "fpfh",
+    "faster-pfh",
+    "graph-pruning",
+    "lidar-slam",
+    "ros2",
+    "slam"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 835
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOV8wbyA",
+   "name": "Robbyant/lingbot-map-v2",
+   "desc": "LingBot-Map 2.0: Reconsolidatable Streaming 3D Reconstruction",
+   "topics": [
+    "3d-vision",
+    "reconstruction",
+    "slam",
+    "3d-reconstruction",
+    "computer-vision",
+    "multi-view-stereo"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 826
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNzQ5NzUyMjk=",
+   "name": "mathiasmantelli/awesome-mobile-robotics",
+   "desc": "Useful links of different content related to AI, Computer Vision, and Robotics.",
+   "topics": [
+    "mobile-robotics",
+    "autonomous-systems",
+    "ros",
+    "uav",
+    "youtube",
+    "books",
+    "lab",
+    "labs",
+    "autonomous-robots",
+    "awesome-list",
+    "slam",
+    "robotics",
+    "datasets",
+    "localization",
+    "research"
+   ],
+   "lang": "Chưa rõ",
+   "country": "Đức",
+   "cats": [
+    "Drone",
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 794
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOGOEr6A",
+   "name": "zhuhu00/Awesome_Dynamic_SLAM",
+   "desc": "Dynamic SLAM, Life-long SLAM Research(Lidar, Visual, Sensor Fusion etc.) ",
+   "topics": [
+    "lidar",
+    "mapping",
+    "robotics",
+    "slam"
+   ],
+   "lang": "Chưa rõ",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 738
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDONRafQQ",
+   "name": "cocel-postech/genz-icp",
+   "desc": "GenZ-ICP: Generalizable and Degeneracy-Robust LiDAR Odometry Using an Adaptive Weighting (IEEE RA-L 2025)",
+   "topics": [
+    "icp",
+    "lidar-odometry",
+    "lidar-slam",
+    "pose-estimation",
+    "robotics",
+    "ros",
+    "ros2",
+    "slam",
+    "degeneracy",
+    "lidar-degeneracy",
+    "genzicp",
+    "corridor",
+    "degenerate",
+    "degenerative",
+    "tunnel"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 734
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOPpLIeQ",
+   "name": "PRBonn/rko_lio",
+   "desc": "A Robust Approach for LiDAR-Inertial Odometry Without Sensor-Specific Modelling",
+   "topics": [
+    "inertial",
+    "lidar",
+    "mapping",
+    "odometry",
+    "slam",
+    "lidar-inertial-odometry",
+    "robotics",
+    "ros",
+    "ros2",
+    "imu"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 720
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOUKllBQ",
+   "name": "reality-opened/openreality",
+   "desc": "Open Reality: phone video to AI-queryable 3D scenes. MCP tools for Claude/Codex/Cursor (npm openreality-mcp), the self-hostable broker, and the VGGT-SLAM library, in one repo. BSD-2-Clause.",
+   "topics": [
+    "3d",
+    "claude",
+    "codex",
+    "cordis",
+    "cursor",
+    "gaussian-splatting",
+    "mcp",
+    "model-context-protocol",
+    "robotics",
+    "slam",
+    "3d-reconstruction",
+    "claude-code",
+    "isaac-sim",
+    "lerobot",
+    "mcp-server"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "MCP",
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 718
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOO_Fw7Q",
+   "name": "JacopoPan/aerial-autonomy-stack",
+   "desc": "An open harness to simulate and deploy PX4/ArduPilot/Betaflight perception-based drone swarms with ROS2, YOLO, NVIDIA Jetson",
+   "topics": [
+    "ardupilot",
+    "fixed-wing",
+    "px4",
+    "ros2",
+    "vtol",
+    "drone",
+    "quadrotor",
+    "simulation",
+    "hitl",
+    "gazebo",
+    "jetpack",
+    "lidar",
+    "yolo",
+    "multi-agent",
+    "offboard"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone",
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 683
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOGs9TAg",
+   "name": "leggedrobotics/open3d_slam",
+   "desc": "Pointcloud-based graph SLAM written in C++ using open3D library.",
+   "topics": [
+    "ros",
+    "cpp",
+    "mapping",
+    "open3d",
+    "pointcloud",
+    "robotics",
+    "slam",
+    "open3d-catkin",
+    "lidar",
+    "localization"
+   ],
+   "lang": "C++",
+   "country": "Thụy Sĩ",
+   "cats": [
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 646
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOMVuMUw",
+   "name": "VSLAM-LAB/VSLAM-LAB",
+   "desc": "A Comprehensive Framework for Visual SLAM Systems and Datasets",
+   "topics": [
+    "computer-vision",
+    "robotics",
+    "slam",
+    "vslam"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 577
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk3NTEyNDg0",
+   "name": "ArduPilot/ardupilot",
+   "desc": "ArduPlane, ArduCopter, ArduRover, ArduSub source",
+   "topics": [
+    "arducopter",
+    "ardupilot",
+    "arduplane",
+    "ardurover",
+    "ardusub",
+    "uav",
+    "drone",
+    "plane",
+    "copter",
+    "rover",
+    "sub",
+    "autopilot",
+    "mavlink",
+    "dronekit",
+    "uas"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 16624
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk1Mjk4Nzkw",
+   "name": "PX4/PX4-Autopilot",
+   "desc": "PX4 Autopilot Software",
+   "topics": [
+    "px4",
+    "pixhawk",
+    "uav",
+    "uas",
+    "dronecode",
+    "autopilot",
+    "ros",
+    "drone",
+    "mavlink",
+    "multicopter",
+    "fixed-wing",
+    "ugv",
+    "mavros",
+    "qgroundcontrol",
+    "dds"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 13283
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNDQ3MDA5MA==",
+   "name": "OpenDroneMap/ODM",
+   "desc": "A command line toolkit to generate maps, point clouds, 3D models and DEMs from drone, balloon or kite images. 📷",
+   "topics": [
+    "point-cloud",
+    "photogrammetry",
+    "drone",
+    "uas",
+    "structure-from-motion",
+    "aerial-imagery"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 6719
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk4MDk2MzI2",
+   "name": "openMVG/openMVG",
+   "desc": "open Multiple View Geometry library. Basis for 3D computer vision and Structure from Motion.",
+   "topics": [
+    "geometry",
+    "computer-vision",
+    "openmvg",
+    "structure-from-motion",
+    "sfm",
+    "multiple-view-geometry",
+    "drone",
+    "photogrammetry",
+    "3d-reconstruction"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 6631
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNTEwNjQ0Mzk=",
+   "name": "ExpressLRS/ExpressLRS",
+   "desc": "High Performance Open Source Radio Control Link",
+   "topics": [
+    "rc",
+    "lora",
+    "esp8266",
+    "esp32",
+    "fpv",
+    "quadcopter",
+    "remote-control",
+    "sx1280",
+    "sx1276",
+    "drone",
+    "lr1121"
+   ],
+   "lang": "C",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 5584
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNTY3ODQ0",
+   "name": "mavlink/qgroundcontrol",
+   "desc": "Cross-platform ground control station for drones (Android, iOS, Mac OS, Linux, Windows)",
+   "topics": [
+    "mavlink",
+    "qt",
+    "px4",
+    "drone",
+    "uav",
+    "uas",
+    "pixhawk",
+    "ardupilot",
+    "hacktoberfest"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 5193
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNzQwNjYzMDc=",
+   "name": "espressif/esp-drone",
+   "desc": "Mini Drone/Quadcopter Firmware for ESP32 and ESP32-S Series SoCs.",
+   "topics": [
+    "drone",
+    "quadcopter",
+    "esp32"
+   ],
+   "lang": "C",
+   "country": "Trung Quốc",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 2676
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyOTMzNjUxNDk=",
+   "name": "okalachev/flix",
+   "desc": "Making an ESP32-based quadcopter from scratch",
+   "topics": [
+    "arduino",
+    "control-theory",
+    "esp32",
+    "quadcopter",
+    "autopilot",
+    "flight-control",
+    "mavlink",
+    "drone",
+    "uav",
+    "quadcopter-firmware",
+    "flight-controller"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 2636
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDORKat8A",
+   "name": "arpanghosh8453/open-dronelog",
+   "desc": "Drone Log analyzer: A high-performance universal dashboard application for organizing and analyzing DJI/Litchi flight logs privately in one place. Supports plugin for custom flight log formats. Built with Tauri v2, DuckDB, and React.",
+   "topics": [
+    "dashboard",
+    "data-analysis",
+    "data-visualization",
+    "desktop",
+    "dji",
+    "drone",
+    "duckdb",
+    "flight",
+    "linux",
+    "logs",
+    "macos",
+    "react",
+    "statistics",
+    "tauri",
+    "uav"
+   ],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 1627
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNDUzMzg5Mjk=",
+   "name": "DroneBridge/ESP32",
+   "desc": "DroneBridge for ESP32. A secure & transparent telemetry link with support for WiFi and ESP-NOW. Supporting MAVLink, MSP, LTM or any other protocol",
+   "topics": [
+    "dronebridge",
+    "uav",
+    "mavlink",
+    "msp",
+    "multiwii",
+    "ltm",
+    "esp32",
+    "espressif",
+    "drone",
+    "multicopter",
+    "inav",
+    "pixhawk",
+    "ardupilot",
+    "qgroundcontrol",
+    "communication-systems"
+   ],
+   "lang": "C",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 1170
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOHTctjQ",
+   "name": "mazupo/pi-webrtc",
+   "desc": "Low-latency hardware-accelerated WebRTC video streaming and remote control for Raspberry Pi & NVIDIA Jetson",
+   "topics": [
+    "webrtc",
+    "hardware-encoding",
+    "nvidia-jetson",
+    "raspberry-pi",
+    "realtime-streaming",
+    "remote-control",
+    "video-streaming",
+    "cloudflare-realtime",
+    "drone",
+    "livekit",
+    "low-latency",
+    "robotics",
+    "teleoperation",
+    "whep"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone",
+    "Robots",
+    "Video"
+   ],
+   "history": {
+    "2026-12-22": 1014
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk3Njg2NTAwNw==",
+   "name": "rtlopez/esp-fc",
+   "desc": "Flight controller software for hobbyist - build your own flight controller.",
+   "topics": [
+    "esp32",
+    "flight-controller",
+    "drone",
+    "hobby",
+    "rp2350",
+    "dshot",
+    "dynamic-notch",
+    "multicopter",
+    "quadrocopter",
+    "remote-control",
+    "rpm-filter",
+    "elrs",
+    "gyro",
+    "mpu9250",
+    "esp-now"
+   ],
+   "lang": "C",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 922
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk0MDI1NTc2ODk=",
+   "name": "Firmament-Autopilot/FMT-Firmware",
+   "desc": "Firmament Autopilot Embedded System",
+   "topics": [
+    "uav",
+    "embedded",
+    "drone",
+    "robotics",
+    "pixhawk",
+    "multicopter",
+    "autonomous-vehicles",
+    "evtol",
+    "autopilot",
+    "mavlink",
+    "mbd",
+    "simulink",
+    "firmament-autopilot",
+    "flight-controller"
+   ],
+   "lang": "C",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 740
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk3Njk5MDI0MQ==",
+   "name": "CopterExpress/clover",
+   "desc": "ROS-based framework and RPi image to control PX4-powered drones 🍀",
+   "topics": [
+    "ros",
+    "px4",
+    "mavros",
+    "aruco",
+    "quadcopter",
+    "computer-vision",
+    "optical-flow",
+    "drone",
+    "education",
+    "raspberry-pi",
+    "robotics"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 698
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNjA4NjQxMTE=",
+   "name": "ctu-mrs/mrs_uav_system",
+   "desc": "The entry point to the MRS UAV system.",
+   "topics": [
+    "uav",
+    "ros",
+    "drone",
+    "control",
+    "estimation",
+    "tracking",
+    "gazebo"
+   ],
+   "lang": "Shell",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 660
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMTM5MDUyMjA=",
+   "name": "webstream-labs/jmuxer",
+   "desc": "jMuxer - a simple javascript mp4 muxer that works in both browser and node environment.",
+   "topics": [
+    "h264",
+    "raw-h264-player",
+    "aac",
+    "jmuxer",
+    "mse",
+    "mp4",
+    "mp4-muxer",
+    "media-source-extension",
+    "rtsp",
+    "hls",
+    "h264-player",
+    "aac-player",
+    "chunk",
+    "javascript-mp4-player",
+    "html5-mp4-player"
+   ],
+   "lang": "JavaScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 650
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNzgzMjc1Njk=",
+   "name": "dji-sdk/Payload-SDK",
+   "desc": "DJI Payload SDK Official Repository",
+   "topics": [
+    "dji",
+    "uav",
+    "dji-sdk",
+    "payload",
+    "gimbal",
+    "camera",
+    "sensors",
+    "lidar",
+    "drone",
+    "payload-sdk",
+    "robotics",
+    "flight-controller",
+    "collision-avoidance",
+    "m300",
+    "m300-rtk"
+   ],
+   "lang": "C",
+   "country": "Trung Quốc",
+   "cats": [
+    "Drone",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 567
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMjIwNDc2NQ==",
+   "name": "sfwa/ukf",
+   "desc": "Header-only C++17 Unscented Kalman Filter library for state and parameter estimation",
+   "topics": [
+    "kalman-filter",
+    "state-estimation",
+    "ukf",
+    "unscented-filtering",
+    "attitude-estimation",
+    "euroc-dataset",
+    "inertial-navigation",
+    "inertial-navigation-systems",
+    "ahrs",
+    "cpp",
+    "drone",
+    "eigen",
+    "embedded",
+    "header-only",
+    "imu"
+   ],
+   "lang": "C++",
+   "country": "Úc",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 531
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOGXm9KQ",
+   "name": "qqqlab/madflight",
+   "desc": "Flight Controller for ESP32 / Raspberry Pico / STM32",
+   "topics": [
+    "esp32",
+    "flight-controller",
+    "stm32",
+    "rp2040",
+    "betaflight",
+    "drone",
+    "quadcopter",
+    "multicopter",
+    "drones",
+    "uav",
+    "mavlink",
+    "ardupilot",
+    "autopilot",
+    "fpv",
+    "rp2350"
+   ],
+   "lang": "C",
+   "country": "Thụy Sĩ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 531
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOM2R1vQ",
+   "name": "kitoweeknd/RFUAV",
+   "desc": "This is official repository of our paper \"RFUAV: A Benchmark Dataset for Unmanned Aerial Vehicle Detection and Identification\".  Codes include a two stage model to achieve drone detection and classification using some FFT/STFT analytical method. The Raw data will be free to use after our paper is accept. Star us!!!!, if you think this is useful♥",
+   "topics": [
+    "deep-learning",
+    "drone",
+    "fft-analysis",
+    "stft",
+    "uav-communications",
+    "uav-detection",
+    "radiofrequency",
+    "signal-processing",
+    "yolo",
+    "cnn-classification",
+    "transformer"
+   ],
+   "lang": "Python",
+   "country": "Trung Quốc",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 474
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDORtCIUQ",
+   "name": "batear-io/batear",
+   "desc": "● batear — Ultra-low-cost, off-grid acoustic drone detector. Edge computing. Protect your airspace with a microphone.",
+   "topics": [
+    "acoustic",
+    "anti-war",
+    "drone",
+    "drone-detection",
+    "esp32",
+    "heltec",
+    "lora",
+    "home-assistant",
+    "lilygo",
+    "poe"
+   ],
+   "lang": "C",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 448
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOPDHqGg",
+   "name": "Extelligence-ai/bagel",
+   "desc": "Query robotics, drone, and IoT data in plain English through an MCP server, with an intelligent edge data reduction pipeline that keeps only the data that matters.",
+   "topics": [
+    "robotics",
+    "ros2",
+    "mcp",
+    "drone",
+    "ardupilot",
+    "betaflight",
+    "px4-autopilot",
+    "claude",
+    "data-reduction",
+    "duckdb",
+    "iot",
+    "mcap",
+    "mcp-server",
+    "model-context-protocol",
+    "ros"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone",
+    "MCP",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 415
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOWVBMmA",
+   "name": "vinodsite8596/melodics-ultimate",
+   "desc": "Melodics Ultimate; rhythm training app for Windows desktop; pad and key play-along lessons, groove drills, real-time feedback and skill tracking. Producers and beginners.",
+   "topics": [
+    "melodics-ultimate",
+    "melodics-ultimate-demo",
+    "melodics-ultimate-desktop",
+    "melodics-ultimate-review",
+    "melodics-ultimate-tutorial",
+    "melodics-ultimate-windows-11",
+    "drone",
+    "gazebo",
+    "generic",
+    "imu",
+    "ios",
+    "jetson-nano",
+    "macos",
+    "nvidia",
+    "pure-pursuit"
+   ],
+   "lang": "Rust",
+   "country": "Ba Lan",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 387
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzNTY0MzQxNw==",
+   "name": "drone-plugins/drone-docker",
+   "desc": "Drone plugin for publishing Docker images",
+   "topics": [
+    "drone",
+    "drone-plugin"
+   ],
+   "lang": "Go",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 336
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk0NDYyNTM0MQ==",
+   "name": "appleboy/drone-ssh",
+   "desc": "Drone plugin for executing remote ssh commands",
+   "topics": [
+    "drone-plugin",
+    "ssh",
+    "drone",
+    "docker-image",
+    "docker-container",
+    "cli"
+   ],
+   "lang": "Go",
+   "country": "Đài Loan",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 319
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOUd_rog",
+   "name": "RomanSlack/jev-drone",
+   "desc": "Camera-only autonomous drone in MuJoCo with a small judgment model (TypeSafe Jev) in the loop at 2.5Hz",
+   "topics": [
+    "autonomous-agents",
+    "drone",
+    "mujoco",
+    "robotics",
+    "typesafe"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 307
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOTWZKgw",
+   "name": "doesthings/FreeFCC",
+   "desc": "Free FCC unlock for DJI smart controllers. No server, no license, no tracking. Download: freefcc.pages.dev",
+   "topics": [
+    "android",
+    "dji",
+    "drone",
+    "duml",
+    "fcc",
+    "open-source",
+    "rc2"
+   ],
+   "lang": "Kotlin",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 300
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDONRWifA",
+   "name": "lukeswitz/DragonSync-iOS",
+   "desc": "iOS Airspace Awareness. Compatible with WarDragon, SDRs and ESP32 devices",
+   "topics": [
+    "ads-b",
+    "detection",
+    "drone",
+    "ios",
+    "macos",
+    "sdr",
+    "sigint",
+    "swift",
+    "wardragon",
+    "esp32"
+   ],
+   "lang": "Swift",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 285
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk3MTg3MDc3Nw==",
+   "name": "PX4/flight_review",
+   "desc": "web application for flight log analysis & review",
+   "topics": [
+    "bokeh",
+    "plotting",
+    "flight-log-analysis",
+    "interactive-plots",
+    "px4",
+    "drone",
+    "python",
+    "web"
+   ],
+   "lang": "JavaScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 283
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDORaYRUw",
+   "name": "altnautica/ADOSMissionControlGCS",
+   "desc": "ADOS Mission Control: open-source ground control station for browser and desktop. FC setup, mission planning, flight, 3D simulation and fleet.",
+   "topics": [
+    "ardupilot",
+    "betaflight",
+    "drone",
+    "ground-control-station",
+    "inav",
+    "mavlink",
+    "uav",
+    "ados",
+    "electron",
+    "px4",
+    "typescript"
+   ],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 266
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk0MDgwMDEwOQ==",
+   "name": "yankailab/OpenKAI",
+   "desc": "OpenKAI: A modern framework for unmanned vehicle and robot control",
+   "topics": [
+    "pixhawk",
+    "robot",
+    "framework",
+    "jetson",
+    "vision",
+    "unmanned",
+    "drone"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 261
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMTQ4NDE5NTc=",
+   "name": "semantic-release/env-ci",
+   "desc": "Get environment variables exposed by CI services",
+   "topics": [
+    "appveyor",
+    "buildkite",
+    "ci",
+    "circleci",
+    "codeship",
+    "drone",
+    "environment",
+    "gitlab",
+    "jenkins",
+    "semaphore",
+    "shippable",
+    "wercker",
+    "travis",
+    "continuous-integration",
+    "bamboo"
+   ],
+   "lang": "JavaScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 244
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxOTg1MDQxNDA=",
+   "name": "BossHobby/QUICKSILVER",
+   "desc": "Flight Controller Firmware",
+   "topics": [
+    "stm32",
+    "drone",
+    "fpv",
+    "quadcopter",
+    "at32",
+    "whoop",
+    "flight-controller",
+    "quicksilver"
+   ],
+   "lang": "C",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 229
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOOHOi8A",
+   "name": "wish44165/YOLOv12-BoT-SORT-ReID",
+   "desc": "🔥 CVPR 2025 (Nashville TN, USA) - The 4th Anti-UAV Workshop & Challenge 🥉",
+   "topics": [
+    "artificial-intelligence",
+    "botsort",
+    "computer-vision",
+    "deep-learning",
+    "detection",
+    "infrared-images",
+    "multi-object-tracking",
+    "multi-uav",
+    "python",
+    "pytorch",
+    "tracking",
+    "tracking-by-detection",
+    "uav-swarm",
+    "yolov12",
+    "cvprw2025"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 219
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOQwTDbQ",
+   "name": "rubenCodeforges/ardudeck",
+   "desc": "One GCS to rule them all. ArduPilot, Betaflight, iNav - all in one app. Mission planning, PID tuning, OSD simulator, SITL with FlightGear. Cross-platform (Win/Mac/Linux)",
+   "topics": [
+    "ardupilot",
+    "betaflight",
+    "drone",
+    "flight-controller",
+    "fpv",
+    "gcs",
+    "ground-control-station",
+    "inav",
+    "inav-configurator",
+    "mavlink",
+    "mission-planner",
+    "msp",
+    "osd",
+    "sitl",
+    "uav"
+   ],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 198
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOTOp4Sw",
+   "name": "formiat/px4-ros2-drone-nav",
+   "desc": "Autonomous UAV navigation in GNSS-denied indoor spaces with no prior map: stereo VIO (MSCKF) and lidar-inertial odometry with map-based relocalization (SLAM), 3D occupancy mapping, D* Lite path planning and GPU MPPI obstacle avoidance. PX4 + ROS 2 + Gazebo SITL, DARPA SubT Urban.",
+   "topics": [
+    "autonomous-navigation",
+    "d-star-lite",
+    "drone",
+    "gazebo",
+    "gnss-denied",
+    "gps-denied",
+    "lidar-inertial-odometry",
+    "model-predictive-control",
+    "mppi",
+    "msckf",
+    "obstacle-avoidance",
+    "path-planning",
+    "px4",
+    "quadrotor",
+    "robotics"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 193
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk3MTU4MzYwMg==",
+   "name": "Developer-Y/cs-video-courses",
+   "desc": "List of Computer Science courses with video lectures.",
+   "topics": [
+    "computer-science",
+    "algorithms",
+    "systems",
+    "databases",
+    "machine-learning",
+    "web-development",
+    "security",
+    "computer-architecture",
+    "bioinformatics",
+    "robotics",
+    "embedded-systems",
+    "database-systems",
+    "computer-vision",
+    "quantum-computing",
+    "computational-biology"
+   ],
+   "lang": "Chưa rõ",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 85227
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk3NDYyNzYxNw==",
+   "name": "commaai/openpilot",
+   "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+   "topics": [
+    "driver-assistance-systems",
+    "robotics",
+    "advanced-driver-assistance-systems"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 66497
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyODA1Njc1Nzk=",
+   "name": "NaiboWang/EasySpider",
+   "desc": "A visual no-code/code-free web crawler/spider易采集：一个可视化浏览器自动化测试/数据采集/网页爬虫软件，可以无代码图形化的设计和执行爬虫任务。别名：ServiceWrapper面向Web应用的智能化服务封装系统。",
+   "topics": [
+    "code-free",
+    "crawler",
+    "gui",
+    "layman",
+    "spider",
+    "parameters",
+    "web",
+    "www",
+    "input-parameters",
+    "frontend",
+    "html",
+    "batch-processing",
+    "batch-script",
+    "visual",
+    "visualization"
+   ],
+   "lang": "JavaScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 44855
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOSJHpkw",
+   "name": "earthtojake/text-to-cad",
+   "desc": "Design physical products with AI",
+   "topics": [
+    "agents",
+    "ai-agents",
+    "cad",
+    "text-to-cad",
+    "mechanical-engineering",
+    "robotics",
+    "step",
+    "stl",
+    "stp"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 29209
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk0MDA1MDExMzY=",
+   "name": "google-deepmind/mujoco",
+   "desc": "Multi-Joint dynamics with Contact. A general purpose physics simulator.",
+   "topics": [
+    "robotics",
+    "physics",
+    "mujoco"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 19154
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxOTI1NzQyMg==",
+   "name": "questdb/questdb",
+   "desc": "QuestDB is a high performance, open-source, time-series database",
+   "topics": [
+    "time-series",
+    "low-latency",
+    "database",
+    "sql",
+    "questdb",
+    "tsdb",
+    "time-series-database",
+    "capital-markets",
+    "market-data",
+    "real-time-analytics",
+    "tick-data",
+    "kdb",
+    "parquet",
+    "apache-arrow",
+    "historian"
+   ],
+   "lang": "Java",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 17610
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOL8uIww",
+   "name": "TianxingChen/Embodied-AI-Guide",
+   "desc": "[Lumina具身智能社区] 具身智能技术指南 Embodied-AI-Guide",
+   "topics": [
+    "embodied-ai",
+    "guide",
+    "tutorial",
+    "robotics",
+    "embodied",
+    "robot",
+    "robotic"
+   ],
+   "lang": "Chưa rõ",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 17294
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzNjUyNTAxODM=",
+   "name": "zauberzeug/nicegui",
+   "desc": "Create web-based user interfaces with Python. The nice way.",
+   "topics": [
+    "gui",
+    "python",
+    "webapp",
+    "robotics",
+    "toolkit",
+    "frontend",
+    "interaction",
+    "scripting",
+    "interface",
+    "interfaces",
+    "website"
+   ],
+   "lang": "Python",
+   "country": "Đức",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 16415
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNjA1NTk4",
+   "name": "bulletphysics/bullet3",
+   "desc": "Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc.",
+   "topics": [
+    "simulation",
+    "robotics",
+    "kinematics",
+    "virtual-reality",
+    "reinforcement-learning",
+    "computer-animation",
+    "game-development",
+    "simulator",
+    "pybullet"
+   ],
+   "lang": "C++",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 15008
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNjEzNzI4NjA=",
+   "name": "DLR-RM/stable-baselines3",
+   "desc": "PyTorch version of Stable Baselines, reliable implementations of reinforcement learning algorithms. ",
+   "topics": [
+    "reinforcement-learning",
+    "reinforcement-learning-algorithms",
+    "machine-learning",
+    "gym",
+    "openai",
+    "baselines",
+    "toolbox",
+    "stable-baselines",
+    "python",
+    "pytorch",
+    "robotics",
+    "sde",
+    "gsde",
+    "sb3"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 14149
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNDU2OTM5MTY=",
+   "name": "kornia/kornia",
+   "desc": "🐍 Geometric Computer Vision Library for Spatial AI",
+   "topics": [
+    "computer-vision",
+    "image-processing",
+    "machine-learning",
+    "pytorch",
+    "deep-learning",
+    "neural-network",
+    "python",
+    "artificial-intelligence",
+    "robotics",
+    "spatial-ai",
+    "hacktoberfest"
+   ],
+   "lang": "Python",
+   "country": "Tây Ban Nha",
+   "cats": [
+    "AI",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 12573
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOHJFhiw",
+   "name": "rerun-io/rerun",
+   "desc": "The interface to robotics data.   Rerun SDK is an open-source toolkit for robotics data, from collection to training and deployment. It includes the Rerun Viewer and Rerun DB local to inspect and query your data.",
+   "topics": [
+    "robotics",
+    "database",
+    "multimodal-ai",
+    "physical-ai",
+    "rust-community",
+    "visualization-tools"
+   ],
+   "lang": "Rust",
+   "country": "Thụy Điển",
+   "cats": [
+    "AI",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 12033
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOM_AHpw",
+   "name": "NVlabs/Sana",
+   "desc": "SANA & Sol: Efficient Generative Models and Full-Stack Training & Inference Engines for Image, Video, World Modeling and Robotics ",
+   "topics": [
+    "diffusion",
+    "dit",
+    "pytorch",
+    "sana",
+    "text-to-image-generation",
+    "transformers",
+    "video-generation",
+    "linear-transformer",
+    "nvfp4",
+    "reinforcement-learning",
+    "system-algorithm-deisgn",
+    "text-to-video",
+    "world-models",
+    "streaming-video",
+    "robotics"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots",
+    "Video"
+   ],
+   "history": {
+    "2026-12-22": 10057
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMzkyMDU4NDc=",
+   "name": "nasa-jpl/open-source-rover",
+   "desc": "A build-it-yourself, 6-wheel rover based on the rovers on Mars!",
+   "topics": [
+    "mars-rover",
+    "mars",
+    "robotics",
+    "robot",
+    "diy",
+    "hardware",
+    "open-source"
+   ],
+   "lang": "HTML",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 9861
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOIcxRJA",
+   "name": "isaac-sim/IsaacLab",
+   "desc": "Unified framework for robot learning with multi-physics/renderer support",
+   "topics": [
+    "robot-learning",
+    "robotics",
+    "omniverse-kit-extension",
+    "isaac-sim"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 8929
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOOdgpPw",
+   "name": "newton-physics/newton",
+   "desc": "An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp, specifically targeting roboticists and simulation researchers.",
+   "topics": [
+    "physics-simulation",
+    "robotics",
+    "nvidia-warp",
+    "newton-physics"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 6216
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzMjY0NDExODg=",
+   "name": "PetoiCamp/OpenCat-Quadruped-Robot",
+   "desc": "An open source quadruped robot pet framework for developing Boston Dynamics-style four-legged robots that are perfect for STEM, coding & robotics education, IoT robotics applications, AI-enhanced robotics application services, research, and DIY robotics kit development. ",
+   "topics": [
+    "quadruped",
+    "walking",
+    "legged-robot",
+    "arduino",
+    "stem",
+    "simulation",
+    "quadruped-robot-gaits",
+    "raspberry-pi",
+    "robotics",
+    "ai",
+    "block-coding",
+    "education",
+    "iot",
+    "robot-dog",
+    "robot-kit"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 5666
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOPoBh1w",
+   "name": "Adam-CAD/CADAM",
+   "desc": "CADAM is the open source text-to-CAD web application",
+   "topics": [
+    "ai",
+    "cad",
+    "openscad",
+    "react",
+    "text-to-cad",
+    "wasm",
+    "agents",
+    "ai-agents",
+    "llms",
+    "mechnical-engineering",
+    "robotics",
+    "stl"
+   ],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 5532
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOQadH8g",
+   "name": "dorianborian/sesame-robot",
+   "desc": "An open and affordable mini quadruped robot based on ESP32.",
+   "topics": [
+    "hardware",
+    "robotics",
+    "walking-robot"
+   ],
+   "lang": "C",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 5383
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMzUzNjM0MDA=",
+   "name": "ros-navigation/navigation2",
+   "desc": "ROS 2 Navigation Framework and System",
+   "topics": [
+    "ros2",
+    "navigation",
+    "robotics"
+   ],
+   "lang": "C++",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 5246
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDONC03HQ",
+   "name": "dimensionalOS/dimos",
+   "desc": "Dimensional is the agentic operating system for physical space. Command humanoids, quadrupeds, drones, and other hardware platforms in natural language and build multi-agent systems that work seamlessly with physical input (cameras, lidar, actuators).",
+   "topics": [
+    "ai-agents",
+    "embodied-ai",
+    "humanoid",
+    "llm",
+    "manipulation",
+    "mcp",
+    "mujoco",
+    "navigation",
+    "physical-ai",
+    "python",
+    "quadruped",
+    "robot",
+    "robotics",
+    "ros2",
+    "simulation"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "LLM",
+    "MCP",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 4885
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNTYyMjgwMTg=",
+   "name": "cyberbotics/webots",
+   "desc": "Webots Robot Simulator",
+   "topics": [
+    "robotics",
+    "robot",
+    "simulator",
+    "simulation",
+    "ros",
+    "physics-engine",
+    "3d-engine",
+    "fluid-dynamics",
+    "multi-platform",
+    "autonomous-vehicles",
+    "computer-vision",
+    "ai",
+    "webots",
+    "robot-simulator",
+    "simulated-robots"
+   ],
+   "lang": "C++",
+   "country": "Thụy Sĩ",
+   "cats": [
+    "AI",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 4838
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOH8K1DQ",
+   "name": "google-deepmind/mujoco_menagerie",
+   "desc": "A collection of high-quality models for the MuJoCo physics engine, curated by Google DeepMind.",
+   "topics": [
+    "mujoco",
+    "robotics"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 4669
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDORY-IOQ",
+   "name": "NVIDIA/skills",
+   "desc": "Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end.",
+   "topics": [
+    "agent-skills",
+    "agentic-ai",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "coding-agents",
+    "cuda",
+    "developer-tools",
+    "llm",
+    "omniverse",
+    "physical-ai",
+    "rag",
+    "robotics",
+    "simulation"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "LLM",
+    "RAG",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 4580
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNTMzMTY5MTQ=",
+   "name": "BehaviorTree/BehaviorTree.CPP",
+   "desc": "Behavior Trees Library in C++. Batteries included.",
+   "topics": [
+    "behaviortree",
+    "ai",
+    "robotics",
+    "games",
+    "coordination",
+    "ros",
+    "state-machine"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 4348
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNjI1NjE0NA==",
+   "name": "RobotLocomotion/drake",
+   "desc": "Model-based design and verification for robotics.",
+   "topics": [
+    "robotics",
+    "drake"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 4301
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOPp2WRA",
+   "name": "facebookresearch/map-anything",
+   "desc": "MapAnything: Universal Feed-Forward Metric 3D Reconstruction",
+   "topics": [
+    "3d-reconstruction",
+    "ai",
+    "calibration",
+    "depth-completion",
+    "depth-estimation",
+    "image-to-3d",
+    "multi-view-stereo",
+    "robotics",
+    "sfm"
+   ],
+   "lang": "Python",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "AI",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 4166
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOG3RuZA",
+   "name": "dora-rs/dora",
+   "desc": "DORA (Dataflow-Oriented Robotic Architecture) is middleware designed to streamline and simplify the creation of AI-based robotic applications. It offers low latency, composable, and distributed dataflow capabilities. Applications are modeled as directed graphs, also referred to as pipelines.",
+   "topics": [
+    "dataflow",
+    "low-latency",
+    "robotics",
+    "rust",
+    "embodied-ai"
+   ],
+   "lang": "Rust",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 4144
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOP_XeYg",
+   "name": "starVLA/starVLA",
+   "desc": "StarVLA: A Lego-like Codebase for Vision-Language-Action Model Developing",
+   "topics": [
+    "robotic-foundation-model",
+    "robotics",
+    "vision-language-action-model",
+    "world-action-model"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 4048
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyODM5OTkyNzQ=",
+   "name": "ob-f/OpenBot",
+   "desc": "OpenBot leverages smartphones as brains for low-cost robots. We have designed a small electric vehicle that costs about $50 and serves as a robot body. Our software stack for Android smartphones supports advanced robotics workloads such as person following and real-time autonomous navigation.",
+   "topics": [
+    "openbot",
+    "android",
+    "smartphone",
+    "robot",
+    "robotics",
+    "education",
+    "research",
+    "arduino",
+    "deeplearning"
+   ],
+   "lang": "Swift",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 3970
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNDg5NzY0NQ==",
+   "name": "stack-of-tasks/pinocchio",
+   "desc": "A fast and flexible implementation of Rigid Body Dynamics algorithms and their analytical derivatives",
+   "topics": [
+    "robotics",
+    "dynamics",
+    "analytical-derivatives",
+    "kinematics",
+    "c-plus-plus",
+    "rigid-body-dynamics",
+    "code-generation",
+    "python",
+    "fcl",
+    "motion-planning",
+    "automatic-differentiation",
+    "urdf",
+    "ros",
+    "casadi",
+    "cppad"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 3934
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzMDM3MDUxMTk=",
+   "name": "lightly-ai/lightly",
+   "desc": "A python library for self-supervised learning and latent world models on images.",
+   "topics": [
+    "deep-learning",
+    "self-supervised-learning",
+    "machine-learning",
+    "computer-vision",
+    "pytorch",
+    "embeddings",
+    "contrastive-learning",
+    "hacktoberfest",
+    "contributions-welcome",
+    "robotics",
+    "world-models",
+    "jepa"
+   ],
+   "lang": "Python",
+   "country": "Thụy Sĩ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 3849
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk4NjM2Mjg1Ng==",
+   "name": "borglab/gtsam",
+   "desc": "GTSAM is a library of C++ classes that implement smoothing and mapping (SAM) in robotics and vision, using factor graphs and Bayes networks as the underlying computing paradigm rather than sparse matrices.",
+   "topics": [
+    "estimation",
+    "perception",
+    "robotics",
+    "sensorfusion"
+   ],
+   "lang": "Jupyter Notebook",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 3837
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOM4t09w",
+   "name": "enactic/openarm",
+   "desc": "A fully open-source humanoid arm for physical AI research and deployment in contact-rich environments.",
+   "topics": [
+    "bilateral-teleoperation",
+    "genesis",
+    "humanoid-robot",
+    "imitation-learning",
+    "machine-learning",
+    "open-source",
+    "python",
+    "reinforcement-learning",
+    "robot",
+    "robot-arm",
+    "robotics",
+    "ros2",
+    "teleoperation",
+    "openarm",
+    "force-feedback"
+   ],
+   "lang": "MDX",
+   "country": "Nhật Bản",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 3794
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOH-ObJw",
+   "name": "louis-e/arnis",
+   "desc": "Generate any location from the real world in Minecraft with a high level of detail.",
+   "topics": [
+    "minecraft",
+    "openstreetmap",
+    "osm",
+    "rust",
+    "tauri",
+    "overpass-turbo",
+    "procedural-generation",
+    "minecraft-world-generator"
+   ],
+   "lang": "Rust",
+   "country": "Đức",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 19123
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDORrRGBw",
+   "name": "liketrek/TREK",
+   "desc": "The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in.",
+   "topics": [
+    "budget-tracker",
+    "collaborative",
+    "open-source",
+    "packing-list",
+    "real-time",
+    "self-hosted",
+    "travel",
+    "travel-planner",
+    "travel-app",
+    "wanderlog",
+    "tripit",
+    "docker",
+    "itinerary",
+    "mcp-server",
+    "offline-first"
+   ],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "MCP",
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 16509
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNzg3Mzg1NTY=",
+   "name": "teslamate-org/teslamate",
+   "desc": "A self-hosted data logger for your Tesla  🚘 [main maintainer=@JakobLichterfeld]",
+   "topics": [
+    "tesla",
+    "tesla-api",
+    "elixir-lang",
+    "grafana",
+    "mqtt",
+    "self-hosted",
+    "phoenix-liveview",
+    "openstreetmap",
+    "srtm",
+    "home-automation",
+    "dashboard",
+    "datalogger",
+    "docker",
+    "raspberry-pi",
+    "nix"
+   ],
+   "lang": "Elixir",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 9434
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOUf44tQ",
+   "name": "Oldcircle/geo-sleuth",
+   "desc": "An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitHub Copilot.",
+   "topics": [
+    "claude-code",
+    "geoguessr",
+    "geolocation",
+    "osint",
+    "agent-skills",
+    "geoint",
+    "openstreetmap",
+    "photo-geolocation",
+    "computer-vision",
+    "image-geolocation",
+    "reverse-image-search",
+    "ai-agents",
+    "cursor",
+    "gemini-cli",
+    "github-copilot"
+   ],
+   "lang": "Python",
+   "country": "Trung Quốc",
+   "cats": [
+    "AI",
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 8819
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNDM2MjU1",
+   "name": "Project-OSRM/osrm-backend",
+   "desc": "Open Source Routing Machine - C++ backend",
+   "topics": [
+    "osrm",
+    "cpp",
+    "c-plus-plus",
+    "routing",
+    "routing-engine",
+    "map-matching",
+    "traveling-salesman",
+    "openstreetmap",
+    "osm",
+    "isochrones",
+    "cpp17"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 8317
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzNDgwNjY2",
+   "name": "graphhopper/graphhopper",
+   "desc": "Open source routing engine for OpenStreetMap. Use it as Java library or standalone web server.",
+   "topics": [
+    "openstreetmap",
+    "java",
+    "geospatial",
+    "dijkstra",
+    "directions",
+    "routing-engine",
+    "astar",
+    "pathfinding",
+    "public-transportation",
+    "isochrones",
+    "map-matching",
+    "graphhopper",
+    "routing"
+   ],
+   "lang": "Java",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 6859
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk0OTk3ODE5Mw==",
+   "name": "valhalla/valhalla",
+   "desc": "Open Source Routing Engine for OpenStreetMap",
+   "topics": [
+    "openstreetmap",
+    "dijkstra",
+    "astar",
+    "tiled",
+    "directions",
+    "isochrones",
+    "multi-modal",
+    "traveling-salesman",
+    "routing-engine",
+    "routing"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 6588
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk2MjQ0NjI2Mg==",
+   "name": "streetcomplete/StreetComplete",
+   "desc": "Easy to use OpenStreetMap editor for Android and iOS",
+   "topics": [
+    "openstreetmap",
+    "survey",
+    "mapping",
+    "editor",
+    "osm",
+    "android-app",
+    "ios-app",
+    "kmp-app"
+   ],
+   "lang": "Kotlin",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 5207
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzNjEwNDg2",
+   "name": "osm-search/Nominatim",
+   "desc": "Open Source search based on OpenStreetMap data",
+   "topics": [
+    "openstreetmap",
+    "geocoding",
+    "osm"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 4597
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk0OTg5MjM1",
+   "name": "openstreetmap/iD",
+   "desc": "🆔 The easy-to-use OpenStreetMap editor in JavaScript.",
+   "topics": [
+    "openstreetmap",
+    "d3",
+    "editor",
+    "mapping"
+   ],
+   "lang": "JavaScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 3955
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMjI0NzUzNA==",
+   "name": "komoot/photon",
+   "desc": "an open source geocoder for openstreetmap data",
+   "topics": [
+    "elasticsearch",
+    "java",
+    "openstreetmap",
+    "photon",
+    "geocoding",
+    "geocoder",
+    "search",
+    "reverse-geocoding"
+   ],
+   "lang": "Java",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 3288
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk2NDE1MTI=",
+   "name": "openstreetmap/openstreetmap-website",
+   "desc": "The Rails application that powers OpenStreetMap",
+   "topics": [
+    "openstreetmap",
+    "rails-application",
+    "ruby"
+   ],
+   "lang": "Ruby",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 2926
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNzAzODc1Nw==",
+   "name": "vvoovv/blosm",
+   "desc": "Blosm addon for Blender. A few clicks import of Google 3D cities, OpenStreetMap, terrain. Global coverage. Source code is in the branch 'release'.",
+   "topics": [
+    "blender",
+    "osm",
+    "openstreetmap",
+    "addon",
+    "import",
+    "terrain",
+    "google-earth",
+    "google-maps"
+   ],
+   "lang": "Chưa rõ",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 2244
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMDMxNTU4NjI=",
+   "name": "GIScience/openrouteservice",
+   "desc": "🌍 The open source route planner api with plenty of features.",
+   "topics": [
+    "directions-api",
+    "routing-engine",
+    "openstreetmap",
+    "routing",
+    "osm",
+    "isochrones",
+    "matrix"
+   ],
+   "lang": "Java",
+   "country": "Đức",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 2018
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzODIyMDYyOA==",
+   "name": "systemed/tilemaker",
+   "desc": "Make OpenStreetMap vector tiles without the stack",
+   "topics": [
+    "vector-tiles",
+    "openstreetmap"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 1939
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk5ODAwMjA4OA==",
+   "name": "gboeing/osmnx-examples",
+   "desc": "Gallery of OSMnx tutorials, usage examples, and feature demonstrations.",
+   "topics": [
+    "street-networks",
+    "binder",
+    "jupyter-notebook",
+    "notebooks",
+    "urban-planning",
+    "city",
+    "cities",
+    "openstreetmap",
+    "network-analysis",
+    "transport",
+    "transportation",
+    "accessibility",
+    "urban-data-science",
+    "urban-analytics",
+    "public-transport"
+   ],
+   "lang": "Jupyter Notebook",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 1902
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk2NDE3Mjk=",
+   "name": "osm2pgsql-dev/osm2pgsql",
+   "desc": "Import OpenStreetMap data into a PostgreSQL/PostGIS database",
+   "topics": [
+    "postgis",
+    "nominatim",
+    "osm2pgsql",
+    "openstreetmap",
+    "postgresql"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 1692
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk0MDA4NzM2Mg==",
+   "name": "umap-project/umap",
+   "desc": "uMap lets you create maps with OpenStreetMap layers in a minute and embed them in your site.",
+   "topics": [
+    "map",
+    "openstreetmap",
+    "geodjango",
+    "cartography",
+    "geojson",
+    "gpx"
+   ],
+   "lang": "JavaScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 1651
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNjI2MjM0OQ==",
+   "name": "mapsforge/mapsforge",
+   "desc": "Vector map library and writer - running on Android and Desktop.",
+   "topics": [
+    "openstreetmap",
+    "java",
+    "map",
+    "vector"
+   ],
+   "lang": "Java",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 1433
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOLram9Q",
+   "name": "gpxstudio/gpx.studio",
+   "desc": "the online GPX file editor",
+   "topics": [
+    "gpx",
+    "editor",
+    "web-app",
+    "openstreetmap",
+    "maplibre"
+   ],
+   "lang": "MDX",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 1292
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk1MDczNjU5",
+   "name": "tyrasd/overpass-turbo",
+   "desc": "A web based data mining tool for OpenStreetMap using the Overpass API.",
+   "topics": [
+    "overpass-api",
+    "overpass-turbo",
+    "openstreetmap",
+    "osm",
+    "openstreetmap-data"
+   ],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 1278
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk2MTM0NzQ2OA==",
+   "name": "evansiroky/timezone-boundary-builder",
+   "desc": "A tool to extract data from Open Street Map (OSM) to build the boundaries of the world's timezones.",
+   "topics": [
+    "timezone",
+    "maps",
+    "openstreetmap"
+   ],
+   "lang": "JavaScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 1140
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOIx8dUg",
+   "name": "darkmoonight/Rain",
+   "desc": "🌦️ Weather application",
+   "topics": [
+    "android",
+    "dart",
+    "mobile",
+    "flutter",
+    "flutter-app",
+    "weather",
+    "weather-app",
+    "open-meteo",
+    "open-meteo-api",
+    "app",
+    "application",
+    "weatherapp",
+    "map",
+    "openstreetmap"
+   ],
+   "lang": "Dart",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 1108
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOUhupdg",
+   "name": "Belluxx/Aleph",
+   "desc": "Give satellite imagery, terrain data, buildings, streetview photos to your LLM",
+   "topics": [
+    "3d-city-model",
+    "3d-tiles",
+    "geospatial",
+    "gis",
+    "gltf",
+    "openstreetmap",
+    "satellite-imagery",
+    "terrain"
+   ],
+   "lang": "Python",
+   "country": "Ý",
+   "cats": [
+    "GIS",
+    "Map",
+    "Remote sensing",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 1105
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOM5jd-A",
+   "name": "FoggedLens/deflock",
+   "desc": "Crowdsourced tool for locating and reporting ALPRs",
+   "topics": [
+    "mapping",
+    "openstreetmap",
+    "osm",
+    "surveillance"
+   ],
+   "lang": "Vue",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 1081
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk4ODIzNzcwNQ==",
+   "name": "osmlab/awesome-openstreetmap",
+   "desc": "😎 Curated list of awesome OpenSteetMap-projects",
+   "topics": [
+    "osm",
+    "openstreetmap",
+    "openstreetmap-data",
+    "awesome",
+    "awesome-list",
+    "opendata"
+   ],
+   "lang": "Chưa rõ",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 1040
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk0MjQxMzQw",
+   "name": "tordanik/OSM2World",
+   "desc": "converter that creates three-dimensional models of the world from OpenStreetMap data",
+   "topics": [
+    "openstreetmap",
+    "3d",
+    "3d-tiles",
+    "gltf",
+    "pbr",
+    "wavefront-obj"
+   ],
+   "lang": "Java",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 908
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMzgxMjMzNw==",
+   "name": "osmlab/name-suggestion-index",
+   "desc": "Canonical common brand names, operators, transit, and flags for OpenStreetMap.",
+   "topics": [
+    "openstreetmap",
+    "osm",
+    "names",
+    "brands",
+    "javascript",
+    "operators",
+    "transit",
+    "flags",
+    "mapping",
+    "wikidata",
+    "hacktoberfest",
+    "typescript"
+   ],
+   "lang": "JSON",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 902
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOVi6uTQ",
+   "name": "lordnordic-debug/StradaOS",
+   "desc": "A new lease on life for your vehicle’s Android screen.",
+   "topics": [
+    "android",
+    "android-4-4",
+    "android-app",
+    "android-application",
+    "android-automation",
+    "android-launcher",
+    "android17",
+    "car-launcher",
+    "head-unit",
+    "offline-maps",
+    "openstreetmap"
+   ],
+   "lang": "Java",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 849
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMjMzNDUzNDQ=",
+   "name": "keplergl/kepler.gl",
+   "desc": "Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets.",
+   "topics": [
+    "data-visualization",
+    "geospatial",
+    "visualization",
+    "mapbox",
+    "kepler"
+   ],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 12162
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk1MzE3MTMwMA==",
+   "name": "tidwall/tile38",
+   "desc": "Real-time Geospatial and Geofencing",
+   "topics": [
+    "geospatial",
+    "database",
+    "geo",
+    "spatial",
+    "location",
+    "geofences",
+    "index"
+   ],
+   "lang": "Go",
+   "country": "Chưa rõ",
+   "cats": [
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 9767
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzMDI4Mjc4MDk=",
+   "name": "databendlabs/databend",
+   "desc": "Data Agent Ready Warehouse : One for  Analytics, Search, AI, Python Sandbox.  — rebuilt from scratch. Unified architecture on your S3.",
+   "topics": [
+    "rust",
+    "database",
+    "serverless",
+    "bigdata",
+    "snowflake",
+    "ai",
+    "lakehouse",
+    "olap",
+    "sql",
+    "vector-database",
+    "cloud-native",
+    "elasticsearch",
+    "geospatial",
+    "vector-search"
+   ],
+   "lang": "Rust",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "GeoAI",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 9540
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMTQ5NDg4MTY=",
+   "name": "uber/h3",
+   "desc": "Hexagonal hierarchical geospatial indexing system",
+   "topics": [
+    "spatial-indexing",
+    "geospatial",
+    "uber",
+    "h3",
+    "hexagon"
+   ],
+   "lang": "C",
+   "country": "Chưa rõ",
+   "cats": [
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 6817
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMTAwMjgxNQ==",
+   "name": "geopandas/geopandas",
+   "desc": "Python tools for geographic data",
+   "topics": [
+    "geoparquet",
+    "geospatial",
+    "pandas",
+    "python",
+    "spatial"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 5338
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyMTE5MzUyNA==",
+   "name": "apache/calcite",
+   "desc": "Apache Calcite",
+   "topics": [
+    "geospatial",
+    "calcite",
+    "java",
+    "big-data",
+    "hadoop",
+    "sql"
+   ],
+   "lang": "Java",
+   "country": "Chưa rõ",
+   "cats": [
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 5224
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk2MzczMTM4Ng==",
+   "name": "tidwall/buntdb",
+   "desc": "BuntDB is an embeddable, in-memory key/value database for Go with custom indexing and geospatial support",
+   "topics": [
+    "database",
+    "in-memory",
+    "key-value",
+    "golang",
+    "geospatial"
+   ],
+   "lang": "Go",
+   "country": "Chưa rõ",
+   "cats": [
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 4878
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOJYnRoQ",
+   "name": "opengeos/segment-geospatial",
+   "desc": "A Python package for segmenting geospatial data with the Segment Anything Model (SAM)",
+   "topics": [
+    "artificial-intelligence",
+    "deep-learning",
+    "machine-learning",
+    "segmentation",
+    "geopython",
+    "geospatial",
+    "segment-anything"
+   ],
+   "lang": "Python",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "GeoAI",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 4247
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzMDU2Nzg2MA==",
+   "name": "mevdschee/php-crud-api",
+   "desc": "Single file PHP script that adds a REST API to a SQL database",
+   "topics": [
+    "api-server",
+    "restful",
+    "mysql",
+    "geospatial",
+    "php",
+    "postgresql",
+    "php-api",
+    "postgis",
+    "crud",
+    "rest-api",
+    "openapi",
+    "swagger",
+    "automatic-api",
+    "database",
+    "multi-database"
+   ],
+   "lang": "PHP",
+   "country": "Hà Lan",
+   "cats": [
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 3734
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzNDUzMzY3NQ==",
+   "name": "apache/sedona",
+   "desc": "A cluster computing framework for processing large-scale geospatial data",
+   "topics": [
+    "cluster-computing",
+    "spatial-sql",
+    "geospatial",
+    "spatial-analysis",
+    "spatial-query",
+    "scala",
+    "java",
+    "python",
+    "hacktoberfest"
+   ],
+   "lang": "Java",
+   "country": "Chưa rõ",
+   "cats": [
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 2440
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMDc0MTM0NjU=",
+   "name": "softwareunderground/awesome-open-geoscience",
+   "desc": "Curated from repositories that make our lives as geoscientists, hackers and data wranglers easier or just more awesome",
+   "topics": [
+    "awesome-list",
+    "geoscience",
+    "open-source",
+    "open-data",
+    "awesome",
+    "geophysics",
+    "reservoir-modeling",
+    "seismic",
+    "geospatial",
+    "subsurface",
+    "geology",
+    "open-science",
+    "python",
+    "cheatsheet",
+    "geosciences"
+   ],
+   "lang": "Chưa rõ",
+   "country": "Chưa rõ",
+   "cats": [
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 1901
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOGVhh7Q",
+   "name": "thanglequoc/vietnamese-provinces-database",
+   "desc": "Comprehensive SQL and GIS datasets for Vietnamese administrative units, including provinces, districts, wards, postal codes, and geospatial boundaries.",
+   "topics": [
+    "vietnam",
+    "vietnamese",
+    "locality",
+    "database",
+    "dataset",
+    "provinces",
+    "districts",
+    "wards",
+    "geolocation",
+    "geospatial",
+    "gis-data",
+    "postal-code"
+   ],
+   "lang": "PLpgSQL",
+   "country": "Việt Nam",
+   "cats": [
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 1897
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk5MDg3OTU2NQ==",
+   "name": "radiantearth/stac-spec",
+   "desc": "SpatioTemporal Asset Catalog specification - making geospatial assets openly searchable and crawlable",
+   "topics": [
+    "satellites",
+    "satellite-imagery",
+    "earth-observation",
+    "earth-observation-catalogue"
+   ],
+   "lang": "JavaScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 949
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOL76Keg",
+   "name": "torchgeo/terratorch",
+   "desc": "A Python toolkit for fine-tuning Geospatial Foundation Models (GFMs).",
+   "topics": [
+    "computer-vision",
+    "deep-learning",
+    "earth-observation",
+    "foundation-models",
+    "geospatial",
+    "weather-models",
+    "ai4good",
+    "ai4science",
+    "solar-physics"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "EarthAI",
+    "GeoAI",
+    "Remote sensing",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 902
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzNjIwMDMzNTU=",
+   "name": "sertit/eoreader",
+   "desc": "Remote-sensing opensource python library reading optical and SAR sensors, loading and stacking bands, clouds, DEM and spectral indices in a sensor-agnostic way.",
+   "topics": [
+    "sar",
+    "sentinel-2",
+    "sentinel-1",
+    "cosmo-skymed",
+    "terrasar",
+    "radarsat",
+    "sentinel-3",
+    "landsat",
+    "rasterio",
+    "geopandas",
+    "remote-sensing",
+    "satellite-imagery",
+    "earth-observation",
+    "pleiades",
+    "planetscope"
+   ],
+   "lang": "Python",
+   "country": "Pháp",
+   "cats": [
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 358
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk1NDE1NzcxNw==",
+   "name": "bopen/elevation",
+   "desc": "Download, cache and clip global terrain digital elevation models: Mapzen terrain tiles, Copernicus DEM, ALOS World 3D, GEDTM30 and SRTM 30m and 90m DEMs.",
+   "topics": [
+    "srtm",
+    "digital-elevation-model",
+    "dem",
+    "mapzen",
+    "copernicus-dem",
+    "earth-observation",
+    "geospatial",
+    "gis",
+    "machine-learning",
+    "remote-sensing"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "EarthAI",
+    "GIS",
+    "GeoAI",
+    "Remote sensing",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 357
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzNjA3NTk1MTk=",
+   "name": "javedali99/python-resources-for-earth-sciences",
+   "desc": "A Curated List of Python Resources for Earth Sciences",
+   "topics": [
+    "python",
+    "earth-science",
+    "resources",
+    "repository",
+    "curated-list",
+    "geospatial",
+    "hydrology",
+    "meteorology",
+    "earth-observation",
+    "climate-science",
+    "data-analysis",
+    "satellite-imagery"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Remote sensing",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 355
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOGhQziA",
+   "name": "bopen/sarsen",
+   "desc": "Algorithms and utilities for Synthetic Aperture Radar (SAR) sensors.",
+   "topics": [
+    "algorithms",
+    "synthetic-aperture-radar",
+    "sentinel-1",
+    "copernicus",
+    "xarray",
+    "earth-observation",
+    "remote-sensing",
+    "sar",
+    "satellite-imagery"
+   ],
+   "lang": "Jupyter Notebook",
+   "country": "Chưa rõ",
+   "cats": [
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 319
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOLU7SZg",
+   "name": "fusedio/udfs",
+   "desc": "Public Fused UDFs. Build any scale workflows with the Fused Python SDK and Workbench webapp, and integrate them into your stack with the Fused Hosted API.",
+   "topics": [
+    "geospatial",
+    "python",
+    "udf",
+    "geospatial-analysis",
+    "data-science",
+    "earth-observation",
+    "geopython",
+    "gis",
+    "raster",
+    "spatial",
+    "timeseries-analysis",
+    "vector",
+    "geo"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Remote sensing",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 266
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzNTI3MTQyMzA=",
+   "name": "bopen/xarray-sentinel",
+   "desc": "Xarray backend to Copernicus Sentinel-1 satellite data products",
+   "topics": [
+    "satellite-imagery",
+    "copernicus",
+    "sentinel-1",
+    "radar",
+    "synthetic-aperture-radar",
+    "xarray",
+    "earth-observation",
+    "sar",
+    "remote-sensing"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 250
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOLYr-8w",
+   "name": "ESA-PhiLab/Major-TOM",
+   "desc": "Expandable Datasets for Earth Observation",
+   "topics": [
+    "dataset",
+    "earth-observation",
+    "multi-spectral",
+    "remote-sensing",
+    "sentinel-1",
+    "sentinel-2"
+   ],
+   "lang": "Jupyter Notebook",
+   "country": "Chưa rõ",
+   "cats": [
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 240
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOI--tmg",
+   "name": "lightning-uq-box/lightning-uq-box",
+   "desc": "Lightning-UQ-Box: Uncertainty Quantification for Neural Networks with PyTorch and Lightning",
+   "topics": [
+    "conformal-prediction",
+    "pytorch",
+    "uncertainty-quantification",
+    "pytorch-lightning",
+    "bayesian-neural-networks",
+    "deep-learning",
+    "predictive-uncertainty",
+    "earth-observation"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "EarthAI",
+    "GeoAI",
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 235
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNjQyMjI1ODE=",
+   "name": "biasvariancelabs/aitlas",
+   "desc": "AiTLAS implements state-of-the-art AI methods for exploratory and predictive analysis of satellite images.",
+   "topics": [
+    "artificial-intelligence",
+    "classification",
+    "deep-learning",
+    "earth-observation",
+    "machine-learning",
+    "remote-sensing",
+    "dataset",
+    "deep-neural-networks",
+    "image-classification",
+    "object-detection",
+    "pytorch",
+    "satellite-data",
+    "satellite-images",
+    "segmentation",
+    "sentinel"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "EarthAI",
+    "GeoAI",
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 234
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMDYwMDg5MTI=",
+   "name": "Open-EO/openeo-python-client",
+   "desc": "Python client API for OpenEO",
+   "topics": [
+    "earth-observation",
+    "openeo",
+    "python",
+    "remote-sensing"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 231
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyMTkzNjk1MQ==",
+   "name": "senbox-org/snap-engine",
+   "desc": "ESA Earth Observation Toolbox and Java Development Platform",
+   "topics": [
+    "data-processing",
+    "data-visualization",
+    "earth-observation",
+    "eo",
+    "raster-data",
+    "remote-sensing",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "lang": "Java",
+   "country": "Chưa rõ",
+   "cats": [
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 219
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzOTUxNTY5NA==",
+   "name": "mapchete/mapchete",
+   "desc": "Tile-based geodata processing using rasterio & Fiona",
+   "topics": [
+    "tile",
+    "pyramid",
+    "raster",
+    "geoprocessing",
+    "rasterio",
+    "gis",
+    "vector",
+    "fiona",
+    "earth-observation",
+    "earth-sciences",
+    "web-mercator",
+    "batch-processor"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 212
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk5NTM4NDcyOQ==",
+   "name": "JuliaGeo/NCDatasets.jl",
+   "desc": "Load and create NetCDF files in Julia",
+   "topics": [
+    "netcdf",
+    "julia",
+    "climate-and-forecast-conventions",
+    "oceanography",
+    "meteorology",
+    "climatology",
+    "opendap",
+    "earth-observation"
+   ],
+   "lang": "Julia",
+   "country": "Chưa rõ",
+   "cats": [
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 196
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOHDRO_A",
+   "name": "DahnJ/EO-jobs",
+   "desc": "🛰️ List of earth observation companies and job sites",
+   "topics": [
+    "satellite",
+    "earth-observation",
+    "remote-sensing",
+    "companies",
+    "list",
+    "jobs",
+    "climate-change"
+   ],
+   "lang": "Haskell",
+   "country": "Chưa rõ",
+   "cats": [
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 190
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDONGHJ-Q",
+   "name": "google-deepmind/jeo",
+   "desc": "Jeo: Jax model training lib for Earth Observation",
+   "topics": [
+    "deep-learning",
+    "jax",
+    "research",
+    "earth-observation",
+    "remote-sensing"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "EarthAI",
+    "GeoAI",
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 179
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyMzUxNDQyMTM=",
+   "name": "ESA-PhiLab/iris",
+   "desc": "Semi-automatic tool for manual segmentation of multi-spectral and geo-spatial imagery.",
+   "topics": [
+    "machine-learning",
+    "image",
+    "segmentation",
+    "deep-learning",
+    "image-labelling-tool",
+    "earth-observation",
+    "remote-sensing",
+    "satellite-imagery",
+    "annotation-tool",
+    "human-in-the-loop",
+    "python"
+   ],
+   "lang": "JavaScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "EarthAI",
+    "GeoAI",
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 175
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDORB4_jg",
+   "name": "cybergis/rs-embed",
+   "desc": "One line code to get any remote sensing foundation model embeddings for any place and any time",
+   "topics": [
+    "embeddings",
+    "geospatial",
+    "remote-sensing",
+    "remote-sensing-foundation-model",
+    "representation-learning",
+    "geospatial-foundation-model",
+    "earth-observation"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "EarthAI",
+    "Remote sensing",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 173
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzNTI3MjI1MjQ=",
+   "name": "stac-utils/rustac",
+   "desc": "The power of Rust for the STAC ecosystem",
+   "topics": [
+    "geospatial",
+    "raster",
+    "stac",
+    "command-line",
+    "earth-observation",
+    "metadata",
+    "rust",
+    "python",
+    "server"
+   ],
+   "lang": "Rust",
+   "country": "Chưa rõ",
+   "cats": [
+    "Remote sensing",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 152
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNTk2ODY0OA==",
+   "name": "senbox-org/snap-desktop",
+   "desc": "Desktop GUI for SNAP based on NetBeans Platform",
+   "topics": [
+    "data-analysis",
+    "data-processing",
+    "data-visualization",
+    "desktop-application",
+    "earth-observation",
+    "eo",
+    "remote-sensing",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "lang": "Java",
+   "country": "Chưa rõ",
+   "cats": [
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 151
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDONyzOmA",
+   "name": "google-deepmind/geeflow",
+   "desc": "GeeFlow - generate and process large-scale geospatial datasets with Google Earth Engine.",
+   "topics": [
+    "earth-observation",
+    "geospatial",
+    "gis",
+    "remote-sensing",
+    "research",
+    "earth-enginge"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "GIS",
+    "Remote sensing",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 142
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNDk2ODc2NTE=",
+   "name": "up42/up42-py",
+   "desc": ":earth_americas: Python SDK for UP42, the geospatial marketplace and developer platform. ",
+   "topics": [
+    "python",
+    "geospatial",
+    "remote-sensing",
+    "marketplace",
+    "gis",
+    "sdk",
+    "api",
+    "satellite",
+    "earth-observation",
+    "p1"
+   ],
+   "lang": "Python",
+   "country": "Đức",
+   "cats": [
+    "GIS",
+    "Remote sensing",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 141
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMjYzMzUyNzQ=",
+   "name": "EO-College/tomography_tutorial",
+   "desc": "A tutorial for Synthetic Aperture Radar Tomography",
+   "topics": [
+    "python",
+    "gdal",
+    "sar",
+    "remote-sensing",
+    "earth-observation",
+    "tomography"
+   ],
+   "lang": "Jupyter Notebook",
+   "country": "Chưa rõ",
+   "cats": [
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 134
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOJstRCA",
+   "name": "AVSLab/bsk_rl",
+   "desc": "RL environments and tools for spacecraft autonomy research, built on Basilisk. Developed by the AVS Lab. ",
+   "topics": [
+    "autonomy",
+    "earth-observation",
+    "reinforcement-learning",
+    "satellite-tasking"
+   ],
+   "lang": "Python",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 132
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyMjQ0MjA0NjI=",
+   "name": "pansism/downscale-satelliteLST",
+   "desc": "A python class for enhancing the spatial resolution of satellite-derived Land Surface Temperatures (LST) using statistical downscaling.",
+   "topics": [
+    "machinelearning",
+    "regression-models",
+    "surface-temperature",
+    "satellite-imagery",
+    "earth-observation",
+    "lst-downscaling",
+    "thermal-sharpening",
+    "remote-sensing",
+    "thermal-remote-sensing"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-22": 117
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk4MDE4MTc5",
+   "name": "ArduPilot/MissionPlanner",
+   "desc": "Mission Planner Ground Control Station for ArduPilot (c# .net)",
+   "topics": [
+    "gcs",
+    "ardupilot",
+    "uav",
+    "autopilot",
+    "planner",
+    "mission",
+    "ros",
+    "open-source",
+    "missionplanner",
+    "c-sharp",
+    "autonomous",
+    "pixhawk",
+    "cube",
+    "ground",
+    "control"
+   ],
+   "lang": "C#",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 2444
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyODY0MDg1NTg=",
+   "name": "learnsyslab/gym-pybullet-drones",
+   "desc": "PyBullet Gymnasium environments for single and multi-agent reinforcement learning of quadcopter control",
+   "topics": [
+    "pybullet",
+    "crazyflie",
+    "robotics",
+    "reinforcement-learning",
+    "quadrotor",
+    "control",
+    "uav",
+    "quadcopter",
+    "multi-agent",
+    "gym",
+    "gymnasium",
+    "stable-baselines3",
+    "betaflight",
+    "sitl"
+   ],
+   "lang": "Python",
+   "country": "Đức",
+   "cats": [
+    "Drone",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 2257
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNDg3OTk4MDk=",
+   "name": "robin-shaun/XTDrone",
+   "desc": "UAV Simulation Platform based on PX4, ROS and Gazebo",
+   "topics": [
+    "uav",
+    "aircraft",
+    "self-driving",
+    "px4",
+    "ros",
+    "gazebo"
+   ],
+   "lang": "C++",
+   "country": "Trung Quốc",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 1756
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMDY4MDE4",
+   "name": "paparazzi/paparazzi",
+   "desc": "Paparazzi is a free and open-source hardware and software project for unmanned (air) vehicles. This is the main software repository.",
+   "topics": [
+    "paparazzi",
+    "uav",
+    "uas",
+    "pprzlink",
+    "drones",
+    "autopilot",
+    "pprz"
+   ],
+   "lang": "C",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 1729
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNTE4OTA3Mw==",
+   "name": "mavlink/mavros",
+   "desc": "MAVLink to ROS gateway with proxy for Ground Control Station",
+   "topics": [
+    "ros",
+    "ros-node",
+    "mavlink",
+    "mavros",
+    "mavros-msgs",
+    "uav"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 1272
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk0ODE0MTY2OQ==",
+   "name": "lyusupov/SoftRF",
+   "desc": ":airplane:  Multi-functional, compatible DIY general aviation proximity awareness system",
+   "topics": [
+    "traffic",
+    "aviation",
+    "flarm",
+    "radio",
+    "uav",
+    "mavlink",
+    "gliding",
+    "soaring",
+    "ogn",
+    "lora",
+    "esp32",
+    "ads-b",
+    "paragliding",
+    "ttgo",
+    "hackrf"
+   ],
+   "lang": "C",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 1050
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOOpX8gA",
+   "name": "iamaisim/ProjectAirSim",
+   "desc": "Project AirSim is Microsoft's evolution of AirSim, an advanced simulation platform for building, training, and testing autonomous systems in high-fidelity virtual environments",
+   "topics": [
+    "ai",
+    "airsim",
+    "ardupilot",
+    "autonomous-vehicles",
+    "drones",
+    "jsbsim",
+    "matlab",
+    "px4",
+    "ros",
+    "simulator",
+    "simulink",
+    "unity",
+    "unreal-engine",
+    "uav",
+    "ugv"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 982
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOL3Yw5g",
+   "name": "OpenHUTB/hutb",
+   "desc": "人机模拟器（Human-vehicle Simulator）",
+   "topics": [
+    "simulation",
+    "vehicle",
+    "humanoid",
+    "bridge",
+    "ai",
+    "artificial-intelligence",
+    "autonomous-driving",
+    "deep-learning",
+    "deep-reinforcement-learning",
+    "ros2",
+    "self-driving-car",
+    "uav",
+    "unreal-engine",
+    "aircraft",
+    "robotics-simulation"
+   ],
+   "lang": "C++",
+   "country": "Trung Quốc",
+   "cats": [
+    "AI",
+    "Drone",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 860
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk1NzAzOTgyMA==",
+   "name": "iNavFlight/inav-configurator",
+   "desc": "",
+   "topics": [
+    "inav-configurator",
+    "aircraft",
+    "drones",
+    "inav",
+    "uav",
+    "hacktoberfest"
+   ],
+   "lang": "JavaScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 798
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzNjM1OTYxODc=",
+   "name": "fangvv/UAV-DDPG",
+   "desc": "Code for paper \"Computation Offloading Optimization for UAV-assisted Mobile Edge Computing: A Deep Deterministic Policy Gradient Approach\"",
+   "topics": [
+    "ddpg",
+    "reinforcement-learning-algorithms",
+    "tensorflow",
+    "unmanned-aerial-vehicle",
+    "deep-deterministic-policy-gradient",
+    "reinforcement-learning",
+    "dqn",
+    "actor-critic-algorithm",
+    "uav",
+    "computation-offloading",
+    "deep-learning",
+    "deep-q-network",
+    "drones",
+    "mobile-edge-computing",
+    "drl"
+   ],
+   "lang": "Python",
+   "country": "Trung Quốc",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 732
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk0MDM0OTM4Mg==",
+   "name": "OpenCyphal/libcanard",
+   "desc": "A compact implementation of the Cyphal/CAN protocol in C for high-integrity real-time embedded systems",
+   "topics": [
+    "uavcan",
+    "canbus",
+    "can-bus",
+    "can",
+    "robotics",
+    "embedded",
+    "embedded-systems",
+    "protocol",
+    "uav",
+    "aerospace",
+    "space",
+    "c",
+    "communication-protocol",
+    "vehicle-bus",
+    "socketcan"
+   ],
+   "lang": "C",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 463
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOJiLrqA",
+   "name": "alireza787b/mavsdk_drone_show",
+   "desc": "Open-source MAVLink fleet operations for PX4: SITL, drone shows, search and rescue, cooperative autonomy, and field validation",
+   "topics": [
+    "mavsdk",
+    "px4",
+    "swarm-robotics",
+    "ai-agents",
+    "autonomous-drones",
+    "drone-show",
+    "drone-swarm",
+    "fleet-management",
+    "ground-control-station",
+    "mavlink",
+    "mission-planning",
+    "netbird",
+    "physical-ai",
+    "qgroundcontrol",
+    "robotics"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "Drone",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 345
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOVtrnWA",
+   "name": "emrealtindag/ai-path",
+   "desc": "Free, Open Source. in an era where almost everything is generated by ai, i genuinely want to learn how things work from the ground up.",
+   "topics": [
+    "artificial-intelligence",
+    "autonomous-systems",
+    "computer-science",
+    "computer-vision",
+    "control-theory",
+    "cpp",
+    "curriculum",
+    "deep-learning",
+    "embedded-systems",
+    "hpc",
+    "linear-algebra",
+    "machine-learning",
+    "mathematics",
+    "optimization",
+    "python"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 345
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxOTk4ODE5NzY=",
+   "name": "DroneDB/DroneDB",
+   "desc": "Free and open source software for geospatial data storage.",
+   "topics": [
+    "drones",
+    "database",
+    "mapping",
+    "uav-images",
+    "uav",
+    "hacktoberfest"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 293
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNDkzMzc3MTc=",
+   "name": "camUrban/PteraSoftware",
+   "desc": "Ptera Software is a fast, easy-to-use, and open-source software package for analyzing flapping-wing flight.",
+   "topics": [
+    "ornithopter",
+    "aerospace",
+    "aerodynamics",
+    "aeronautics",
+    "vortex-lattice-method",
+    "aircraft-design",
+    "cfd",
+    "unsteady-flows",
+    "vlm",
+    "potential-flow",
+    "uav",
+    "simulation",
+    "python",
+    "bio-inspired-robotics",
+    "flapping-flight"
+   ],
+   "lang": "Python",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 284
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOHaBrHw",
+   "name": "jjshoots/PyFlyt",
+   "desc": "UAV Flight Simulator for Reinforcement Learning Research",
+   "topics": [
+    "drones",
+    "pybullet",
+    "reinforcement-learning",
+    "reinforcement-learning-environments",
+    "uav",
+    "unmanned-aerial-vehicle"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 270
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNzU5MDQ5MzI=",
+   "name": "bluenviron/mavp2p",
+   "desc": "flexible and efficient Mavlink router",
+   "topics": [
+    "mavlink",
+    "mavlink-protocol",
+    "mavlink-proxy",
+    "quadcopter",
+    "uav",
+    "ugv",
+    "golang"
+   ],
+   "lang": "Go",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 260
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk0MDI1NTU0MTQ=",
+   "name": "Firmament-Autopilot/FMT-Model",
+   "desc": "Firmament Autopilot Model Framework",
+   "topics": [
+    "drones",
+    "simulation",
+    "matlab",
+    "simulink",
+    "mbd",
+    "evtol",
+    "uav",
+    "firmament-autopilot"
+   ],
+   "lang": "MATLAB",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 242
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNzUyNDk4MjY=",
+   "name": "bluenviron/gomavlib",
+   "desc": "Mavlink library (2.0 and 1.0) for the Go programming language",
+   "topics": [
+    "mavlink",
+    "mavlink-library",
+    "mavlink-protocol",
+    "quadcopter",
+    "uav",
+    "ugv",
+    "golang",
+    "golang-library",
+    "mavlink-proxy",
+    "go"
+   ],
+   "lang": "Go",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone"
+   ],
+   "history": {
+    "2026-12-22": 204
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMDAzODIyMDU=",
+   "name": "RoboticsKnowledgebase/roboticsknowledgebase.github.io",
+   "desc": "Robotics Knowledge Base. The Wiki for Robot Builders.",
+   "topics": [
+    "wiki",
+    "robotics",
+    "uav",
+    "drones",
+    "programming",
+    "fabrication",
+    "carnegie-mellon-university",
+    "robot"
+   ],
+   "lang": "JavaScript",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "Drone",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 190
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk2OTI2OTU2Mw==",
+   "name": "go-vgo/robotgo",
+   "desc": "RobotGo, Go Native cross-platform RPA, GUI automation, Auto test and Computer use  @vcaesar",
+   "topics": [
+    "go",
+    "robot",
+    "golang",
+    "automation",
+    "robotgo",
+    "c",
+    "hook",
+    "image",
+    "opencv",
+    "mouse",
+    "window",
+    "rpa",
+    "ai",
+    "auto-test",
+    "computer-use"
+   ],
+   "lang": "Go",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 10922
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOSZReyA",
+   "name": "Octoday-Hub/Embodied-AI",
+   "desc": "「Octoday Hub 星期八具身智能生态社区」聚合论文、项目、课程、工具、数据集、招聘等资源，连接全球开发者、研究者与产业伙伴。",
+   "topics": [
+    "awesome-list",
+    "community",
+    "embodied-ai",
+    "jobs",
+    "papers",
+    "research",
+    "robot",
+    "robot-learning",
+    "robotics",
+    "tools"
+   ],
+   "lang": "Chưa rõ",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 3372
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOUvdzsw",
+   "name": "KingKongRobotics/jumper",
+   "desc": "🦀 Jumper — an crab robot.",
+   "topics": [
+    "crab-robot",
+    "robot",
+    "robotics"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 3372
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOIHNLMg",
+   "name": "Tasshack/dreame-vacuum",
+   "desc": "Home Assistant integration for Dreame robot vacuums with map support",
+   "topics": [
+    "dreame",
+    "hacs",
+    "home-assistant",
+    "map",
+    "mi-home",
+    "miio",
+    "robot",
+    "vacuum",
+    "vacuum-map",
+    "xiaomi",
+    "dreametech",
+    "homeassistant",
+    "integration",
+    "dreamehome",
+    "home-assistant-custom-component"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 2388
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOHH8ftQ",
+   "name": "robot-descriptions/awesome-robot-descriptions",
+   "desc": "A curated list of awesome robot descriptions (URDF, MJCF)",
+   "topics": [
+    "awesome",
+    "awesome-list",
+    "urdf-descriptions",
+    "urdf-models",
+    "biped",
+    "humanoid",
+    "quadruped",
+    "robot",
+    "urdf",
+    "legged-robots",
+    "mjcf",
+    "robotics"
+   ],
+   "lang": "Chưa rõ",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 1723
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyMzEzNzQ4NDU=",
+   "name": "robocorp/rpaframework",
+   "desc": "Collection of open-source libraries and tools for Robotic Process Automation (RPA), designed to be used with both Robot Framework and Python",
+   "topics": [
+    "rpa",
+    "rpa-robots",
+    "robotframework",
+    "automation",
+    "robocorp",
+    "python",
+    "robot",
+    "ai",
+    "documentai",
+    "nlp",
+    "ocr",
+    "opencv"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 1589
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyOTAxMTc0NQ==",
+   "name": "poppy-project/poppy-humanoid",
+   "desc": "Poppy Humanoid is an open-source and 3D printed humanoid robot. Optimized for research and education purposes, its modularity allows for a wide range of applications and experimentations. ",
+   "topics": [
+    "robotics",
+    "poppy",
+    "robot"
+   ],
+   "lang": "Jupyter Notebook",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 1120
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOMTK0Vw",
+   "name": "FluxGarage/RoboEyes",
+   "desc": "The FluxGarage RoboEyes library draws smoothly animated robot eyes on OLED displays, using the Adafruit GFX library.",
+   "topics": [
+    "arduino-library",
+    "arduino-nano",
+    "arduino-uno",
+    "oled",
+    "oled-display",
+    "oled-display-ssd1306",
+    "robot",
+    "robots"
+   ],
+   "lang": "C++",
+   "country": "Đức",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 1009
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyMDMzNjQ3Nzg=",
+   "name": "Source-Robotics/Faze4-Robotic-arm",
+   "desc": "Faze4: open-source 3D-printed 6-axis robot arm with cycloidal gearboxes and the wiring inside the arm, the files to build it.",
+   "topics": [
+    "robot",
+    "robotics",
+    "3d-printed",
+    "6-dof",
+    "cycloidal-drive",
+    "open-source-hardware",
+    "robot-arm",
+    "robotic-arm",
+    "source-robotics",
+    "stepper-motor"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 943
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMTcxNjg3Mzc=",
+   "name": "SteveMacenski/spatio_temporal_voxel_layer",
+   "desc": "A new voxel layer leveraging modern 3D graphics tools to modernize navigation environmental representations",
+   "topics": [
+    "ros",
+    "navigation",
+    "robot",
+    "voxel",
+    "openvdb",
+    "tbb"
+   ],
+   "lang": "C++",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 902
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOH5kHmA",
+   "name": "robot-descriptions/robot_descriptions.py",
+   "desc": "Access 220+ robot descriptions from the main Python robotics frameworks",
+   "topics": [
+    "robot",
+    "robot-description",
+    "robot-model",
+    "urdf",
+    "urdf-descriptions",
+    "urdf-models",
+    "mjcf-descriptions",
+    "xacro-descriptions"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 868
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk3OTU0MDU2Mg==",
+   "name": "ROBOTIS-GIT/open_manipulator",
+   "desc": "AI Manipulator and Open Manipulator",
+   "topics": [
+    "robotis",
+    "robot",
+    "dynamixel",
+    "openmanipultor",
+    "manipultor",
+    "ros",
+    "package",
+    "gazebo",
+    "moveit",
+    "arduino",
+    "turtlebot",
+    "turtlebot3"
+   ],
+   "lang": "Python",
+   "country": "Hàn Quốc",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 682
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNTgzNDI0NTg=",
+   "name": "rai-opensource/spatialmath-python",
+   "desc": "Create,  manipulate and convert representations of position and orientation in 2D or 3D using Python",
+   "topics": [
+    "robot",
+    "math",
+    "2d",
+    "3d",
+    "transform",
+    "quaternion",
+    "graphics",
+    "animation",
+    "euler-angles",
+    "roll-pitch-yaw-angles",
+    "python",
+    "rotation-matrix",
+    "so3"
+   ],
+   "lang": "Python",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 657
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyODk3MjYxOQ==",
+   "name": "tlsfuzzer/tlsfuzzer",
+   "desc": "SSL and TLS protocol test suite and fuzzer",
+   "topics": [
+    "tlslite-ng",
+    "tls",
+    "ssl",
+    "security-audit",
+    "security-vulnerability",
+    "test-framework",
+    "test-automation",
+    "testing-tools",
+    "test-suite",
+    "tlslite",
+    "protocol-verifier",
+    "protocol-tester",
+    "automation",
+    "rfc-compliance",
+    "standard-conformity"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 640
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk1MzQwNTMwMQ==",
+   "name": "ROBOTIS-GIT/DynamixelSDK",
+   "desc": "ROBOTIS Dynamixel SDK (Protocol1.0/2.0)",
+   "topics": [
+    "robotis",
+    "robot",
+    "dynamixel",
+    "dynamixelsdk",
+    "sdk",
+    "arduino",
+    "ros",
+    "package",
+    "c",
+    "cpp",
+    "csharp",
+    "python",
+    "java",
+    "labview",
+    "matlab"
+   ],
+   "lang": "C++",
+   "country": "Hàn Quốc",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 625
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxNjU3Njk2Ng==",
+   "name": "pal-robotics/aruco_ros",
+   "desc": "Software package and ROS wrappers of the Aruco Augmented Reality marker detector library",
+   "topics": [
+    "aruco",
+    "aruco-detector",
+    "aruco-library",
+    "aruco-marker-detection",
+    "fiducial-marker",
+    "robotics",
+    "ros",
+    "aruco-ros",
+    "fiducial-marker-detector",
+    "robot"
+   ],
+   "lang": "C++",
+   "country": "Tây Ban Nha",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 615
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk5NTE3NzIw",
+   "name": "robotology/yarp",
+   "desc": "YARP - Yet Another Robot Platform",
+   "topics": [
+    "middleware",
+    "yarp",
+    "robotics-libraries",
+    "robotics",
+    "devices",
+    "humanoids",
+    "communication",
+    "ipc",
+    "interprocess-communication",
+    "network",
+    "robot",
+    "research",
+    "human-robot-interaction",
+    "artificial-intelligence"
+   ],
+   "lang": "C++",
+   "country": "Ý",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 607
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzMDMyODQxNzc=",
+   "name": "awesome-vacuum/awesome-vacuum",
+   "desc": "A curated list of free and open source software and hardware to build and control a robot vacuum.",
+   "topics": [
+    "vacuum",
+    "vacuum-cleaner",
+    "robot",
+    "robots",
+    "robotics",
+    "robot-vacuum",
+    "robot-vacuums",
+    "awesome-list",
+    "awesome-vacuum",
+    "hacktoberfest",
+    "lists"
+   ],
+   "lang": "Chưa rõ",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 598
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyMDEwMDY4MDc=",
+   "name": "cyberbotics/webots_ros2",
+   "desc": "Webots ROS 2 packages",
+   "topics": [
+    "webots",
+    "robot",
+    "simulation",
+    "ros",
+    "ros2",
+    "robotics",
+    "webots-ros2",
+    "slam",
+    "navigation",
+    "motion-planning",
+    "localization",
+    "examples"
+   ],
+   "lang": "C",
+   "country": "Thụy Sĩ",
+   "cats": [
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 557
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNjM5MTY0Ng==",
+   "name": "mikeferguson/robot_calibration",
+   "desc": "Generic calibration for robots",
+   "topics": [
+    "ros",
+    "robot",
+    "calibration",
+    "ros2"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 511
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOQlY2FA",
+   "name": "OpenLegged/URDF-Studio",
+   "desc": "URDF-Studio is a web-based visual URDF robot modeler with 3D workspace, structured skeleton/detail/hardware workflows, motor library integration, MuJoCo export, and AI assistance.",
+   "topics": [
+    "robot",
+    "robotics",
+    "urdf",
+    "urdf-design"
+   ],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 507
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOMD4asw",
+   "name": "Patryk27/kartoffels",
+   "desc": "a game where you're given a potato and your job is to implement a firmware for it",
+   "topics": [
+    "fighting-game",
+    "game",
+    "real-time",
+    "robot",
+    "rust",
+    "simulation",
+    "mmo",
+    "risc-v",
+    "riscv"
+   ],
+   "lang": "Rust",
+   "country": "Thụy Điển",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 505
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOVCuaqQ",
+   "name": "fayazara/robot-heads",
+   "desc": "Animated 3D robot heads for React: TV-headed bots with LED faces that show what your agent is doing.",
+   "topics": [
+    "ai-agents",
+    "animation",
+    "avatar",
+    "canvas",
+    "react",
+    "robot"
+   ],
+   "lang": "TypeScript",
+   "country": "Ấn Độ",
+   "cats": [
+    "AI",
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 499
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzNTUzNzAz",
+   "name": "MarginallyClever/Makelangelo-software",
+   "desc": "Software for plotters - especially the wall-hanging polargraph also called Makelangelo.",
+   "topics": [
+    "makelangelo",
+    "polargraph",
+    "plotter",
+    "robot",
+    "drawing",
+    "arduino",
+    "java"
+   ],
+   "lang": "Java",
+   "country": "Canada",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 436
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk0ODA0NzkyMQ==",
+   "name": "INCATools/ontology-development-kit",
+   "desc": "Ontology lifecycle management",
+   "topics": [
+    "obo",
+    "ontology",
+    "continuous-integration",
+    "owl",
+    "protege",
+    "travis",
+    "robot",
+    "obofoundry",
+    "monarchinitiative"
+   ],
+   "lang": "Dockerfile",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 416
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOQ_DExg",
+   "name": "botbotrobotics/BotBrain",
+   "desc": "Modular open-source brain for legged robots. Web UI for teleops, autonomous navigation, mapping & monitoring. 3D-printable hardware that runs on ROS2.",
+   "topics": [
+    "humanoid",
+    "nav2",
+    "nvidia-jetson",
+    "quadruped",
+    "robot",
+    "robotics",
+    "ros2",
+    "slam",
+    "go2",
+    "unitree",
+    "autonomous-navigation",
+    "computer-vision",
+    "legged-robotics",
+    "nextjs",
+    "open-source"
+   ],
+   "lang": "TypeScript",
+   "country": "Brazil",
+   "cats": [
+    "Robots",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 410
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk0MzkwNTM4Mw==",
+   "name": "visose/Robots",
+   "desc": "Grasshopper plug-in and .NET library for programming and simulating industrial robots.",
+   "topics": [
+    "robotics",
+    "robot",
+    "kuka",
+    "ur",
+    "staubli",
+    "rhino",
+    "grasshopper"
+   ],
+   "lang": "C#",
+   "country": "Anh",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 400
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyMjQ3MTIzNDk=",
+   "name": "ros-mobile-robots/diffbot",
+   "desc": "DiffBot is an autonomous 2wd differential drive robot using ROS Noetic on a Raspberry Pi 4 B. With its SLAMTEC Lidar and the ROS Control hardware interface it's capable of navigating in an environment using the ROS Navigation stack and making use of SLAM algorithms to create maps of unknown environments.",
+   "topics": [
+    "ros",
+    "diffbot",
+    "robot",
+    "raspberry",
+    "python",
+    "cpp",
+    "noetic",
+    "differential",
+    "drive",
+    "differential-drive-robot",
+    "smart",
+    "chassis",
+    "gazebo",
+    "rviz",
+    "teensy"
+   ],
+   "lang": "C++",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 382
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk3MjM3OTkwNw==",
+   "name": "jenkinsci/dingtalk-plugin",
+   "desc": "Dingtalk for jenkins",
+   "topics": [
+    "dingtalk",
+    "jenkins",
+    "robot"
+   ],
+   "lang": "Java",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 363
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzODQ4MzI2MDI=",
+   "name": "marcoesposito1988/easy_handeye2",
+   "desc": "Automated, hardware-independent Hand-Eye Calibration for ROS2",
+   "topics": [
+    "calibration",
+    "camera",
+    "hand-eye",
+    "hand-eye-calibration",
+    "robot",
+    "ros2"
+   ],
+   "lang": "Python",
+   "country": "Đức",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 338
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzMTk5NTM0Mzc=",
+   "name": "robotcodedev/robotcode",
+   "desc": "Open Source Toolkit for Robot Framework, providing Language Server Protocol support, Debugger, VSCode Extension, PyCharm Plugin and powerful CLI tools",
+   "topics": [
+    "robotframework",
+    "vscode",
+    "test-automation",
+    "test",
+    "python",
+    "testing-tools",
+    "test-framework",
+    "lsp-server",
+    "lsp",
+    "rpa",
+    "robotcode",
+    "robot",
+    "visual-studio-code",
+    "vscode-extension",
+    "vscode-language"
+   ],
+   "lang": "Python",
+   "country": "Đức",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 315
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOWMN0AA",
+   "name": "qzhou711/robofig",
+   "desc": "RoboFig automatically extracts the teaser figure (Figure 1) from papers at top robotics and graphics venues and turns them into a searchable, taggable gallery, so researchers can study what makes a first figure clear and attractive. It can also serve as a reference pool for AI-assisted figure generation.",
+   "topics": [
+    "robot",
+    "robot-learning",
+    "robotics"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 308
    },
    "trend": null
   }
