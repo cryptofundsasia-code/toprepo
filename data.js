@@ -1,36 +1,38 @@
 window.TOPREPO={
- "updated": "2027-01-01T05:41+07:00",
+ "updated": "2027-01-02T05:46+07:00",
  "rows": [
   {
-   "id": "R_kgDOSK6S5Q",
-   "name": "0x0funky/agent-sprite-forge",
-   "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "id": "R_kgDOVXjgVA",
+   "name": "physicsdolphin/nv-uefi-unlocker",
+   "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
    "topics": [
-    "agent-skills",
-    "codex",
-    "pixel-art",
-    "sprite-generator",
-    "claude-code",
-    "grok-build",
-    "antigravity",
-    "gemini",
-    "grok"
+    "ada",
+    "ampere",
+    "gpu-unlock",
+    "nv-uefi-unlocker",
+    "nvidia-gpu",
+    "rebar",
+    "tensor",
+    "tpc",
+    "turing",
+    "linux",
+    "uefi",
+    "windows",
+    "gpc",
+    "uefi-boot",
+    "ad10x"
    ],
-   "lang": "Python",
-   "country": "Chưa rõ",
+   "lang": "Rust",
+   "country": "Trung Quốc",
    "cats": [
     "Khác"
    ],
    "history": {
-    "2026-12-26": 7361,
-    "2026-12-27": 7954,
-    "2026-12-28": 8863,
-    "2026-12-29": 10790,
-    "2026-12-30": 12902,
-    "2026-12-31": 14712,
-    "2027-01-01": 15892
+    "2026-12-31": 5761,
+    "2027-01-01": 7691,
+    "2027-01-02": 9428
    },
-   "trend": 1251
+   "trend": 1568
   },
   {
    "id": "R_kgDORHkddg",
@@ -45,108 +47,10 @@ window.TOPREPO={
    "history": {
     "2026-12-30": 360696,
     "2026-12-31": 362304,
-    "2027-01-01": 363546
+    "2027-01-01": 363546,
+    "2027-01-02": 364728
    },
-   "trend": 1482
-  },
-  {
-   "id": "R_kgDOP3uEcg",
-   "name": "KeygraphHQ/shannon",
-   "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-   "topics": [
-    "penetration-testing",
-    "pentesting",
-    "security-audit",
-    "security-automation",
-    "security-tools",
-    "ai-penetration-testing",
-    "ai-security",
-    "cybersecurity",
-    "ethical-hacking",
-    "offensive-security",
-    "pentesting-tools",
-    "red-teaming",
-    "security",
-    "security-testing",
-    "api-security"
-   ],
-   "lang": "TypeScript",
-   "country": "Hoa Kỳ",
-   "cats": [
-    "AI"
-   ],
-   "history": {
-    "2027-01-01": 55973
-   },
-   "trend": 178
-  },
-  {
-   "id": "R_kgDOLZpAvQ",
-   "name": "opendatalab/MinerU",
-   "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-   "topics": [
-    "extract-data",
-    "layout-analysis",
-    "ocr",
-    "parser",
-    "pdf",
-    "pdf-converter",
-    "python",
-    "document-analysis",
-    "pdf-parser",
-    "pdf-extractor-llm",
-    "pdf-extractor-pretrain",
-    "pdf-extractor-rag",
-    "ai4science",
-    "docx",
-    "pptx"
-   ],
-   "lang": "Python",
-   "country": "Trung Quốc",
-   "cats": [
-    "LLM",
-    "RAG"
-   ],
-   "history": {
-    "2026-12-27": 86200,
-    "2026-12-28": 87071,
-    "2026-12-29": 88345,
-    "2026-12-30": 89025,
-    "2026-12-31": 89651,
-    "2027-01-01": 90526
-   },
-   "trend": 971
-  },
-  {
-   "id": "MDEwOlJlcG9zaXRvcnkyNzUzODY5MTA=",
-   "name": "soxoj/maigret",
-   "desc": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
-   "topics": [
-    "osint",
-    "social-network",
-    "identification",
-    "socmint",
-    "sherlock",
-    "investigation",
-    "python",
-    "python3",
-    "open-source",
-    "cybersecurity",
-    "scraping",
-    "osint-python",
-    "redteam",
-    "osint-framework",
-    "cli"
-   ],
-   "lang": "Python",
-   "country": "Hà Lan",
-   "cats": [
-    "Khác"
-   ],
-   "history": {
-    "2027-01-01": 42881
-   },
-   "trend": 134
+   "trend": 1052
   },
   {
    "id": "R_kgDOLunVBg",
@@ -187,43 +91,258 @@ window.TOPREPO={
     "2026-12-29": 225044,
     "2026-12-30": 225502,
     "2026-12-31": 226323,
-    "2027-01-01": 227305
+    "2027-01-01": 227305,
+    "2027-01-02": 228273
    },
-   "trend": 1192
+   "trend": 912
   },
   {
-   "id": "R_kgDOVOrBtQ",
-   "name": "shinyobjectz/raea",
-   "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+   "id": "R_kgDOVTVCvA",
+   "name": "t8y2/motty",
+   "desc": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
    "topics": [
-    "agent-skills",
-    "bevy",
-    "claude-code",
-    "game-engine",
-    "gpu",
-    "motion-graphics",
-    "react",
-    "rust",
-    "typescript",
-    "video-editing",
-    "3d",
-    "ai-agents",
-    "ai-video",
-    "linux",
-    "macos"
+    "golang",
+    "native",
+    "rdp",
+    "sftp",
+    "ssh",
+    "terminal",
+    "vnc",
+    "ai-assistant",
+    "port-forwarding",
+    "ssh-client",
+    "viva",
+    "docker",
+    "homelab",
+    "nas",
+    "self-hosted"
+   ],
+   "lang": "Go",
+   "country": "Trung Quốc",
+   "cats": [
+    "AI"
+   ],
+   "history": {
+    "2027-01-02": 6871
+   },
+   "trend": 160
+  },
+  {
+   "id": "R_kgDORQ6nQA",
+   "name": "AlexsJones/llmfit",
+   "desc": "Hundreds of models & providers. One command to find what runs on your hardware.",
+   "topics": [
+    "llm",
+    "skill",
+    "localai",
+    "gguf",
+    "mlx",
+    "unsloth"
+   ],
+   "lang": "Rust",
+   "country": "Anh",
+   "cats": [
+    "LLM"
+   ],
+   "history": {
+    "2027-01-02": 42445
+   },
+   "trend": 37
+  },
+  {
+   "id": "R_kgDOLK64EQ",
+   "name": "OpenBMB/MiniCPM-o",
+   "desc": "See, listen, and speak while thinking and acting.",
+   "topics": [
+    "minicpm",
+    "minicpm-v",
+    "multi-modal",
+    "minicpm-o"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Khác"
+   ],
+   "history": {
+    "2027-01-01": 28021,
+    "2027-01-02": 28351
+   },
+   "trend": 365
+  },
+  {
+   "id": "R_kgDOP3uEcg",
+   "name": "KeygraphHQ/shannon",
+   "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+   "topics": [
+    "penetration-testing",
+    "pentesting",
+    "security-audit",
+    "security-automation",
+    "security-tools",
+    "ai-penetration-testing",
+    "ai-security",
+    "cybersecurity",
+    "ethical-hacking",
+    "offensive-security",
+    "pentesting-tools",
+    "red-teaming",
+    "security",
+    "security-testing",
+    "api-security"
    ],
    "lang": "TypeScript",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "AI"
+   ],
+   "history": {
+    "2027-01-01": 55973,
+    "2027-01-02": 56420
+   },
+   "trend": 450
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkyNzUzODY5MTA=",
+   "name": "soxoj/maigret",
+   "desc": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+   "topics": [
+    "osint",
+    "social-network",
+    "identification",
+    "socmint",
+    "sherlock",
+    "investigation",
+    "python",
+    "python3",
+    "open-source",
+    "cybersecurity",
+    "scraping",
+    "osint-python",
+    "redteam",
+    "osint-framework",
+    "cli"
+   ],
+   "lang": "Python",
+   "country": "Hà Lan",
+   "cats": [
+    "Khác"
+   ],
+   "history": {
+    "2027-01-01": 42881,
+    "2027-01-02": 43698
+   },
+   "trend": 683
+  },
+  {
+   "id": "R_kgDOIbbQxA",
+   "name": "google/osv-scanner",
+   "desc": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+   "topics": [
+    "scanner",
+    "security-audit",
+    "security-tools",
+    "vulnerability-scanner",
+    "osv",
+    "osv-scanner",
+    "osv-schema"
+   ],
+   "lang": "Go",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "Khác"
+   ],
+   "history": {
+    "2027-01-02": 12600
+   },
+   "trend": 160
+  },
+  {
+   "id": "R_kgDOMCnLrQ",
+   "name": "LadybirdBrowser/ladybird",
+   "desc": "Truly independent web browser",
+   "topics": [
+    "browser",
+    "browser-engine"
+   ],
+   "lang": "Rust",
+   "country": "Chưa rõ",
+   "cats": [
+    "Khác"
+   ],
+   "history": {
+    "2027-01-02": 73587
+   },
+   "trend": 168
+  },
+  {
+   "id": "R_kgDOKznBOA",
+   "name": "unslothai/unsloth",
+   "desc": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+   "topics": [
+    "fine-tuning",
+    "llama",
+    "llms",
+    "gemma",
+    "unsloth",
+    "llm",
+    "deepseek",
+    "text-to-speech",
+    "tts",
+    "qwen",
+    "agent",
+    "openai",
+    "reinforcement-learning",
+    "self-hosted",
+    "ui"
+   ],
+   "lang": "Python",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "Giọng nói",
+    "LLM"
+   ],
+   "history": {
+    "2026-12-22": 84916,
+    "2026-12-23": 84957,
+    "2026-12-24": 85047,
+    "2026-12-25": 85119,
+    "2026-12-26": 85212,
+    "2026-12-27": 85332,
+    "2026-12-28": 85456,
+    "2026-12-29": 85619,
+    "2026-12-30": 85754,
+    "2026-12-31": 85987,
+    "2027-01-01": 86248,
+    "2027-01-02": 86570
+   },
+   "trend": 244
+  },
+  {
+   "id": "R_kgDOMgio7Q",
+   "name": "huggingface/speech-to-speech",
+   "desc": "Build voice agents with open-source models",
+   "topics": [
+    "ai",
+    "assistant",
+    "language-model",
+    "machine-learning",
+    "python",
+    "speech",
+    "speech-synthesis",
+    "speech-to-text",
+    "speech-translation"
+   ],
+   "lang": "Python",
    "country": "Chưa rõ",
    "cats": [
     "AI",
-    "Video"
+    "Giọng nói"
    ],
    "history": {
-    "2026-12-30": 7688,
-    "2026-12-31": 8754,
-    "2027-01-01": 9486
+    "2027-01-02": 14720
    },
-   "trend": 430
+   "trend": 225
   },
   {
    "id": "R_kgDOK6NWsg",
@@ -250,104 +369,72 @@ window.TOPREPO={
     "Khác"
    ],
    "history": {
-    "2027-01-01": 8735
+    "2027-01-01": 8735,
+    "2027-01-02": 9114
    },
-   "trend": 22
+   "trend": 313
   },
   {
-   "id": "R_kgDOOlwd1Q",
-   "name": "bytedance/deer-flow",
-   "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+   "id": "R_kgDOTDcPlA",
+   "name": "NVIDIA/SkillEvaluator",
+   "desc": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
    "topics": [
-    "agent",
-    "agentic",
-    "agentic-framework",
-    "agentic-workflow",
-    "ai",
-    "ai-agents",
-    "deep-research",
-    "langchain",
-    "langgraph",
-    "llm",
-    "multi-agent",
-    "nodejs",
-    "podcast",
-    "python",
-    "langmanus"
+    "agentic-ai",
+    "evaluation",
+    "agent-evaluation",
+    "agent-security",
+    "skills",
+    "agent-skills",
+    "benchmark",
+    "claude-code",
+    "codex",
+    "security-scanner",
+    "skill-evaluation",
+    "skill-evaluator",
+    "agent-plugins",
+    "plugin",
+    "plugin-evaluation"
    ],
    "lang": "Python",
-   "country": "Singapore",
+   "country": "Chưa rõ",
    "cats": [
-    "AI",
-    "Agent",
-    "LLM"
+    "AI"
    ],
    "history": {
-    "2026-12-22": 86694,
-    "2026-12-23": 86706,
-    "2026-12-24": 86740,
-    "2026-12-25": 86761,
-    "2026-12-26": 86788,
-    "2026-12-27": 86807,
-    "2026-12-28": 86836,
-    "2026-12-29": 87120,
-    "2026-12-30": 87454,
-    "2026-12-31": 87809,
-    "2027-01-01": 88236
+    "2027-01-02": 5813
    },
-   "trend": 403
+   "trend": 153
   },
   {
-   "id": "R_kgDOVXjgVA",
-   "name": "physicsdolphin/nv-uefi-unlocker",
-   "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+   "id": "R_kgDOMf15Pg",
+   "name": "DavidHDev/react-bits",
+   "desc": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
    "topics": [
-    "ada",
-    "ampere",
-    "gpu-unlock",
-    "nv-uefi-unlocker",
-    "nvidia-gpu",
-    "rebar",
-    "tensor",
-    "tpc",
-    "turing",
-    "linux",
-    "uefi",
-    "windows",
-    "gpc",
-    "uefi-boot",
-    "ad10x"
+    "animations",
+    "components",
+    "components-library",
+    "components-react",
+    "javascript",
+    "react",
+    "reactjs",
+    "web",
+    "3d",
+    "component-library",
+    "css-animations",
+    "tailwind",
+    "tailwindcss",
+    "ui-components",
+    "ui-library"
    ],
-   "lang": "Rust",
-   "country": "Trung Quốc",
-   "cats": [
-    "Khác"
-   ],
-   "history": {
-    "2026-12-31": 5761,
-    "2027-01-01": 7691
-   },
-   "trend": 1777
-  },
-  {
-   "id": "R_kgDOLK64EQ",
-   "name": "OpenBMB/MiniCPM-o",
-   "desc": "See, listen, and speak while thinking and acting.",
-   "topics": [
-    "minicpm",
-    "minicpm-v",
-    "multi-modal",
-    "minicpm-o"
-   ],
-   "lang": "Python",
+   "lang": "JavaScript",
    "country": "Chưa rõ",
    "cats": [
     "Khác"
    ],
    "history": {
-    "2027-01-01": 28021
+    "2027-01-02": 56625
    },
-   "trend": 208
+   "trend": 374
   },
   {
    "id": "R_kgDOJKSTjA",
@@ -389,7 +476,8 @@ window.TOPREPO={
     "2026-12-29": 188801,
     "2026-12-30": 188821,
     "2026-12-31": 188832,
-    "2027-01-01": 188856
+    "2027-01-01": 188856,
+    "2027-01-02": 188876
    },
    "trend": null
   },
@@ -431,7 +519,8 @@ window.TOPREPO={
     "2026-12-29": 181734,
     "2026-12-30": 181794,
     "2026-12-31": 181854,
-    "2027-01-01": 181892
+    "2027-01-01": 181892,
+    "2027-01-02": 181932
    },
    "trend": null
   },
@@ -474,7 +563,8 @@ window.TOPREPO={
     "2026-12-29": 124453,
     "2026-12-30": 124553,
     "2026-12-31": 124668,
-    "2027-01-01": 124786
+    "2027-01-01": 124786,
+    "2027-01-02": 124884
    },
    "trend": null
   },
@@ -516,7 +606,8 @@ window.TOPREPO={
     "2026-12-29": 110677,
     "2026-12-30": 110742,
     "2026-12-31": 110796,
-    "2027-01-01": 110849
+    "2027-01-01": 110849,
+    "2027-01-02": 110914
    },
    "trend": null
   },
@@ -558,7 +649,8 @@ window.TOPREPO={
     "2026-12-29": 102970,
     "2026-12-30": 103229,
     "2026-12-31": 103540,
-    "2027-01-01": 103675
+    "2027-01-01": 103675,
+    "2027-01-02": 103698
    },
    "trend": null
   },
@@ -594,7 +686,8 @@ window.TOPREPO={
     "2026-12-29": 96612,
     "2026-12-30": 96667,
     "2026-12-31": 96726,
-    "2027-01-01": 96792
+    "2027-01-01": 96792,
+    "2027-01-02": 96837
    },
    "trend": null
   },
@@ -636,7 +729,8 @@ window.TOPREPO={
     "2026-12-29": 88483,
     "2026-12-30": 88729,
     "2026-12-31": 89023,
-    "2027-01-01": 89179
+    "2027-01-01": 89179,
+    "2027-01-02": 89338
    },
    "trend": null
   },
@@ -678,7 +772,8 @@ window.TOPREPO={
     "2026-12-29": 83028,
     "2026-12-30": 83251,
     "2026-12-31": 83479,
-    "2027-01-01": 83675
+    "2027-01-01": 83675,
+    "2027-01-02": 83830
    },
    "trend": null
   },
@@ -706,7 +801,8 @@ window.TOPREPO={
     "2026-12-29": 78013,
     "2026-12-30": 78053,
     "2026-12-31": 78107,
-    "2027-01-01": 78154
+    "2027-01-01": 78154,
+    "2027-01-02": 78177
    },
    "trend": null
   },
@@ -742,7 +838,8 @@ window.TOPREPO={
     "2026-12-29": 72302,
     "2026-12-30": 72327,
     "2026-12-31": 72343,
-    "2027-01-01": 72369
+    "2027-01-01": 72369,
+    "2027-01-02": 72396
    },
    "trend": null
   },
@@ -786,7 +883,8 @@ window.TOPREPO={
     "2026-12-29": 48709,
     "2026-12-30": 48744,
     "2026-12-31": 48773,
-    "2027-01-01": 48803
+    "2027-01-01": 48803,
+    "2027-01-02": 48817
    },
    "trend": null
   },
@@ -827,7 +925,8 @@ window.TOPREPO={
     "2026-12-29": 44571,
     "2026-12-30": 44579,
     "2026-12-31": 44587,
-    "2027-01-01": 44595
+    "2027-01-01": 44595,
+    "2027-01-02": 44600
    },
    "trend": null
   },
@@ -869,7 +968,8 @@ window.TOPREPO={
     "2026-12-29": 38708,
     "2026-12-30": 38720,
     "2026-12-31": 38730,
-    "2027-01-01": 38738
+    "2027-01-01": 38738,
+    "2027-01-02": 38746
    },
    "trend": null
   },
@@ -910,7 +1010,8 @@ window.TOPREPO={
     "2026-12-29": 34179,
     "2026-12-30": 34182,
     "2026-12-31": 34182,
-    "2027-01-01": 34186
+    "2027-01-01": 34186,
+    "2027-01-02": 34189
    },
    "trend": null
   },
@@ -949,7 +1050,8 @@ window.TOPREPO={
     "2026-12-29": 32942,
     "2026-12-30": 32972,
     "2026-12-31": 33008,
-    "2027-01-01": 33029
+    "2027-01-01": 33029,
+    "2027-01-02": 33060
    },
    "trend": null
   },
@@ -988,7 +1090,8 @@ window.TOPREPO={
     "2026-12-29": 31528,
     "2026-12-30": 31540,
     "2026-12-31": 31557,
-    "2027-01-01": 31570
+    "2027-01-01": 31570,
+    "2027-01-02": 31579
    },
    "trend": null
   },
@@ -1021,7 +1124,8 @@ window.TOPREPO={
     "2026-12-29": 31568,
     "2026-12-30": 31560,
     "2026-12-31": 31562,
-    "2027-01-01": 31564
+    "2027-01-01": 31564,
+    "2027-01-02": 31565
    },
    "trend": null
   },
@@ -1062,7 +1166,8 @@ window.TOPREPO={
     "2026-12-29": 30839,
     "2026-12-30": 30847,
     "2026-12-31": 30856,
-    "2027-01-01": 30864
+    "2027-01-01": 30864,
+    "2027-01-02": 30873
    },
    "trend": null
   },
@@ -1104,7 +1209,8 @@ window.TOPREPO={
     "2026-12-29": 30795,
     "2026-12-30": 30833,
     "2026-12-31": 30849,
-    "2027-01-01": 30861
+    "2027-01-01": 30861,
+    "2027-01-02": 30865
    },
    "trend": null
   },
@@ -1135,7 +1241,8 @@ window.TOPREPO={
     "2026-12-29": 30794,
     "2026-12-30": 30808,
     "2026-12-31": 30816,
-    "2027-01-01": 30823
+    "2027-01-01": 30823,
+    "2027-01-02": 30829
    },
    "trend": null
   },
@@ -1177,7 +1284,8 @@ window.TOPREPO={
     "2026-12-29": 30388,
     "2026-12-30": 30397,
     "2026-12-31": 30398,
-    "2027-01-01": 30409
+    "2027-01-01": 30409,
+    "2027-01-02": 30422
    },
    "trend": null
   },
@@ -1219,7 +1327,8 @@ window.TOPREPO={
     "2026-12-29": 30199,
     "2026-12-30": 30217,
     "2026-12-31": 30229,
-    "2027-01-01": 30250
+    "2027-01-01": 30250,
+    "2027-01-02": 30274
    },
    "trend": null
   },
@@ -1258,7 +1367,8 @@ window.TOPREPO={
     "2026-12-29": 29517,
     "2026-12-30": 29526,
     "2026-12-31": 29533,
-    "2027-01-01": 29542
+    "2027-01-01": 29542,
+    "2027-01-02": 29550
    },
    "trend": null
   },
@@ -1290,7 +1400,8 @@ window.TOPREPO={
     "2026-12-29": 28925,
     "2026-12-30": 28926,
     "2026-12-31": 28925,
-    "2027-01-01": 28927
+    "2027-01-01": 28927,
+    "2027-01-02": 28930
    },
    "trend": null
   },
@@ -1332,7 +1443,8 @@ window.TOPREPO={
     "2026-12-29": 28778,
     "2026-12-30": 28793,
     "2026-12-31": 28819,
-    "2027-01-01": 28832
+    "2027-01-01": 28832,
+    "2027-01-02": 28843
    },
    "trend": null
   },
@@ -1363,7 +1475,8 @@ window.TOPREPO={
     "2026-12-29": 25613,
     "2026-12-30": 25614,
     "2026-12-31": 25613,
-    "2027-01-01": 25610
+    "2027-01-01": 25610,
+    "2027-01-02": 25611
    },
    "trend": null
   },
@@ -1404,7 +1517,8 @@ window.TOPREPO={
     "2026-12-29": 24321,
     "2026-12-30": 24336,
     "2026-12-31": 24342,
-    "2027-01-01": 24346
+    "2027-01-01": 24346,
+    "2027-01-02": 24349
    },
    "trend": null
   },
@@ -1443,7 +1557,8 @@ window.TOPREPO={
     "2026-12-29": 24085,
     "2026-12-30": 24093,
     "2026-12-31": 24102,
-    "2027-01-01": 24113
+    "2027-01-01": 24113,
+    "2027-01-02": 24121
    },
    "trend": null
   },
@@ -1485,7 +1600,8 @@ window.TOPREPO={
     "2026-12-29": 24052,
     "2026-12-30": 24056,
     "2026-12-31": 24057,
-    "2027-01-01": 24071
+    "2027-01-01": 24071,
+    "2027-01-02": 24075
    },
    "trend": null
   },
@@ -1529,7 +1645,8 @@ window.TOPREPO={
     "2026-12-29": 23268,
     "2026-12-30": 23290,
     "2026-12-31": 23307,
-    "2027-01-01": 23351
+    "2027-01-01": 23351,
+    "2027-01-02": 23366
    },
    "trend": null
   },
@@ -1570,7 +1687,8 @@ window.TOPREPO={
     "2026-12-29": 22787,
     "2026-12-30": 22813,
     "2026-12-31": 22840,
-    "2027-01-01": 22859
+    "2027-01-01": 22859,
+    "2027-01-02": 22910
    },
    "trend": null
   },
@@ -1612,7 +1730,8 @@ window.TOPREPO={
     "2026-12-29": 22795,
     "2026-12-30": 22800,
     "2026-12-31": 22805,
-    "2027-01-01": 22811
+    "2027-01-01": 22811,
+    "2027-01-02": 22815
    },
    "trend": null
   },
@@ -1654,7 +1773,8 @@ window.TOPREPO={
     "2026-12-29": 22734,
     "2026-12-30": 22745,
     "2026-12-31": 22756,
-    "2027-01-01": 22760
+    "2027-01-01": 22760,
+    "2027-01-02": 22763
    },
    "trend": null
   },
@@ -1697,7 +1817,8 @@ window.TOPREPO={
     "2026-12-29": 22304,
     "2026-12-30": 22298,
     "2026-12-31": 22296,
-    "2027-01-01": 22301
+    "2027-01-01": 22301,
+    "2027-01-02": 22308
    },
    "trend": null
   },
@@ -1738,7 +1859,8 @@ window.TOPREPO={
     "2026-12-29": 22055,
     "2026-12-30": 22056,
     "2026-12-31": 22055,
-    "2027-01-01": 22058
+    "2027-01-01": 22058,
+    "2027-01-02": 22058
    },
    "trend": null
   },
@@ -1777,7 +1899,8 @@ window.TOPREPO={
     "2026-12-29": 21890,
     "2026-12-30": 21893,
     "2026-12-31": 21895,
-    "2027-01-01": 21898
+    "2027-01-01": 21898,
+    "2027-01-02": 21903
    },
    "trend": null
   },
@@ -1818,7 +1941,8 @@ window.TOPREPO={
     "2026-12-29": 21861,
     "2026-12-30": 21867,
     "2026-12-31": 21869,
-    "2027-01-01": 21873
+    "2027-01-01": 21873,
+    "2027-01-02": 21874
    },
    "trend": null
   },
@@ -1849,7 +1973,8 @@ window.TOPREPO={
     "2026-12-29": 20211,
     "2026-12-30": 20212,
     "2026-12-31": 20213,
-    "2027-01-01": 20213
+    "2027-01-01": 20213,
+    "2027-01-02": 20215
    },
    "trend": null
   },
@@ -1890,7 +2015,8 @@ window.TOPREPO={
     "2026-12-29": 19184,
     "2026-12-30": 19184,
     "2026-12-31": 19182,
-    "2027-01-01": 19182
+    "2027-01-01": 19182,
+    "2027-01-02": 19182
    },
    "trend": null
   },
@@ -1921,7 +2047,8 @@ window.TOPREPO={
     "2026-12-29": 18959,
     "2026-12-30": 18971,
     "2026-12-31": 18975,
-    "2027-01-01": 18981
+    "2027-01-01": 18981,
+    "2027-01-02": 18983
    },
    "trend": null
   },
@@ -1958,7 +2085,8 @@ window.TOPREPO={
     "2026-12-29": 331084,
     "2026-12-30": 331703,
     "2026-12-31": 332227,
-    "2027-01-01": 332689
+    "2027-01-01": 332689,
+    "2027-01-02": 333128
    },
    "trend": null
   },
@@ -1989,7 +2117,8 @@ window.TOPREPO={
     "2026-12-29": 301730,
     "2026-12-30": 302311,
     "2026-12-31": 302974,
-    "2027-01-01": 303383
+    "2027-01-01": 303383,
+    "2027-01-02": 303739
    },
    "trend": null
   },
@@ -2030,7 +2159,8 @@ window.TOPREPO={
     "2026-12-29": 276983,
     "2026-12-30": 277462,
     "2026-12-31": 278170,
-    "2027-01-01": 278568
+    "2027-01-01": 278568,
+    "2027-01-02": 278787
    },
    "trend": null
   },
@@ -2072,7 +2202,8 @@ window.TOPREPO={
     "2026-12-29": 220092,
     "2026-12-30": 222867,
     "2026-12-31": 225786,
-    "2027-01-01": 228223
+    "2027-01-01": 228223,
+    "2027-01-02": 229814
    },
    "trend": null
   },
@@ -2110,7 +2241,8 @@ window.TOPREPO={
     "2026-12-29": 221204,
     "2026-12-30": 221839,
     "2026-12-31": 222642,
-    "2027-01-01": 223208
+    "2027-01-01": 223208,
+    "2027-01-02": 223823
    },
    "trend": null
   },
@@ -2155,7 +2287,8 @@ window.TOPREPO={
     "2026-12-29": 166022,
     "2026-12-30": 166464,
     "2026-12-31": 167150,
-    "2027-01-01": 167553
+    "2027-01-01": 167553,
+    "2027-01-02": 168065
    },
    "trend": null
   },
@@ -2199,7 +2332,8 @@ window.TOPREPO={
     "2026-12-29": 151305,
     "2026-12-30": 151332,
     "2026-12-31": 151371,
-    "2027-01-01": 151409
+    "2027-01-01": 151409,
+    "2027-01-02": 151438
    },
    "trend": null
   },
@@ -2231,7 +2365,8 @@ window.TOPREPO={
     "2026-12-29": 146238,
     "2026-12-30": 146404,
     "2026-12-31": 146576,
-    "2027-01-01": 146690
+    "2027-01-01": 146690,
+    "2027-01-02": 146835
    },
    "trend": null
   },
@@ -2269,7 +2404,8 @@ window.TOPREPO={
     "2026-12-29": 134630,
     "2026-12-30": 135011,
     "2026-12-31": 135459,
-    "2027-01-01": 135911
+    "2027-01-01": 135911,
+    "2027-01-02": 136272
    },
    "trend": null
   },
@@ -2313,7 +2449,8 @@ window.TOPREPO={
     "2026-12-29": 125033,
     "2026-12-30": 125253,
     "2026-12-31": 125704,
-    "2027-01-01": 125939
+    "2027-01-01": 125939,
+    "2027-01-02": 126200
    },
    "trend": null
   },
@@ -2357,7 +2494,8 @@ window.TOPREPO={
     "2026-12-29": 124599,
     "2026-12-30": 124655,
     "2026-12-31": 124715,
-    "2027-01-01": 124772
+    "2027-01-01": 124772,
+    "2027-01-02": 124842
    },
    "trend": null
   },
@@ -2401,14 +2539,15 @@ window.TOPREPO={
     "2026-12-29": 115685,
     "2026-12-30": 116324,
     "2026-12-31": 117029,
-    "2027-01-01": 117606
+    "2027-01-01": 117606,
+    "2027-01-02": 118189
    },
    "trend": null
   },
   {
    "id": "R_kgDOSDCHbQ",
    "name": "tt-a1i/archify",
-   "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+   "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more.",
    "topics": [
     "architecture-diagram",
     "developer-tools",
@@ -2417,14 +2556,14 @@ window.TOPREPO={
     "codex",
     "opencode",
     "deepseek-harness",
-    "dsh-plugin",
     "coding-agents",
     "diagrams",
     "diagrams-as-code",
     "software-architecture",
     "ai-agents",
     "claude-code",
-    "claude-skills"
+    "claude-skills",
+    "flowchart"
    ],
    "lang": "JavaScript",
    "country": "Chưa rõ",
@@ -2444,7 +2583,8 @@ window.TOPREPO={
     "2026-12-29": 115028,
     "2026-12-30": 115390,
     "2026-12-31": 115895,
-    "2027-01-01": 116282
+    "2027-01-01": 116282,
+    "2027-01-02": 116771
    },
    "trend": null
   },
@@ -2479,7 +2619,8 @@ window.TOPREPO={
     "2026-12-29": 110364,
     "2026-12-30": 110389,
     "2026-12-31": 110448,
-    "2027-01-01": 110492
+    "2027-01-01": 110492,
+    "2027-01-02": 110520
    },
    "trend": null
   },
@@ -2522,7 +2663,8 @@ window.TOPREPO={
     "2026-12-29": 102670,
     "2026-12-30": 103000,
     "2026-12-31": 103430,
-    "2027-01-01": 103799
+    "2027-01-01": 103799,
+    "2027-01-02": 104152
    },
    "trend": null
   },
@@ -2566,7 +2708,8 @@ window.TOPREPO={
     "2026-12-29": 97386,
     "2026-12-30": 97713,
     "2026-12-31": 98076,
-    "2027-01-01": 98422
+    "2027-01-01": 98422,
+    "2027-01-02": 98822
    },
    "trend": null
   },
@@ -2609,7 +2752,8 @@ window.TOPREPO={
     "2026-12-29": 96274,
     "2026-12-30": 96633,
     "2026-12-31": 97176,
-    "2027-01-01": 97466
+    "2027-01-01": 97466,
+    "2027-01-02": 97526
    },
    "trend": null
   },
@@ -2654,7 +2798,52 @@ window.TOPREPO={
     "2026-12-29": 89538,
     "2026-12-30": 89573,
     "2026-12-31": 89608,
-    "2027-01-01": 89644
+    "2027-01-01": 89644,
+    "2027-01-02": 89692
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOOlwd1Q",
+   "name": "bytedance/deer-flow",
+   "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+   "topics": [
+    "agent",
+    "agentic",
+    "agentic-framework",
+    "agentic-workflow",
+    "ai",
+    "ai-agents",
+    "deep-research",
+    "langchain",
+    "langgraph",
+    "llm",
+    "multi-agent",
+    "nodejs",
+    "podcast",
+    "python",
+    "langmanus"
+   ],
+   "lang": "Python",
+   "country": "Singapore",
+   "cats": [
+    "AI",
+    "Agent",
+    "LLM"
+   ],
+   "history": {
+    "2026-12-22": 86694,
+    "2026-12-23": 86706,
+    "2026-12-24": 86740,
+    "2026-12-25": 86761,
+    "2026-12-26": 86788,
+    "2026-12-27": 86807,
+    "2026-12-28": 86836,
+    "2026-12-29": 87120,
+    "2026-12-30": 87454,
+    "2026-12-31": 87809,
+    "2027-01-01": 88236,
+    "2027-01-02": 88596
    },
    "trend": null
   },
@@ -2697,7 +2886,8 @@ window.TOPREPO={
     "2026-12-29": 85557,
     "2026-12-30": 85624,
     "2026-12-31": 85726,
-    "2027-01-01": 85855
+    "2027-01-01": 85855,
+    "2027-01-02": 85948
    },
    "trend": null
   },
@@ -2741,7 +2931,8 @@ window.TOPREPO={
     "2026-12-29": 84520,
     "2026-12-30": 84642,
     "2026-12-31": 84723,
-    "2027-01-01": 84796
+    "2027-01-01": 84796,
+    "2027-01-02": 84838
    },
    "trend": null
   },
@@ -2780,7 +2971,8 @@ window.TOPREPO={
     "2026-12-29": 84293,
     "2026-12-30": 84365,
     "2026-12-31": 84480,
-    "2027-01-01": 84556
+    "2027-01-01": 84556,
+    "2027-01-02": 84656
    },
    "trend": null
   },
@@ -2819,7 +3011,8 @@ window.TOPREPO={
     "2026-12-29": 77315,
     "2026-12-30": 77372,
     "2026-12-31": 77438,
-    "2027-01-01": 77506
+    "2027-01-01": 77506,
+    "2027-01-02": 77582
    },
    "trend": null
   },
@@ -2861,7 +3054,8 @@ window.TOPREPO={
     "2026-12-29": 76707,
     "2026-12-30": 76907,
     "2026-12-31": 77108,
-    "2027-01-01": 77380
+    "2027-01-01": 77380,
+    "2027-01-02": 77556
    },
    "trend": null
   },
@@ -2904,7 +3098,8 @@ window.TOPREPO={
     "2026-12-29": 75527,
     "2026-12-30": 75597,
     "2026-12-31": 75686,
-    "2027-01-01": 75757
+    "2027-01-01": 75757,
+    "2027-01-02": 75813
    },
    "trend": null
   },
@@ -2946,7 +3141,8 @@ window.TOPREPO={
     "2026-12-29": 75111,
     "2026-12-30": 75120,
     "2026-12-31": 75118,
-    "2027-01-01": 75123
+    "2027-01-01": 75123,
+    "2027-01-02": 75128
    },
    "trend": null
   },
@@ -2988,7 +3184,8 @@ window.TOPREPO={
     "2026-12-29": 71667,
     "2026-12-30": 71672,
     "2026-12-31": 71675,
-    "2027-01-01": 71676
+    "2027-01-01": 71676,
+    "2027-01-02": 71682
    },
    "trend": null
   },
@@ -3031,7 +3228,8 @@ window.TOPREPO={
     "2026-12-29": 71105,
     "2026-12-30": 71140,
     "2026-12-31": 71186,
-    "2027-01-01": 71233
+    "2027-01-01": 71233,
+    "2027-01-02": 71278
    },
    "trend": null
   },
@@ -3073,7 +3271,8 @@ window.TOPREPO={
     "2026-12-29": 69110,
     "2026-12-30": 69425,
     "2026-12-31": 69884,
-    "2027-01-01": 70389
+    "2027-01-01": 70389,
+    "2027-01-02": 70580
    },
    "trend": null
   },
@@ -3110,7 +3309,8 @@ window.TOPREPO={
     "2026-12-29": 69699,
     "2026-12-30": 69868,
     "2026-12-31": 70041,
-    "2027-01-01": 70160
+    "2027-01-01": 70160,
+    "2027-01-02": 70255
    },
    "trend": null
   },
@@ -3154,7 +3354,8 @@ window.TOPREPO={
     "2026-12-29": 69735,
     "2026-12-30": 69779,
     "2026-12-31": 69808,
-    "2027-01-01": 69845
+    "2027-01-01": 69845,
+    "2027-01-02": 69883
    },
    "trend": null
   },
@@ -3186,14 +3387,15 @@ window.TOPREPO={
     "2026-12-29": 62357,
     "2026-12-30": 62389,
     "2026-12-31": 62417,
-    "2027-01-01": 62440
+    "2027-01-01": 62440,
+    "2027-01-02": 62466
    },
    "trend": null
   },
   {
    "id": "R_kgDOVBmRqg",
    "name": "BaaRai/ARTEX",
-   "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+   "desc": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
    "topics": [
     "rea",
     "ai",
@@ -3230,7 +3432,8 @@ window.TOPREPO={
     "2026-12-29": 56459,
     "2026-12-30": 58143,
     "2026-12-31": 59696,
-    "2027-01-01": 60949
+    "2027-01-01": 60949,
+    "2027-01-02": 61810
    },
    "trend": null
   },
@@ -3262,7 +3465,8 @@ window.TOPREPO={
     "2026-12-29": 58331,
     "2026-12-30": 58367,
     "2026-12-31": 58407,
-    "2027-01-01": 58431
+    "2027-01-01": 58431,
+    "2027-01-02": 58448
    },
    "trend": null
   },
@@ -3304,7 +3508,8 @@ window.TOPREPO={
     "2026-12-29": 56748,
     "2026-12-30": 56854,
     "2026-12-31": 56949,
-    "2027-01-01": 57065
+    "2027-01-01": 57065,
+    "2027-01-02": 57133
    },
    "trend": null
   },
@@ -3347,7 +3552,8 @@ window.TOPREPO={
     "2026-12-29": 55750,
     "2026-12-30": 55910,
     "2026-12-31": 56025,
-    "2027-01-01": 56155
+    "2027-01-01": 56155,
+    "2027-01-02": 56250
    },
    "trend": null
   },
@@ -3387,7 +3593,8 @@ window.TOPREPO={
     "2026-12-29": 53091,
     "2026-12-30": 53356,
     "2026-12-31": 53671,
-    "2027-01-01": 54028
+    "2027-01-01": 54028,
+    "2027-01-02": 54228
    },
    "trend": null
   },
@@ -3429,7 +3636,8 @@ window.TOPREPO={
     "2026-12-29": 514132,
     "2026-12-30": 515552,
     "2026-12-31": 517130,
-    "2027-01-01": 518319
+    "2027-01-01": 518319,
+    "2027-01-02": 519397
    },
    "trend": null
   },
@@ -3470,7 +3678,8 @@ window.TOPREPO={
     "2026-12-29": 215864,
     "2026-12-30": 215967,
     "2026-12-31": 216076,
-    "2027-01-01": 216154
+    "2027-01-01": 216154,
+    "2027-01-02": 216238
    },
    "trend": null
   },
@@ -3512,7 +3721,8 @@ window.TOPREPO={
     "2026-12-29": 164710,
     "2026-12-30": 165011,
     "2026-12-31": 165290,
-    "2027-01-01": 165537
+    "2027-01-01": 165537,
+    "2027-01-02": 165683
    },
    "trend": null
   },
@@ -3555,7 +3765,8 @@ window.TOPREPO={
     "2026-12-29": 163883,
     "2026-12-30": 163945,
     "2026-12-31": 164001,
-    "2027-01-01": 164045
+    "2027-01-01": 164045,
+    "2027-01-02": 164087
    },
    "trend": null
   },
@@ -3599,7 +3810,8 @@ window.TOPREPO={
     "2026-12-29": 162378,
     "2026-12-30": 162462,
     "2026-12-31": 162536,
-    "2027-01-01": 162621
+    "2027-01-01": 162621,
+    "2027-01-02": 162681
    },
    "trend": null
   },
@@ -3639,7 +3851,8 @@ window.TOPREPO={
     "2026-12-29": 160012,
     "2026-12-30": 160041,
     "2026-12-31": 160082,
-    "2027-01-01": 160135
+    "2027-01-01": 160135,
+    "2027-01-02": 160159
    },
    "trend": null
   },
@@ -3683,7 +3896,8 @@ window.TOPREPO={
     "2026-12-29": 128654,
     "2026-12-30": 130174,
     "2026-12-31": 131224,
-    "2027-01-01": 131756
+    "2027-01-01": 131756,
+    "2027-01-02": 132180
    },
    "trend": null
   },
@@ -3725,7 +3939,8 @@ window.TOPREPO={
     "2026-12-29": 110897,
     "2026-12-30": 111002,
     "2026-12-31": 111134,
-    "2027-01-01": 111223
+    "2027-01-01": 111223,
+    "2027-01-02": 111301
    },
    "trend": null
   },
@@ -3766,7 +3981,8 @@ window.TOPREPO={
     "2026-12-29": 110716,
     "2026-12-30": 110812,
     "2026-12-31": 110893,
-    "2027-01-01": 110998
+    "2027-01-01": 110998,
+    "2027-01-02": 111058
    },
    "trend": null
   },
@@ -3795,7 +4011,8 @@ window.TOPREPO={
     "2026-12-29": 99697,
     "2026-12-30": 99728,
     "2026-12-31": 99764,
-    "2027-01-01": 99790
+    "2027-01-01": 99790,
+    "2027-01-02": 99814
    },
    "trend": null
   },
@@ -3835,7 +4052,8 @@ window.TOPREPO={
     "2026-12-29": 96363,
     "2026-12-30": 96455,
     "2026-12-31": 96572,
-    "2027-01-01": 96657
+    "2027-01-01": 96657,
+    "2027-01-02": 96751
    },
    "trend": null
   },
@@ -3878,7 +4096,8 @@ window.TOPREPO={
     "2026-12-29": 91361,
     "2026-12-30": 91585,
     "2026-12-31": 91781,
-    "2027-01-01": 92005
+    "2027-01-01": 92005,
+    "2027-01-02": 92247
    },
    "trend": null
   },
@@ -3914,7 +4133,8 @@ window.TOPREPO={
     "2026-12-29": 86994,
     "2026-12-30": 87010,
     "2026-12-31": 87023,
-    "2027-01-01": 87037
+    "2027-01-01": 87037,
+    "2027-01-02": 87046
    },
    "trend": null
   },
@@ -3958,7 +4178,8 @@ window.TOPREPO={
     "2026-12-29": 82714,
     "2026-12-30": 82757,
     "2026-12-31": 82823,
-    "2027-01-01": 82862
+    "2027-01-01": 82862,
+    "2027-01-02": 82921
    },
    "trend": null
   },
@@ -4000,7 +4221,8 @@ window.TOPREPO={
     "2026-12-29": 82078,
     "2026-12-30": 82082,
     "2026-12-31": 82085,
-    "2027-01-01": 82091
+    "2027-01-01": 82091,
+    "2027-01-02": 82097
    },
    "trend": null
   },
@@ -4044,7 +4266,8 @@ window.TOPREPO={
     "2026-12-29": 78913,
     "2026-12-30": 78949,
     "2026-12-31": 79103,
-    "2027-01-01": 79223
+    "2027-01-01": 79223,
+    "2027-01-02": 79293
    },
    "trend": null
   },
@@ -4075,7 +4298,8 @@ window.TOPREPO={
     "2026-12-29": 67085,
     "2026-12-30": 67132,
     "2026-12-31": 67180,
-    "2027-01-01": 67215
+    "2027-01-01": 67215,
+    "2027-01-02": 67252
    },
    "trend": null
   },
@@ -4118,7 +4342,8 @@ window.TOPREPO={
     "2026-12-29": 64910,
     "2026-12-30": 64954,
     "2026-12-31": 65004,
-    "2027-01-01": 65124
+    "2027-01-01": 65124,
+    "2027-01-02": 65312
    },
    "trend": null
   },
@@ -4152,7 +4377,8 @@ window.TOPREPO={
     "2026-12-29": 64914,
     "2026-12-30": 64962,
     "2026-12-31": 65017,
-    "2027-01-01": 65064
+    "2027-01-01": 65064,
+    "2027-01-02": 65119
    },
    "trend": null
   },
@@ -4195,7 +4421,8 @@ window.TOPREPO={
     "2026-12-29": 62443,
     "2026-12-30": 62510,
     "2026-12-31": 62586,
-    "2027-01-01": 62640
+    "2027-01-01": 62640,
+    "2027-01-02": 62679
    },
    "trend": null
   },
@@ -4229,7 +4456,8 @@ window.TOPREPO={
     "2026-12-29": 61180,
     "2026-12-30": 61191,
     "2026-12-31": 61208,
-    "2027-01-01": 61227
+    "2027-01-01": 61227,
+    "2027-01-02": 61250
    },
    "trend": null
   },
@@ -4272,7 +4500,8 @@ window.TOPREPO={
     "2026-12-29": 54907,
     "2026-12-30": 54954,
     "2026-12-31": 54983,
-    "2027-01-01": 55022
+    "2027-01-01": 55022,
+    "2027-01-02": 55057
    },
    "trend": null
   },
@@ -4316,7 +4545,8 @@ window.TOPREPO={
     "2026-12-29": 51204,
     "2026-12-30": 51223,
     "2026-12-31": 51247,
-    "2027-01-01": 51256
+    "2027-01-01": 51256,
+    "2027-01-02": 51265
    },
    "trend": null
   },
@@ -4360,7 +4590,8 @@ window.TOPREPO={
     "2026-12-29": 51058,
     "2026-12-30": 51079,
     "2026-12-31": 51103,
-    "2027-01-01": 51152
+    "2027-01-01": 51152,
+    "2027-01-02": 51176
    },
    "trend": null
   },
@@ -4389,7 +4620,8 @@ window.TOPREPO={
     "2026-12-29": 50858,
     "2026-12-30": 50916,
     "2026-12-31": 50980,
-    "2027-01-01": 51036
+    "2027-01-01": 51036,
+    "2027-01-02": 51096
    },
    "trend": null
   },
@@ -4430,7 +4662,8 @@ window.TOPREPO={
     "2026-12-29": 50442,
     "2026-12-30": 50473,
     "2026-12-31": 50498,
-    "2027-01-01": 50526
+    "2027-01-01": 50526,
+    "2027-01-02": 50540
    },
    "trend": null
   },
@@ -4467,7 +4700,8 @@ window.TOPREPO={
     "2026-12-29": 48949,
     "2026-12-30": 48982,
     "2026-12-31": 49022,
-    "2027-01-01": 49049
+    "2027-01-01": 49049,
+    "2027-01-02": 49074
    },
    "trend": null
   },
@@ -4507,7 +4741,8 @@ window.TOPREPO={
     "2026-12-29": 191752,
     "2026-12-30": 191869,
     "2026-12-31": 191969,
-    "2027-01-01": 192057
+    "2027-01-01": 192057,
+    "2027-01-02": 192148
    },
    "trend": null
   },
@@ -4549,7 +4784,8 @@ window.TOPREPO={
     "2026-12-29": 170470,
     "2026-12-30": 170500,
     "2026-12-31": 170530,
-    "2027-01-01": 170564
+    "2027-01-01": 170564,
+    "2027-01-02": 170617
    },
    "trend": null
   },
@@ -4592,7 +4828,8 @@ window.TOPREPO={
     "2026-12-29": 151179,
     "2026-12-30": 151321,
     "2026-12-31": 151507,
-    "2027-01-01": 151632
+    "2027-01-01": 151632,
+    "2027-01-02": 151731
    },
    "trend": null
   },
@@ -4629,7 +4866,8 @@ window.TOPREPO={
     "2026-12-29": 129248,
     "2026-12-30": 129446,
     "2026-12-31": 129607,
-    "2027-01-01": 129749
+    "2027-01-01": 129749,
+    "2027-01-02": 129879
    },
    "trend": null
   },
@@ -4661,7 +4899,8 @@ window.TOPREPO={
     "2026-12-29": 127687,
     "2026-12-30": 127854,
     "2026-12-31": 127996,
-    "2027-01-01": 128095
+    "2027-01-01": 128095,
+    "2027-01-02": 128209
    },
    "trend": null
   },
@@ -4702,7 +4941,8 @@ window.TOPREPO={
     "2026-12-29": 99785,
     "2026-12-30": 99841,
     "2026-12-31": 99915,
-    "2027-01-01": 99966
+    "2027-01-01": 99966,
+    "2027-01-02": 100030
    },
    "trend": null
   },
@@ -4742,7 +4982,8 @@ window.TOPREPO={
     "2026-12-29": 91540,
     "2026-12-30": 91703,
     "2026-12-31": 91887,
-    "2027-01-01": 91999
+    "2027-01-01": 91999,
+    "2027-01-02": 92140
    },
    "trend": null
   },
@@ -4773,7 +5014,8 @@ window.TOPREPO={
     "2026-12-29": 91273,
     "2026-12-30": 91383,
     "2026-12-31": 91474,
-    "2027-01-01": 91532
+    "2027-01-01": 91532,
+    "2027-01-02": 91560
    },
    "trend": null
   },
@@ -4812,7 +5054,8 @@ window.TOPREPO={
     "2026-12-29": 83415,
     "2026-12-30": 84696,
     "2026-12-31": 85982,
-    "2027-01-01": 87295
+    "2027-01-01": 87295,
+    "2027-01-02": 88734
    },
    "trend": null
   },
@@ -4852,49 +5095,8 @@ window.TOPREPO={
     "2026-12-29": 85413,
     "2026-12-30": 85730,
     "2026-12-31": 86061,
-    "2027-01-01": 86300
-   },
-   "trend": null
-  },
-  {
-   "id": "R_kgDOKznBOA",
-   "name": "unslothai/unsloth",
-   "desc": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-   "topics": [
-    "fine-tuning",
-    "llama",
-    "llms",
-    "gemma",
-    "unsloth",
-    "llm",
-    "deepseek",
-    "text-to-speech",
-    "tts",
-    "qwen",
-    "agent",
-    "openai",
-    "reinforcement-learning",
-    "self-hosted",
-    "ui"
-   ],
-   "lang": "Python",
-   "country": "Hoa Kỳ",
-   "cats": [
-    "Giọng nói",
-    "LLM"
-   ],
-   "history": {
-    "2026-12-22": 84916,
-    "2026-12-23": 84957,
-    "2026-12-24": 85047,
-    "2026-12-25": 85119,
-    "2026-12-26": 85212,
-    "2026-12-27": 85332,
-    "2026-12-28": 85456,
-    "2026-12-29": 85619,
-    "2026-12-30": 85754,
-    "2026-12-31": 85987,
-    "2027-01-01": 86248
+    "2027-01-01": 86300,
+    "2027-01-02": 86537
    },
    "trend": null
   },
@@ -4932,7 +5134,8 @@ window.TOPREPO={
     "2026-12-29": 82133,
     "2026-12-30": 82175,
     "2026-12-31": 82192,
-    "2027-01-01": 82228
+    "2027-01-01": 82228,
+    "2027-01-02": 82245
    },
    "trend": null
   },
@@ -4974,7 +5177,8 @@ window.TOPREPO={
     "2026-12-29": 76738,
     "2026-12-30": 76748,
     "2026-12-31": 76756,
-    "2027-01-01": 76760
+    "2027-01-01": 76760,
+    "2027-01-02": 76771
    },
    "trend": null
   },
@@ -5017,7 +5221,8 @@ window.TOPREPO={
     "2026-12-29": 66312,
     "2026-12-30": 66374,
     "2026-12-31": 66431,
-    "2027-01-01": 66483
+    "2027-01-01": 66483,
+    "2027-01-02": 66517
    },
    "trend": null
   },
@@ -5047,7 +5252,8 @@ window.TOPREPO={
     "2026-12-29": 149818,
     "2026-12-30": 149914,
     "2026-12-31": 150089,
-    "2027-01-01": 150172
+    "2027-01-01": 150172,
+    "2027-01-02": 150262
    },
    "trend": null
   },
@@ -5086,7 +5292,8 @@ window.TOPREPO={
     "2026-12-29": 95105,
     "2026-12-30": 95159,
     "2026-12-31": 95207,
-    "2027-01-01": 95245
+    "2027-01-01": 95245,
+    "2027-01-02": 95277
    },
    "trend": null
   },
@@ -5127,7 +5334,8 @@ window.TOPREPO={
     "2026-12-29": 58530,
     "2026-12-30": 58532,
     "2026-12-31": 58525,
-    "2027-01-01": 58521
+    "2027-01-01": 58521,
+    "2027-01-02": 58513
    },
    "trend": null
   },
@@ -5164,7 +5372,8 @@ window.TOPREPO={
     "2026-12-29": 53422,
     "2026-12-30": 53417,
     "2026-12-31": 53416,
-    "2027-01-01": 53422
+    "2027-01-01": 53422,
+    "2027-01-02": 53431
    },
    "trend": null
   },
@@ -5208,7 +5417,8 @@ window.TOPREPO={
     "2026-12-29": 48911,
     "2026-12-30": 48927,
     "2026-12-31": 48939,
-    "2027-01-01": 48941
+    "2027-01-01": 48941,
+    "2027-01-02": 48944
    },
    "trend": null
   },
@@ -5251,7 +5461,8 @@ window.TOPREPO={
     "2026-12-29": 46928,
     "2026-12-30": 46983,
     "2026-12-31": 47037,
-    "2027-01-01": 47068
+    "2027-01-01": 47068,
+    "2027-01-02": 47102
    },
    "trend": null
   },
@@ -5293,7 +5504,8 @@ window.TOPREPO={
     "2026-12-29": 46965,
     "2026-12-30": 46969,
     "2026-12-31": 46971,
-    "2027-01-01": 46973
+    "2027-01-01": 46973,
+    "2027-01-02": 46975
    },
    "trend": null
   },
@@ -5327,47 +5539,8 @@ window.TOPREPO={
     "2026-12-29": 42547,
     "2026-12-30": 42553,
     "2026-12-31": 42560,
-    "2027-01-01": 42564
-   },
-   "trend": null
-  },
-  {
-   "id": "R_kgDOOSIGEQ",
-   "name": "VectifyAI/PageIndex",
-   "desc": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
-   "topics": [
-    "agentic-ai",
-    "agents",
-    "ai",
-    "ai-agents",
-    "context-engineering",
-    "llm",
-    "rag",
-    "reasoning",
-    "retrieval",
-    "retrieval-augmented-generation",
-    "vector-database",
-    "information-retrieval"
-   ],
-   "lang": "Python",
-   "country": "Anh",
-   "cats": [
-    "AI",
-    "LLM",
-    "RAG"
-   ],
-   "history": {
-    "2026-12-22": 41415,
-    "2026-12-23": 41417,
-    "2026-12-24": 41417,
-    "2026-12-25": 41427,
-    "2026-12-26": 41429,
-    "2026-12-27": 41428,
-    "2026-12-28": 41431,
-    "2026-12-29": 41441,
-    "2026-12-30": 41443,
-    "2026-12-31": 41446,
-    "2027-01-01": 41445
+    "2027-01-01": 42564,
+    "2027-01-02": 42577
    },
    "trend": null
   },
@@ -5408,7 +5581,49 @@ window.TOPREPO={
     "2026-12-29": 41195,
     "2026-12-30": 41261,
     "2026-12-31": 41355,
-    "2027-01-01": 41426
+    "2027-01-01": 41426,
+    "2027-01-02": 41474
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOOSIGEQ",
+   "name": "VectifyAI/PageIndex",
+   "desc": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
+   "topics": [
+    "agentic-ai",
+    "agents",
+    "ai",
+    "ai-agents",
+    "context-engineering",
+    "llm",
+    "rag",
+    "reasoning",
+    "retrieval",
+    "retrieval-augmented-generation",
+    "vector-database",
+    "information-retrieval"
+   ],
+   "lang": "Python",
+   "country": "Anh",
+   "cats": [
+    "AI",
+    "LLM",
+    "RAG"
+   ],
+   "history": {
+    "2026-12-22": 41415,
+    "2026-12-23": 41417,
+    "2026-12-24": 41417,
+    "2026-12-25": 41427,
+    "2026-12-26": 41429,
+    "2026-12-27": 41428,
+    "2026-12-28": 41431,
+    "2026-12-29": 41441,
+    "2026-12-30": 41443,
+    "2026-12-31": 41446,
+    "2027-01-01": 41445,
+    "2027-01-02": 41446
    },
    "trend": null
   },
@@ -5446,7 +5661,8 @@ window.TOPREPO={
     "2026-12-29": 41353,
     "2026-12-30": 41367,
     "2026-12-31": 41389,
-    "2027-01-01": 41406
+    "2027-01-01": 41406,
+    "2027-01-02": 41419
    },
    "trend": null
   },
@@ -5489,7 +5705,8 @@ window.TOPREPO={
     "2026-12-29": 40205,
     "2026-12-30": 40246,
     "2026-12-31": 40309,
-    "2027-01-01": 40458
+    "2027-01-01": 40458,
+    "2027-01-02": 40706
    },
    "trend": null
   },
@@ -5532,7 +5749,8 @@ window.TOPREPO={
     "2026-12-29": 39729,
     "2026-12-30": 39733,
     "2026-12-31": 39733,
-    "2027-01-01": 39731
+    "2027-01-01": 39731,
+    "2027-01-02": 39733
    },
    "trend": null
   },
@@ -5575,7 +5793,8 @@ window.TOPREPO={
     "2026-12-29": 38559,
     "2026-12-30": 38566,
     "2026-12-31": 38573,
-    "2027-01-01": 38582
+    "2027-01-01": 38582,
+    "2027-01-02": 38592
    },
    "trend": null
   },
@@ -5609,7 +5828,8 @@ window.TOPREPO={
     "2026-12-29": 37558,
     "2026-12-30": 37574,
     "2026-12-31": 37580,
-    "2027-01-01": 37585
+    "2027-01-01": 37585,
+    "2027-01-02": 37597
    },
    "trend": null
   },
@@ -5639,7 +5859,8 @@ window.TOPREPO={
     "2026-12-29": 35514,
     "2026-12-30": 35517,
     "2026-12-31": 35537,
-    "2027-01-01": 35548
+    "2027-01-01": 35548,
+    "2027-01-02": 35554
    },
    "trend": null
   },
@@ -5669,7 +5890,8 @@ window.TOPREPO={
     "2026-12-29": 34006,
     "2026-12-30": 34036,
     "2026-12-31": 34061,
-    "2027-01-01": 34083
+    "2027-01-01": 34083,
+    "2027-01-02": 34103
    },
    "trend": null
   },
@@ -5711,7 +5933,8 @@ window.TOPREPO={
     "2026-12-29": 33962,
     "2026-12-30": 33970,
     "2026-12-31": 33975,
-    "2027-01-01": 33978
+    "2027-01-01": 33978,
+    "2027-01-02": 33980
    },
    "trend": null
   },
@@ -5754,7 +5977,8 @@ window.TOPREPO={
     "2026-12-29": 33265,
     "2026-12-30": 33269,
     "2026-12-31": 33281,
-    "2027-01-01": 33283
+    "2027-01-01": 33283,
+    "2027-01-02": 33284
    },
    "trend": null
   },
@@ -5797,7 +6021,8 @@ window.TOPREPO={
     "2026-12-29": 30913,
     "2026-12-30": 30924,
     "2026-12-31": 30947,
-    "2027-01-01": 30953
+    "2027-01-01": 30953,
+    "2027-01-02": 30960
    },
    "trend": null
   },
@@ -5840,7 +6065,8 @@ window.TOPREPO={
     "2026-12-29": 30817,
     "2026-12-30": 30818,
     "2026-12-31": 30819,
-    "2027-01-01": 30820
+    "2027-01-01": 30820,
+    "2027-01-02": 30821
    },
    "trend": null
   },
@@ -5878,7 +6104,8 @@ window.TOPREPO={
     "2026-12-29": 30247,
     "2026-12-30": 30253,
     "2026-12-31": 30256,
-    "2027-01-01": 30262
+    "2027-01-01": 30262,
+    "2027-01-02": 30264
    },
    "trend": null
   },
@@ -5920,7 +6147,8 @@ window.TOPREPO={
     "2026-12-29": 28964,
     "2026-12-30": 29016,
     "2026-12-31": 29054,
-    "2027-01-01": 29097
+    "2027-01-01": 29097,
+    "2027-01-02": 29145
    },
    "trend": null
   },
@@ -5956,7 +6184,8 @@ window.TOPREPO={
     "2026-12-29": 27702,
     "2026-12-30": 27889,
     "2026-12-31": 28104,
-    "2027-01-01": 28283
+    "2027-01-01": 28283,
+    "2027-01-02": 28442
    },
    "trend": null
   },
@@ -5999,7 +6228,8 @@ window.TOPREPO={
     "2026-12-29": 28044,
     "2026-12-30": 28074,
     "2026-12-31": 28079,
-    "2027-01-01": 28093
+    "2027-01-01": 28093,
+    "2027-01-02": 27858
    },
    "trend": null
   },
@@ -6028,7 +6258,8 @@ window.TOPREPO={
     "2026-12-29": 82131,
     "2026-12-30": 82324,
     "2026-12-31": 82561,
-    "2027-01-01": 82757
+    "2027-01-01": 82757,
+    "2027-01-02": 82932
    },
    "trend": null
   },
@@ -6070,7 +6301,8 @@ window.TOPREPO={
     "2026-12-29": 70960,
     "2026-12-30": 71080,
     "2026-12-31": 71230,
-    "2027-01-01": 71370
+    "2027-01-01": 71370,
+    "2027-01-02": 71513
    },
    "trend": null
   },
@@ -6106,7 +6338,8 @@ window.TOPREPO={
     "2026-12-29": 47725,
     "2026-12-30": 47767,
     "2026-12-31": 47808,
-    "2027-01-01": 47856
+    "2027-01-01": 47856,
+    "2027-01-02": 47894
    },
    "trend": null
   },
@@ -6138,7 +6371,8 @@ window.TOPREPO={
     "2026-12-29": 47744,
     "2026-12-30": 47758,
     "2026-12-31": 47764,
-    "2027-01-01": 47781
+    "2027-01-01": 47781,
+    "2027-01-02": 47792
    },
    "trend": null
   },
@@ -6175,7 +6409,8 @@ window.TOPREPO={
     "2026-12-29": 41691,
     "2026-12-30": 41705,
     "2026-12-31": 41729,
-    "2027-01-01": 41743
+    "2027-01-01": 41743,
+    "2027-01-02": 41758
    },
    "trend": null
   },
@@ -6216,7 +6451,8 @@ window.TOPREPO={
     "2026-12-29": 40361,
     "2026-12-30": 40365,
     "2026-12-31": 40366,
-    "2027-01-01": 40369
+    "2027-01-01": 40369,
+    "2027-01-02": 40367
    },
    "trend": null
   },
@@ -6250,7 +6486,8 @@ window.TOPREPO={
     "2026-12-29": 38843,
     "2026-12-30": 38869,
     "2026-12-31": 38894,
-    "2027-01-01": 38910
+    "2027-01-01": 38910,
+    "2027-01-02": 38940
    },
    "trend": null
   },
@@ -6293,7 +6530,8 @@ window.TOPREPO={
     "2026-12-29": 33741,
     "2026-12-30": 33815,
     "2026-12-31": 33883,
-    "2027-01-01": 33938
+    "2027-01-01": 33938,
+    "2027-01-02": 34002
    },
    "trend": null
   },
@@ -6329,7 +6567,8 @@ window.TOPREPO={
     "2026-12-29": 30522,
     "2026-12-30": 30523,
     "2026-12-31": 30520,
-    "2027-01-01": 30523
+    "2027-01-01": 30523,
+    "2027-01-02": 30531
    },
    "trend": null
   },
@@ -6371,7 +6610,8 @@ window.TOPREPO={
     "2026-12-29": 29548,
     "2026-12-30": 29546,
     "2026-12-31": 29547,
-    "2027-01-01": 29546
+    "2027-01-01": 29546,
+    "2027-01-02": 29547
    },
    "trend": null
   },
@@ -6404,7 +6644,8 @@ window.TOPREPO={
     "2026-12-29": 28137,
     "2026-12-30": 28139,
     "2026-12-31": 28147,
-    "2027-01-01": 28156
+    "2027-01-01": 28156,
+    "2027-01-02": 28162
    },
    "trend": null
   },
@@ -6438,7 +6679,8 @@ window.TOPREPO={
     "2026-12-29": 26476,
     "2026-12-30": 26480,
     "2026-12-31": 26481,
-    "2027-01-01": 26484
+    "2027-01-01": 26484,
+    "2027-01-02": 26487
    },
    "trend": null
   },
@@ -6479,7 +6721,8 @@ window.TOPREPO={
     "2026-12-29": 22901,
     "2026-12-30": 22919,
     "2026-12-31": 22941,
-    "2027-01-01": 22970
+    "2027-01-01": 22970,
+    "2027-01-02": 23000
    },
    "trend": null
   },
@@ -6513,7 +6756,8 @@ window.TOPREPO={
     "2026-12-29": 22909,
     "2026-12-30": 22927,
     "2026-12-31": 22940,
-    "2027-01-01": 22961
+    "2027-01-01": 22961,
+    "2027-01-02": 22968
    },
    "trend": null
   },
@@ -6545,7 +6789,8 @@ window.TOPREPO={
     "2026-12-29": 22817,
     "2026-12-30": 22825,
     "2026-12-31": 22837,
-    "2027-01-01": 22843
+    "2027-01-01": 22843,
+    "2027-01-02": 22852
    },
    "trend": null
   },
@@ -6579,7 +6824,8 @@ window.TOPREPO={
     "2026-12-29": 21695,
     "2026-12-30": 21708,
     "2026-12-31": 21711,
-    "2027-01-01": 21716
+    "2027-01-01": 21716,
+    "2027-01-02": 21727
    },
    "trend": null
   },
@@ -6615,7 +6861,8 @@ window.TOPREPO={
     "2026-12-29": 21529,
     "2026-12-30": 21528,
     "2026-12-31": 21529,
-    "2027-01-01": 21530
+    "2027-01-01": 21530,
+    "2027-01-02": 21530
    },
    "trend": null
   },
@@ -6658,7 +6905,8 @@ window.TOPREPO={
     "2026-12-29": 20801,
     "2026-12-30": 20842,
     "2026-12-31": 20877,
-    "2027-01-01": 20910
+    "2027-01-01": 20910,
+    "2027-01-02": 20932
    },
    "trend": null
   },
@@ -6690,7 +6938,8 @@ window.TOPREPO={
     "2026-12-29": 20454,
     "2026-12-30": 20507,
     "2026-12-31": 20556,
-    "2027-01-01": 20611
+    "2027-01-01": 20611,
+    "2027-01-02": 20661
    },
    "trend": null
   },
@@ -6734,7 +6983,8 @@ window.TOPREPO={
     "2026-12-29": 19036,
     "2026-12-30": 19121,
     "2026-12-31": 19323,
-    "2027-01-01": 19748
+    "2027-01-01": 19748,
+    "2027-01-02": 20084
    },
    "trend": null
   },
@@ -6776,7 +7026,8 @@ window.TOPREPO={
     "2026-12-29": 19128,
     "2026-12-30": 19130,
     "2026-12-31": 19133,
-    "2027-01-01": 19137
+    "2027-01-01": 19137,
+    "2027-01-02": 19137
    },
    "trend": null
   },
@@ -6813,7 +7064,8 @@ window.TOPREPO={
     "2026-12-29": 18230,
     "2026-12-30": 18232,
     "2026-12-31": 18236,
-    "2027-01-01": 18239
+    "2027-01-01": 18239,
+    "2027-01-02": 18239
    },
    "trend": null
   },
@@ -6846,7 +7098,8 @@ window.TOPREPO={
     "2026-12-29": 18131,
     "2026-12-30": 18132,
     "2026-12-31": 18134,
-    "2027-01-01": 18137
+    "2027-01-01": 18137,
+    "2027-01-02": 18142
    },
    "trend": null
   },
@@ -6887,7 +7140,8 @@ window.TOPREPO={
     "2026-12-29": 17424,
     "2026-12-30": 17423,
     "2026-12-31": 17421,
-    "2027-01-01": 17430
+    "2027-01-01": 17430,
+    "2027-01-02": 17433
    },
    "trend": null
   },
@@ -6928,7 +7182,8 @@ window.TOPREPO={
     "2026-12-29": 17111,
     "2026-12-30": 17111,
     "2026-12-31": 17110,
-    "2027-01-01": 17112
+    "2027-01-01": 17112,
+    "2027-01-02": 17111
    },
    "trend": null
   },
@@ -6969,7 +7224,8 @@ window.TOPREPO={
     "2026-12-29": 17003,
     "2026-12-30": 17004,
     "2026-12-31": 17008,
-    "2027-01-01": 17009
+    "2027-01-01": 17009,
+    "2027-01-02": 17013
    },
    "trend": null
   },
@@ -7005,7 +7261,8 @@ window.TOPREPO={
     "2026-12-29": 16991,
     "2026-12-30": 16997,
     "2026-12-31": 17004,
-    "2027-01-01": 17008
+    "2027-01-01": 17008,
+    "2027-01-02": 17011
    },
    "trend": null
   },
@@ -7039,7 +7296,8 @@ window.TOPREPO={
     "2026-12-29": 16584,
     "2026-12-30": 16584,
     "2026-12-31": 16585,
-    "2027-01-01": 16590
+    "2027-01-01": 16590,
+    "2027-01-02": 16588
    },
    "trend": null
   },
@@ -7081,7 +7339,8 @@ window.TOPREPO={
     "2026-12-29": 16459,
     "2026-12-30": 16459,
     "2026-12-31": 16461,
-    "2027-01-01": 16462
+    "2027-01-01": 16462,
+    "2027-01-02": 16462
    },
    "trend": null
   },
@@ -7114,7 +7373,8 @@ window.TOPREPO={
     "2026-12-29": 16101,
     "2026-12-30": 16113,
     "2026-12-31": 16136,
-    "2027-01-01": 16145
+    "2027-01-01": 16145,
+    "2027-01-02": 16157
    },
    "trend": null
   },
@@ -7145,7 +7405,8 @@ window.TOPREPO={
     "2026-12-29": 15486,
     "2026-12-30": 15487,
     "2026-12-31": 15489,
-    "2027-01-01": 15489
+    "2027-01-01": 15489,
+    "2027-01-02": 15487
    },
    "trend": null
   },
@@ -7181,7 +7442,8 @@ window.TOPREPO={
     "2026-12-29": 13667,
     "2026-12-30": 13672,
     "2026-12-31": 13686,
-    "2027-01-01": 13689
+    "2027-01-01": 13689,
+    "2027-01-02": 13693
    },
    "trend": null
   },
@@ -7215,7 +7477,8 @@ window.TOPREPO={
     "2026-12-29": 12310,
     "2026-12-30": 12308,
     "2026-12-31": 12308,
-    "2027-01-01": 12310
+    "2027-01-01": 12310,
+    "2027-01-02": 12309
    },
    "trend": null
   },
@@ -7254,7 +7517,8 @@ window.TOPREPO={
     "2026-12-29": 11922,
     "2026-12-30": 11943,
     "2026-12-31": 11957,
-    "2027-01-01": 11980
+    "2027-01-01": 11980,
+    "2027-01-02": 12001
    },
    "trend": null
   },
@@ -7295,7 +7559,8 @@ window.TOPREPO={
     "2026-12-29": 11789,
     "2026-12-30": 11792,
     "2026-12-31": 11796,
-    "2027-01-01": 11798
+    "2027-01-01": 11798,
+    "2027-01-02": 11802
    },
    "trend": null
   },
@@ -7327,7 +7592,8 @@ window.TOPREPO={
     "2026-12-29": 11294,
     "2026-12-30": 11295,
     "2026-12-31": 11298,
-    "2027-01-01": 11301
+    "2027-01-01": 11301,
+    "2027-01-02": 11303
    },
    "trend": null
   },
@@ -7368,7 +7634,8 @@ window.TOPREPO={
     "2026-12-29": 10932,
     "2026-12-30": 10941,
     "2026-12-31": 10946,
-    "2027-01-01": 10952
+    "2027-01-01": 10952,
+    "2027-01-02": 10956
    },
    "trend": null
   },
@@ -7410,49 +7677,8 @@ window.TOPREPO={
     "2026-12-29": 10485,
     "2026-12-30": 10485,
     "2026-12-31": 10481,
-    "2027-01-01": 10481
-   },
-   "trend": null
-  },
-  {
-   "id": "MDEwOlJlcG9zaXRvcnk0MDk2MzcwOQ==",
-   "name": "cookpete/react-player",
-   "desc": "A React component for playing a variety of URLs, including file paths, YouTube, Facebook, Twitch, SoundCloud, Streamable, Vimeo, Wistia and DailyMotion",
-   "topics": [
-    "react",
-    "media",
-    "player",
-    "video",
-    "audio",
-    "youtube",
-    "facebook",
-    "twitch",
-    "soundcloud",
-    "streamable",
-    "vimeo",
-    "wistia",
-    "dailymotion",
-    "hls",
-    "dash"
-   ],
-   "lang": "TypeScript",
-   "country": "Anh",
-   "cats": [
-    "Giọng nói",
-    "Video"
-   ],
-   "history": {
-    "2026-12-22": 10301,
-    "2026-12-23": 10301,
-    "2026-12-24": 10303,
-    "2026-12-25": 10301,
-    "2026-12-26": 10301,
-    "2026-12-27": 10301,
-    "2026-12-28": 10301,
-    "2026-12-29": 10302,
-    "2026-12-30": 10302,
-    "2026-12-31": 10301,
-    "2027-01-01": 10301
+    "2027-01-01": 10481,
+    "2027-01-02": 10482
    },
    "trend": null
   },
@@ -7490,7 +7716,33 @@ window.TOPREPO={
     "2026-12-29": 9910,
     "2026-12-30": 9913,
     "2026-12-31": 9918,
-    "2027-01-01": 9922
+    "2027-01-01": 9922,
+    "2027-01-02": 9923
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkzMzQ0ODUzOTI=",
+   "name": "mediago-dev/mediago",
+   "desc": "Cross-platform video downloader — sniff and grab m3u8/HLS streams, Bilibili, YouTube and more. Desktop + Docker + 🦞.",
+   "topics": [
+    "m3u8",
+    "m3u8-downloader",
+    "electron",
+    "video",
+    "hls",
+    "downloader",
+    "m3u8download",
+    "bilibili",
+    "youtube"
+   ],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Video"
+   ],
+   "history": {
+    "2027-01-02": 9502
    },
    "trend": null
   },
@@ -7532,7 +7784,8 @@ window.TOPREPO={
     "2026-12-29": 137204,
     "2026-12-30": 137775,
     "2026-12-31": 138349,
-    "2027-01-01": 138816
+    "2027-01-01": 138816,
+    "2027-01-02": 139320
    },
    "trend": null
   },
@@ -7574,7 +7827,8 @@ window.TOPREPO={
     "2026-12-29": 91670,
     "2026-12-30": 91894,
     "2026-12-31": 92079,
-    "2027-01-01": 92261
+    "2027-01-01": 92261,
+    "2027-01-02": 92523
    },
    "trend": null
   },
@@ -7606,7 +7860,8 @@ window.TOPREPO={
     "2026-12-29": 65565,
     "2026-12-30": 65614,
     "2026-12-31": 65825,
-    "2027-01-01": 66058
+    "2027-01-01": 66058,
+    "2027-01-02": 66093
    },
    "trend": null
   },
@@ -7646,14 +7901,15 @@ window.TOPREPO={
     "2026-12-29": 45446,
     "2026-12-30": 46142,
     "2026-12-31": 46651,
-    "2027-01-01": 47136
+    "2027-01-01": 47136,
+    "2027-01-02": 47256
    },
    "trend": null
   },
   {
    "id": "MDEwOlJlcG9zaXRvcnkzOTM1NzE1OTk=",
-   "name": "babysor/UniversalThroat",
-   "desc": "A voice you can play — real-time 3D physical vocal tract in Rust & WASM.",
+   "name": "babysor/UniThroat",
+   "desc": "Clone a pet's voice from .7s audio. Generate real-time voice for any human and any specie by physical vocal tract. Not a AI.",
    "topics": [
     "speech",
     "text-to-speech",
@@ -7685,7 +7941,8 @@ window.TOPREPO={
     "2026-12-29": 36836,
     "2026-12-30": 36842,
     "2026-12-31": 36843,
-    "2027-01-01": 36844
+    "2027-01-01": 36844,
+    "2027-01-02": 36849
    },
    "trend": null
   },
@@ -7728,7 +7985,8 @@ window.TOPREPO={
     "2026-12-29": 34178,
     "2026-12-30": 34439,
     "2026-12-31": 34700,
-    "2027-01-01": 34912
+    "2027-01-01": 34912,
+    "2027-01-02": 35114
    },
    "trend": null
   },
@@ -7769,7 +8027,8 @@ window.TOPREPO={
     "2026-12-29": 25041,
     "2026-12-30": 25067,
     "2026-12-31": 25080,
-    "2027-01-01": 25093
+    "2027-01-01": 25093,
+    "2027-01-02": 25105
    },
    "trend": null
   },
@@ -7802,7 +8061,8 @@ window.TOPREPO={
     "2026-12-29": 20245,
     "2026-12-30": 20263,
     "2026-12-31": 20278,
-    "2027-01-01": 20291
+    "2027-01-01": 20291,
+    "2027-01-02": 20304
    },
    "trend": null
   },
@@ -7844,7 +8104,8 @@ window.TOPREPO={
     "2026-12-29": 17803,
     "2026-12-30": 17803,
     "2026-12-31": 17802,
-    "2027-01-01": 17806
+    "2027-01-01": 17806,
+    "2027-01-02": 17809
    },
    "trend": null
   },
@@ -7885,7 +8146,8 @@ window.TOPREPO={
     "2026-12-29": 16957,
     "2026-12-30": 16997,
     "2026-12-31": 17033,
-    "2027-01-01": 17065
+    "2027-01-01": 17065,
+    "2027-01-02": 17091
    },
    "trend": null
   },
@@ -7926,7 +8188,8 @@ window.TOPREPO={
     "2026-12-29": 13577,
     "2026-12-30": 13582,
     "2026-12-31": 13581,
-    "2027-01-01": 13582
+    "2027-01-01": 13582,
+    "2027-01-02": 13586
    },
    "trend": null
   },
@@ -7961,7 +8224,8 @@ window.TOPREPO={
     "2026-12-29": 13015,
     "2026-12-30": 13027,
     "2026-12-31": 13030,
-    "2027-01-01": 13051
+    "2027-01-01": 13051,
+    "2027-01-02": 13062
    },
    "trend": null
   },
@@ -8002,7 +8266,8 @@ window.TOPREPO={
     "2026-12-29": 10040,
     "2026-12-30": 10040,
     "2026-12-31": 10038,
-    "2027-01-01": 10038
+    "2027-01-01": 10038,
+    "2027-01-02": 10039
    },
    "trend": null
   },
@@ -8037,7 +8302,8 @@ window.TOPREPO={
     "2026-12-29": 8544,
     "2026-12-30": 8556,
     "2026-12-31": 8562,
-    "2027-01-01": 8566
+    "2027-01-01": 8566,
+    "2027-01-02": 8575
    },
    "trend": null
   },
@@ -8081,7 +8347,8 @@ window.TOPREPO={
     "2026-12-29": 8340,
     "2026-12-30": 8344,
     "2026-12-31": 8352,
-    "2027-01-01": 8358
+    "2027-01-01": 8358,
+    "2027-01-02": 8364
    },
    "trend": null
   },
@@ -8112,7 +8379,8 @@ window.TOPREPO={
     "2026-12-29": 7145,
     "2026-12-30": 7148,
     "2026-12-31": 7151,
-    "2027-01-01": 7155
+    "2027-01-01": 7155,
+    "2027-01-02": 7156
    },
    "trend": null
   },
@@ -8153,7 +8421,8 @@ window.TOPREPO={
     "2026-12-29": 6507,
     "2026-12-30": 6508,
     "2026-12-31": 6510,
-    "2027-01-01": 6513
+    "2027-01-01": 6513,
+    "2027-01-02": 6515
    },
    "trend": null
   },
@@ -8195,7 +8464,8 @@ window.TOPREPO={
     "2026-12-29": 6508,
     "2026-12-30": 6511,
     "2026-12-31": 6509,
-    "2027-01-01": 6510
+    "2027-01-01": 6510,
+    "2027-01-02": 6511
    },
    "trend": null
   },
@@ -8238,7 +8508,8 @@ window.TOPREPO={
     "2026-12-29": 6485,
     "2026-12-30": 6489,
     "2026-12-31": 6496,
-    "2027-01-01": 6503
+    "2027-01-01": 6503,
+    "2027-01-02": 6507
    },
    "trend": null
   },
@@ -8279,7 +8550,8 @@ window.TOPREPO={
     "2026-12-29": 6365,
     "2026-12-30": 6369,
     "2026-12-31": 6371,
-    "2027-01-01": 6377
+    "2027-01-01": 6377,
+    "2027-01-02": 6382
    },
    "trend": null
   },
@@ -8320,7 +8592,8 @@ window.TOPREPO={
     "2026-12-29": 6291,
     "2026-12-30": 6296,
     "2026-12-31": 6299,
-    "2027-01-01": 6299
+    "2027-01-01": 6299,
+    "2027-01-02": 6301
    },
    "trend": null
   },
@@ -8364,7 +8637,8 @@ window.TOPREPO={
     "2026-12-29": 6176,
     "2026-12-30": 6203,
     "2026-12-31": 6225,
-    "2027-01-01": 6248
+    "2027-01-01": 6248,
+    "2027-01-02": 6274
    },
    "trend": null
   },
@@ -8407,7 +8681,8 @@ window.TOPREPO={
     "2026-12-29": 6057,
     "2026-12-30": 6063,
     "2026-12-31": 6074,
-    "2027-01-01": 6076
+    "2027-01-01": 6076,
+    "2027-01-02": 6081
    },
    "trend": null
   },
@@ -8451,14 +8726,15 @@ window.TOPREPO={
     "2026-12-29": 5880,
     "2026-12-30": 5898,
     "2026-12-31": 5928,
-    "2027-01-01": 5940
+    "2027-01-01": 5940,
+    "2027-01-02": 5962
    },
    "trend": null
   },
   {
    "id": "R_kgDONj5t8Q",
    "name": "remsky/Kokoro-FastAPI",
-   "desc": "Dockerized OpenAI-compatible wrapper for Kokoro-82M text-to-speech w/multiplatform CPU, AMD, NVIDIA GPU PyTorch; multi-speaker, clone-tuning, caption timestamps, SSML, websockets, optional readalong web UI",
+   "desc": "Dockerized OpenAI-compatible wrapper for Kokoro-82M text-to-speech w/multiplatform CPU, AMD, NVIDIA GPU PyTorch; multi-speaker, clone-tuning, caption timestamps, SSML, websockets, optional readalong web UI & AudioSeal",
    "topics": [
     "fastapi",
     "tts",
@@ -8492,7 +8768,8 @@ window.TOPREPO={
     "2026-12-29": 5841,
     "2026-12-30": 5843,
     "2026-12-31": 5844,
-    "2027-01-01": 5846
+    "2027-01-01": 5846,
+    "2027-01-02": 5846
    },
    "trend": null
   },
@@ -8537,7 +8814,8 @@ window.TOPREPO={
     "2026-12-29": 5416,
     "2026-12-30": 5417,
     "2026-12-31": 5421,
-    "2027-01-01": 5423
+    "2027-01-01": 5423,
+    "2027-01-02": 5423
    },
    "trend": null
   },
@@ -8579,7 +8857,8 @@ window.TOPREPO={
     "2026-12-29": 5198,
     "2026-12-30": 5220,
     "2026-12-31": 5243,
-    "2027-01-01": 5261
+    "2027-01-01": 5261,
+    "2027-01-02": 5282
    },
    "trend": null
   },
@@ -8619,7 +8898,8 @@ window.TOPREPO={
     "2026-12-29": 4830,
     "2026-12-30": 4832,
     "2026-12-31": 4836,
-    "2027-01-01": 4836
+    "2027-01-01": 4836,
+    "2027-01-02": 4839
    },
    "trend": null
   },
@@ -8654,7 +8934,8 @@ window.TOPREPO={
     "2026-12-29": 4648,
     "2026-12-30": 4648,
     "2026-12-31": 4648,
-    "2027-01-01": 4648
+    "2027-01-01": 4648,
+    "2027-01-02": 4648
    },
    "trend": null
   },
@@ -8692,7 +8973,8 @@ window.TOPREPO={
     "2026-12-29": 4516,
     "2026-12-30": 4524,
     "2026-12-31": 4529,
-    "2027-01-01": 4541
+    "2027-01-01": 4541,
+    "2027-01-02": 4549
    },
    "trend": null
   },
@@ -8732,7 +9014,8 @@ window.TOPREPO={
     "2026-12-29": 4386,
     "2026-12-30": 4387,
     "2026-12-31": 4388,
-    "2027-01-01": 4388
+    "2027-01-01": 4388,
+    "2027-01-02": 4388
    },
    "trend": null
   },
@@ -8773,7 +9056,8 @@ window.TOPREPO={
     "2026-12-29": 4256,
     "2026-12-30": 4260,
     "2026-12-31": 4267,
-    "2027-01-01": 4274
+    "2027-01-01": 4274,
+    "2027-01-02": 4277
    },
    "trend": null
   },
@@ -8807,7 +9091,8 @@ window.TOPREPO={
     "2026-12-29": 4073,
     "2026-12-30": 4093,
     "2026-12-31": 4118,
-    "2027-01-01": 4142
+    "2027-01-01": 4142,
+    "2027-01-02": 4154
    },
    "trend": null
   },
@@ -8837,7 +9122,8 @@ window.TOPREPO={
     "2026-12-29": 4070,
     "2026-12-30": 4070,
     "2026-12-31": 4071,
-    "2027-01-01": 4071
+    "2027-01-01": 4071,
+    "2027-01-02": 4072
    },
    "trend": null
   },
@@ -8877,7 +9163,8 @@ window.TOPREPO={
     "2026-12-29": 3455,
     "2026-12-30": 3466,
     "2026-12-31": 3476,
-    "2027-01-01": 3493
+    "2027-01-01": 3493,
+    "2027-01-02": 3498
    },
    "trend": null
   },
@@ -8912,7 +9199,8 @@ window.TOPREPO={
     "2026-12-29": 3289,
     "2026-12-30": 3350,
     "2026-12-31": 3397,
-    "2027-01-01": 3452
+    "2027-01-01": 3452,
+    "2027-01-02": 3493
    },
    "trend": null
   },
@@ -8954,37 +9242,52 @@ window.TOPREPO={
     "2026-12-29": 3343,
     "2026-12-30": 3343,
     "2026-12-31": 3342,
-    "2027-01-01": 3341
+    "2027-01-01": 3341,
+    "2027-01-02": 3341
    },
    "trend": null
   },
   {
-   "id": "R_kgDOJOdgwQ",
-   "name": "elevenlabs/elevenlabs-python",
-   "desc": "The official Python SDK for the ElevenLabs API.",
+   "id": "R_kgDOQlwGwQ",
+   "name": "digitalsamba/agent-video-toolkit",
+   "desc": "Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents",
    "topics": [
-    "artificial-intelligence",
+    "ai-video-generator",
+    "claude-code",
+    "elevenlabs",
+    "programmatic-video",
+    "remotion",
     "text-to-speech",
-    "conversational-ai"
+    "video-editing",
+    "video-production",
+    "agent-skills",
+    "ai-video",
+    "claude",
+    "ltx-video",
+    "text-to-video",
+    "blender",
+    "codex-cli"
    ],
    "lang": "Python",
-   "country": "Chưa rõ",
+   "country": "Tây Ban Nha",
    "cats": [
     "AI",
-    "Giọng nói"
+    "Giọng nói",
+    "Video"
    ],
    "history": {
-    "2026-12-22": 3226,
-    "2026-12-23": 3227,
-    "2026-12-24": 3229,
-    "2026-12-25": 3230,
-    "2026-12-26": 3230,
-    "2026-12-27": 3230,
-    "2026-12-28": 3231,
-    "2026-12-29": 3230,
-    "2026-12-30": 3233,
-    "2026-12-31": 3233,
-    "2027-01-01": 3234
+    "2026-12-22": 3120,
+    "2026-12-23": 3126,
+    "2026-12-24": 3140,
+    "2026-12-25": 3149,
+    "2026-12-26": 3157,
+    "2026-12-27": 3174,
+    "2026-12-28": 3193,
+    "2026-12-29": 3202,
+    "2026-12-30": 3214,
+    "2026-12-31": 3223,
+    "2027-01-01": 3227,
+    "2027-01-02": 3237
    },
    "trend": null
   },
@@ -9016,7 +9319,8 @@ window.TOPREPO={
     "2026-12-29": 56553,
     "2026-12-30": 56573,
     "2026-12-31": 56600,
-    "2027-01-01": 56636
+    "2027-01-01": 56636,
+    "2027-01-02": 56663
    },
    "trend": null
   },
@@ -9050,7 +9354,8 @@ window.TOPREPO={
     "2026-12-29": 27920,
     "2026-12-30": 27940,
     "2026-12-31": 27965,
-    "2027-01-01": 27993
+    "2027-01-01": 27993,
+    "2027-01-02": 28012
    },
    "trend": null
   },
@@ -9081,7 +9386,8 @@ window.TOPREPO={
     "2026-12-29": 27254,
     "2026-12-30": 27275,
     "2026-12-31": 27297,
-    "2027-01-01": 27317
+    "2027-01-01": 27317,
+    "2027-01-02": 27344
    },
    "trend": null
   },
@@ -9123,7 +9429,43 @@ window.TOPREPO={
     "2026-12-29": 21499,
     "2026-12-30": 21509,
     "2026-12-31": 21522,
-    "2027-01-01": 21538
+    "2027-01-01": 21538,
+    "2027-01-02": 21547
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOVoDmlA",
+   "name": "dkaraush/tinyasr",
+   "desc": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+   "topics": [
+    "english",
+    "farsi",
+    "italian",
+    "khmer",
+    "model",
+    "persian",
+    "portuguese",
+    "rust",
+    "spanish",
+    "speech",
+    "speech-recognition",
+    "speech-to-text",
+    "ukrainian",
+    "uzbek",
+    "zipformer"
+   ],
+   "lang": "HTML",
+   "country": "Ukraine",
+   "cats": [
+    "Giọng nói"
+   ],
+   "history": {
+    "2026-12-29": 3272,
+    "2026-12-30": 6474,
+    "2026-12-31": 11617,
+    "2027-01-01": 14511,
+    "2027-01-02": 16139
    },
    "trend": null
   },
@@ -9164,41 +9506,8 @@ window.TOPREPO={
     "2026-12-29": 15345,
     "2026-12-30": 15346,
     "2026-12-31": 15342,
-    "2027-01-01": 15345
-   },
-   "trend": null
-  },
-  {
-   "id": "R_kgDOVoDmlA",
-   "name": "dkaraush/tinyasr",
-   "desc": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
-   "topics": [
-    "english",
-    "farsi",
-    "italian",
-    "khmer",
-    "model",
-    "persian",
-    "portuguese",
-    "rust",
-    "spanish",
-    "speech",
-    "speech-recognition",
-    "speech-to-text",
-    "ukrainian",
-    "uzbek",
-    "zipformer"
-   ],
-   "lang": "HTML",
-   "country": "Ukraine",
-   "cats": [
-    "Giọng nói"
-   ],
-   "history": {
-    "2026-12-29": 3272,
-    "2026-12-30": 6474,
-    "2026-12-31": 11617,
-    "2027-01-01": 14511
+    "2027-01-01": 15345,
+    "2027-01-02": 15344
    },
    "trend": null
   },
@@ -9241,7 +9550,8 @@ window.TOPREPO={
     "2026-12-29": 13956,
     "2026-12-30": 13960,
     "2026-12-31": 13968,
-    "2027-01-01": 13971
+    "2027-01-01": 13971,
+    "2027-01-02": 13978
    },
    "trend": null
   },
@@ -9283,7 +9593,8 @@ window.TOPREPO={
     "2026-12-29": 12326,
     "2026-12-30": 12446,
     "2026-12-31": 12618,
-    "2027-01-01": 12737
+    "2027-01-01": 12737,
+    "2027-01-02": 12853
    },
    "trend": null
   },
@@ -9324,7 +9635,8 @@ window.TOPREPO={
     "2026-12-29": 12010,
     "2026-12-30": 12010,
     "2026-12-31": 12011,
-    "2027-01-01": 12010
+    "2027-01-01": 12010,
+    "2027-01-02": 12010
    },
    "trend": null
   },
@@ -9362,7 +9674,8 @@ window.TOPREPO={
     "2026-12-29": 11503,
     "2026-12-30": 11504,
     "2026-12-31": 11509,
-    "2027-01-01": 11511
+    "2027-01-01": 11511,
+    "2027-01-02": 11515
    },
    "trend": null
   },
@@ -9404,7 +9717,8 @@ window.TOPREPO={
     "2026-12-29": 10016,
     "2026-12-30": 10026,
     "2026-12-31": 10037,
-    "2027-01-01": 10048
+    "2027-01-01": 10048,
+    "2027-01-02": 10055
    },
    "trend": null
   },
@@ -9434,7 +9748,8 @@ window.TOPREPO={
     "2026-12-29": 9015,
     "2026-12-30": 9015,
     "2026-12-31": 9015,
-    "2027-01-01": 9015
+    "2027-01-01": 9015,
+    "2027-01-02": 9015
    },
    "trend": null
   },
@@ -9464,7 +9779,8 @@ window.TOPREPO={
     "2026-12-29": 6812,
     "2026-12-30": 6812,
     "2026-12-31": 6812,
-    "2027-01-01": 6812
+    "2027-01-01": 6812,
+    "2027-01-02": 6812
    },
    "trend": null
   },
@@ -9508,7 +9824,8 @@ window.TOPREPO={
     "2026-12-29": 6742,
     "2026-12-30": 6748,
     "2026-12-31": 6749,
-    "2027-01-01": 6753
+    "2027-01-01": 6753,
+    "2027-01-02": 6760
    },
    "trend": null
   },
@@ -9551,7 +9868,8 @@ window.TOPREPO={
     "2026-12-29": 5926,
     "2026-12-30": 6157,
     "2026-12-31": 6364,
-    "2027-01-01": 6546
+    "2027-01-01": 6546,
+    "2027-01-02": 6717
    },
    "trend": null
   },
@@ -9590,7 +9908,8 @@ window.TOPREPO={
     "2026-12-29": 6323,
     "2026-12-30": 6326,
     "2026-12-31": 6325,
-    "2027-01-01": 6324
+    "2027-01-01": 6324,
+    "2027-01-02": 6324
    },
    "trend": null
   },
@@ -9625,7 +9944,8 @@ window.TOPREPO={
     "2026-12-29": 5266,
     "2026-12-30": 5266,
     "2026-12-31": 5266,
-    "2027-01-01": 5268
+    "2027-01-01": 5268,
+    "2027-01-02": 5268
    },
    "trend": null
   },
@@ -9664,7 +9984,8 @@ window.TOPREPO={
     "2026-12-29": 5039,
     "2026-12-30": 5040,
     "2026-12-31": 5041,
-    "2027-01-01": 5041
+    "2027-01-01": 5041,
+    "2027-01-02": 5040
    },
    "trend": null
   },
@@ -9703,7 +10024,8 @@ window.TOPREPO={
     "2026-12-29": 4963,
     "2026-12-30": 4975,
     "2026-12-31": 4998,
-    "2027-01-01": 5016
+    "2027-01-01": 5016,
+    "2027-01-02": 5035
    },
    "trend": null
   },
@@ -9725,7 +10047,8 @@ window.TOPREPO={
    "history": {
     "2026-12-30": 4866,
     "2026-12-31": 4868,
-    "2027-01-01": 4869
+    "2027-01-01": 4869,
+    "2027-01-02": 4868
    },
    "trend": null
   },
@@ -9754,7 +10077,8 @@ window.TOPREPO={
     "2026-12-29": 4358,
     "2026-12-30": 4358,
     "2026-12-31": 4358,
-    "2027-01-01": 4358
+    "2027-01-01": 4358,
+    "2027-01-02": 4358
    },
    "trend": null
   },
@@ -9787,7 +10111,8 @@ window.TOPREPO={
     "2026-12-29": 3378,
     "2026-12-30": 3378,
     "2026-12-31": 3379,
-    "2027-01-01": 3379
+    "2027-01-01": 3379,
+    "2027-01-02": 3378
    },
    "trend": null
   },
@@ -9819,7 +10144,8 @@ window.TOPREPO={
    ],
    "history": {
     "2026-12-31": 3291,
-    "2027-01-01": 3291
+    "2027-01-01": 3291,
+    "2027-01-02": 3291
    },
    "trend": null
   },
@@ -9858,7 +10184,8 @@ window.TOPREPO={
     "2026-12-29": 3153,
     "2026-12-30": 3153,
     "2026-12-31": 3152,
-    "2027-01-01": 3152
+    "2027-01-01": 3152,
+    "2027-01-02": 3152
    },
    "trend": null
   },
@@ -9900,7 +10227,8 @@ window.TOPREPO={
     "2026-12-29": 3128,
     "2026-12-30": 3130,
     "2026-12-31": 3130,
-    "2027-01-01": 3130
+    "2027-01-01": 3130,
+    "2027-01-02": 3129
    },
    "trend": null
   },
@@ -9941,7 +10269,8 @@ window.TOPREPO={
     "2026-12-29": 2872,
     "2026-12-30": 2872,
     "2026-12-31": 2872,
-    "2027-01-01": 2872
+    "2027-01-01": 2872,
+    "2027-01-02": 2872
    },
    "trend": null
   },
@@ -9982,7 +10311,8 @@ window.TOPREPO={
     "2026-12-29": 2504,
     "2026-12-30": 2530,
     "2026-12-31": 2540,
-    "2027-01-01": 2553
+    "2027-01-01": 2553,
+    "2027-01-02": 2565
    },
    "trend": null
   },
@@ -10015,7 +10345,8 @@ window.TOPREPO={
     "2026-12-29": 2380,
     "2026-12-30": 2386,
     "2026-12-31": 2388,
-    "2027-01-01": 2389
+    "2027-01-01": 2389,
+    "2027-01-02": 2390
    },
    "trend": null
   },
@@ -10056,7 +10387,8 @@ window.TOPREPO={
     "2026-12-29": 1941,
     "2026-12-30": 1948,
     "2026-12-31": 1950,
-    "2027-01-01": 1956
+    "2027-01-01": 1956,
+    "2027-01-02": 1959
    },
    "trend": null
   },
@@ -10089,7 +10421,8 @@ window.TOPREPO={
     "2026-12-29": 1923,
     "2026-12-30": 1923,
     "2026-12-31": 1923,
-    "2027-01-01": 1923
+    "2027-01-01": 1923,
+    "2027-01-02": 1924
    },
    "trend": null
   },
@@ -10125,7 +10458,8 @@ window.TOPREPO={
     "2026-12-29": 1810,
     "2026-12-30": 1810,
     "2026-12-31": 1810,
-    "2027-01-01": 1810
+    "2027-01-01": 1810,
+    "2027-01-02": 1810
    },
    "trend": null
   },
@@ -10167,7 +10501,8 @@ window.TOPREPO={
     "2026-12-29": 1759,
     "2026-12-30": 1762,
     "2026-12-31": 1766,
-    "2027-01-01": 1767
+    "2027-01-01": 1767,
+    "2027-01-02": 1770
    },
    "trend": null
   },
@@ -10208,7 +10543,8 @@ window.TOPREPO={
     "2026-12-29": 1747,
     "2026-12-30": 1748,
     "2026-12-31": 1750,
-    "2027-01-01": 1752
+    "2027-01-01": 1752,
+    "2027-01-02": 1751
    },
    "trend": null
   },
@@ -10237,7 +10573,8 @@ window.TOPREPO={
     "2026-12-29": 46145,
     "2026-12-30": 46157,
     "2026-12-31": 46163,
-    "2027-01-01": 46167
+    "2027-01-01": 46167,
+    "2027-01-02": 46169
    },
    "trend": null
   },
@@ -10278,7 +10615,8 @@ window.TOPREPO={
     "2026-12-29": 16492,
     "2026-12-30": 16502,
     "2026-12-31": 16522,
-    "2027-01-01": 16541
+    "2027-01-01": 16541,
+    "2027-01-02": 16563
    },
    "trend": null
   },
@@ -10318,7 +10656,8 @@ window.TOPREPO={
     "2026-12-29": 16028,
     "2026-12-30": 16048,
     "2026-12-31": 16061,
-    "2027-01-01": 16072
+    "2027-01-01": 16072,
+    "2027-01-02": 16090
    },
    "trend": null
   },
@@ -10347,7 +10686,8 @@ window.TOPREPO={
     "2026-12-29": 16022,
     "2026-12-30": 16022,
     "2026-12-31": 16025,
-    "2027-01-01": 16026
+    "2027-01-01": 16026,
+    "2027-01-02": 16027
    },
    "trend": null
   },
@@ -10380,7 +10720,8 @@ window.TOPREPO={
     "2026-12-29": 14948,
     "2026-12-30": 14950,
     "2026-12-31": 14951,
-    "2027-01-01": 14956
+    "2027-01-01": 14956,
+    "2027-01-02": 14979
    },
    "trend": null
   },
@@ -10409,7 +10750,8 @@ window.TOPREPO={
     "2026-12-29": 12714,
     "2026-12-30": 12714,
     "2026-12-31": 12713,
-    "2027-01-01": 12714
+    "2027-01-01": 12714,
+    "2027-01-02": 12713
    },
    "trend": null
   },
@@ -10440,7 +10782,8 @@ window.TOPREPO={
     "2026-12-29": 12531,
     "2026-12-30": 12532,
     "2026-12-31": 12533,
-    "2027-01-01": 12534
+    "2027-01-01": 12534,
+    "2027-01-02": 12534
    },
    "trend": null
   },
@@ -10475,7 +10818,8 @@ window.TOPREPO={
     "2026-12-29": 11280,
     "2026-12-30": 11301,
     "2026-12-31": 11316,
-    "2027-01-01": 11319
+    "2027-01-01": 11319,
+    "2027-01-02": 11322
    },
    "trend": null
   },
@@ -10506,7 +10850,8 @@ window.TOPREPO={
     "2026-12-29": 7425,
     "2026-12-30": 7426,
     "2026-12-31": 7426,
-    "2027-01-01": 7426
+    "2027-01-01": 7426,
+    "2027-01-02": 7427
    },
    "trend": null
   },
@@ -10543,7 +10888,8 @@ window.TOPREPO={
     "2026-12-29": 6848,
     "2026-12-30": 6853,
     "2026-12-31": 6877,
-    "2027-01-01": 6887
+    "2027-01-01": 6887,
+    "2027-01-02": 6893
    },
    "trend": null
   },
@@ -10584,7 +10930,8 @@ window.TOPREPO={
     "2026-12-29": 4890,
     "2026-12-30": 4889,
     "2026-12-31": 4889,
-    "2027-01-01": 4889
+    "2027-01-01": 4889,
+    "2027-01-02": 4889
    },
    "trend": null
   },
@@ -10616,7 +10963,8 @@ window.TOPREPO={
     "2026-12-29": 4541,
     "2026-12-30": 4541,
     "2026-12-31": 4541,
-    "2027-01-01": 4541
+    "2027-01-01": 4541,
+    "2027-01-02": 4541
    },
    "trend": null
   },
@@ -10653,7 +11001,8 @@ window.TOPREPO={
     "2026-12-29": 4520,
     "2026-12-30": 4520,
     "2026-12-31": 4520,
-    "2027-01-01": 4520
+    "2027-01-01": 4520,
+    "2027-01-02": 4520
    },
    "trend": null
   },
@@ -10686,7 +11035,8 @@ window.TOPREPO={
     "2026-12-29": 4369,
     "2026-12-30": 4370,
     "2026-12-31": 4372,
-    "2027-01-01": 4372
+    "2027-01-01": 4372,
+    "2027-01-02": 4372
    },
    "trend": null
   },
@@ -10718,7 +11068,8 @@ window.TOPREPO={
     "2026-12-29": 4355,
     "2026-12-30": 4356,
     "2026-12-31": 4359,
-    "2027-01-01": 4358
+    "2027-01-01": 4358,
+    "2027-01-02": 4359
    },
    "trend": null
   },
@@ -10759,7 +11110,8 @@ window.TOPREPO={
     "2026-12-29": 4158,
     "2026-12-30": 4160,
     "2026-12-31": 4163,
-    "2027-01-01": 4163
+    "2027-01-01": 4163,
+    "2027-01-02": 4165
    },
    "trend": null
   },
@@ -10793,7 +11145,8 @@ window.TOPREPO={
     "2026-12-29": 4119,
     "2026-12-30": 4120,
     "2026-12-31": 4120,
-    "2027-01-01": 4123
+    "2027-01-01": 4123,
+    "2027-01-02": 4126
    },
    "trend": null
   },
@@ -10835,7 +11188,8 @@ window.TOPREPO={
     "2026-12-29": 4108,
     "2026-12-30": 4110,
     "2026-12-31": 4111,
-    "2027-01-01": 4112
+    "2027-01-01": 4112,
+    "2027-01-02": 4112
    },
    "trend": null
   },
@@ -10869,7 +11223,8 @@ window.TOPREPO={
     "2026-12-29": 3620,
     "2026-12-30": 3620,
     "2026-12-31": 3620,
-    "2027-01-01": 3619
+    "2027-01-01": 3619,
+    "2027-01-02": 3619
    },
    "trend": null
   },
@@ -10911,7 +11266,8 @@ window.TOPREPO={
     "2026-12-29": 3397,
     "2026-12-30": 3397,
     "2026-12-31": 3397,
-    "2027-01-01": 3397
+    "2027-01-01": 3397,
+    "2027-01-02": 3397
    },
    "trend": null
   },
@@ -10942,7 +11298,8 @@ window.TOPREPO={
     "2026-12-29": 3280,
     "2026-12-30": 3280,
     "2026-12-31": 3283,
-    "2027-01-01": 3286
+    "2027-01-01": 3286,
+    "2027-01-02": 3286
    },
    "trend": null
   },
@@ -10983,7 +11340,8 @@ window.TOPREPO={
     "2026-12-29": 3194,
     "2026-12-30": 3210,
     "2026-12-31": 3225,
-    "2027-01-01": 3239
+    "2027-01-01": 3239,
+    "2027-01-02": 3252
    },
    "trend": null
   },
@@ -11024,7 +11382,8 @@ window.TOPREPO={
     "2026-12-29": 3146,
     "2026-12-30": 3150,
     "2026-12-31": 3157,
-    "2027-01-01": 3158
+    "2027-01-01": 3158,
+    "2027-01-02": 3159
    },
    "trend": null
   },
@@ -11055,7 +11414,8 @@ window.TOPREPO={
     "2026-12-29": 3089,
     "2026-12-30": 3092,
     "2026-12-31": 3099,
-    "2027-01-01": 3105
+    "2027-01-01": 3105,
+    "2027-01-02": 3108
    },
    "trend": null
   },
@@ -11091,37 +11451,8 @@ window.TOPREPO={
     "2026-12-29": 3061,
     "2026-12-30": 3062,
     "2026-12-31": 3062,
-    "2027-01-01": 3062
-   },
-   "trend": null
-  },
-  {
-   "id": "MDEwOlJlcG9zaXRvcnkxMTkwODI5NDg=",
-   "name": "fleaflet/flutter_map",
-   "desc": "Flutter's №1 non-commercially aimed map client: it's easy-to-use, versatile, vendor-free, fully cross-platform, and 100% pure-Flutter",
-   "topics": [
-    "flutter",
-    "library",
-    "maps",
-    "flutter-map"
-   ],
-   "lang": "Dart",
-   "country": "Chưa rõ",
-   "cats": [
-    "Map"
-   ],
-   "history": {
-    "2026-12-22": 3030,
-    "2026-12-23": 3030,
-    "2026-12-24": 3029,
-    "2026-12-25": 3029,
-    "2026-12-26": 3029,
-    "2026-12-27": 3029,
-    "2026-12-28": 3029,
-    "2026-12-29": 3028,
-    "2026-12-30": 3028,
-    "2026-12-31": 3028,
-    "2027-01-01": 3028
+    "2027-01-01": 3062,
+    "2027-01-02": 3062
    },
    "trend": null
   },
@@ -11155,7 +11486,39 @@ window.TOPREPO={
     "2026-12-29": 3028,
     "2026-12-30": 3028,
     "2026-12-31": 3028,
-    "2027-01-01": 3028
+    "2027-01-01": 3028,
+    "2027-01-02": 3029
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnkxMTkwODI5NDg=",
+   "name": "fleaflet/flutter_map",
+   "desc": "Flutter's №1 non-commercially aimed map client: it's easy-to-use, versatile, vendor-free, fully cross-platform, and 100% pure-Flutter",
+   "topics": [
+    "flutter",
+    "library",
+    "maps",
+    "flutter-map"
+   ],
+   "lang": "Dart",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 3030,
+    "2026-12-23": 3030,
+    "2026-12-24": 3029,
+    "2026-12-25": 3029,
+    "2026-12-26": 3029,
+    "2026-12-27": 3029,
+    "2026-12-28": 3029,
+    "2026-12-29": 3028,
+    "2026-12-30": 3028,
+    "2026-12-31": 3028,
+    "2027-01-01": 3028,
+    "2027-01-02": 3028
    },
    "trend": null
   },
@@ -11190,7 +11553,8 @@ window.TOPREPO={
     "2026-12-29": 2882,
     "2026-12-30": 2882,
     "2026-12-31": 2882,
-    "2027-01-01": 2882
+    "2027-01-01": 2882,
+    "2027-01-02": 2881
    },
    "trend": null
   },
@@ -11229,7 +11593,29 @@ window.TOPREPO={
     "2026-12-29": 2687,
     "2026-12-30": 2687,
     "2026-12-31": 2686,
-    "2027-01-01": 2690
+    "2027-01-01": 2690,
+    "2027-01-02": 2691
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk0Nzg2MDYyMA==",
+   "name": "mapbox/supercluster",
+   "desc": "A very fast geospatial point clustering library for browsers and Node.",
+   "topics": [
+    "clustering",
+    "algorithm",
+    "computational-geometry",
+    "javascript",
+    "maps"
+   ],
+   "lang": "JavaScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2027-01-02": 2415
    },
    "trend": null
   },
@@ -11258,7 +11644,8 @@ window.TOPREPO={
     "2026-12-29": 2376,
     "2026-12-30": 2379,
     "2026-12-31": 2382,
-    "2027-01-01": 2385
+    "2027-01-01": 2385,
+    "2027-01-02": 2387
    },
    "trend": null
   },
@@ -11289,7 +11676,8 @@ window.TOPREPO={
     "2026-12-29": 2305,
     "2026-12-30": 2306,
     "2026-12-31": 2306,
-    "2027-01-01": 2307
+    "2027-01-01": 2307,
+    "2027-01-02": 2308
    },
    "trend": null
   },
@@ -11330,7 +11718,8 @@ window.TOPREPO={
     "2026-12-29": 2191,
     "2026-12-30": 2191,
     "2026-12-31": 2191,
-    "2027-01-01": 2192
+    "2027-01-01": 2192,
+    "2027-01-02": 2192
    },
    "trend": null
   },
@@ -11361,7 +11750,8 @@ window.TOPREPO={
     "2026-12-29": 1894,
     "2026-12-30": 1895,
     "2026-12-31": 1895,
-    "2027-01-01": 1896
+    "2027-01-01": 1896,
+    "2027-01-02": 1896
    },
    "trend": null
   },
@@ -11397,7 +11787,8 @@ window.TOPREPO={
     "2026-12-29": 1853,
     "2026-12-30": 1855,
     "2026-12-31": 1856,
-    "2027-01-01": 1856
+    "2027-01-01": 1856,
+    "2027-01-02": 1857
    },
    "trend": null
   },
@@ -11428,7 +11819,8 @@ window.TOPREPO={
     "2026-12-29": 1665,
     "2026-12-30": 1665,
     "2026-12-31": 1665,
-    "2027-01-01": 1665
+    "2027-01-01": 1665,
+    "2027-01-02": 1666
    },
    "trend": null
   },
@@ -11457,7 +11849,8 @@ window.TOPREPO={
    ],
    "history": {
     "2026-12-31": 1621,
-    "2027-01-01": 1636
+    "2027-01-01": 1636,
+    "2027-01-02": 1660
    },
    "trend": null
   },
@@ -11490,7 +11883,8 @@ window.TOPREPO={
     "2026-12-29": 1631,
     "2026-12-30": 1631,
     "2026-12-31": 1631,
-    "2027-01-01": 1633
+    "2027-01-01": 1633,
+    "2027-01-02": 1633
    },
    "trend": null
   },
@@ -11520,7 +11914,8 @@ window.TOPREPO={
     "2026-12-29": 1485,
     "2026-12-30": 1485,
     "2026-12-31": 1485,
-    "2027-01-01": 1485
+    "2027-01-01": 1485,
+    "2027-01-02": 1485
    },
    "trend": null
   },
@@ -11553,39 +11948,8 @@ window.TOPREPO={
     "2026-12-29": 1363,
     "2026-12-30": 1363,
     "2026-12-31": 1363,
-    "2027-01-01": 1363
-   },
-   "trend": null
-  },
-  {
-   "id": "R_kgDOGyP-Uw",
-   "name": "googlemaps/android-maps-compose",
-   "desc": "Jetpack Compose composables for the Maps SDK for Android",
-   "topics": [
-    "android",
-    "kotlin",
-    "jetpack-compose",
-    "google-maps",
-    "maps",
-    "language-extension"
-   ],
-   "lang": "Kotlin",
-   "country": "Chưa rõ",
-   "cats": [
-    "Map"
-   ],
-   "history": {
-    "2026-12-22": 1319,
-    "2026-12-23": 1319,
-    "2026-12-24": 1319,
-    "2026-12-25": 1319,
-    "2026-12-26": 1318,
-    "2026-12-27": 1318,
-    "2026-12-28": 1318,
-    "2026-12-29": 1318,
-    "2026-12-30": 1318,
-    "2026-12-31": 1318,
-    "2027-01-01": 1318
+    "2027-01-01": 1363,
+    "2027-01-02": 1363
    },
    "trend": null
   },
@@ -11624,7 +11988,8 @@ window.TOPREPO={
     "2026-12-29": 70410,
     "2026-12-30": 70500,
     "2026-12-31": 70780,
-    "2027-01-01": 70911
+    "2027-01-01": 70911,
+    "2027-01-02": 71057
    },
    "trend": null
   },
@@ -11660,7 +12025,8 @@ window.TOPREPO={
     "2026-12-29": 16149,
     "2026-12-30": 16156,
     "2026-12-31": 16164,
-    "2027-01-01": 16168
+    "2027-01-01": 16168,
+    "2027-01-02": 16173
    },
    "trend": null
   },
@@ -11701,7 +12067,8 @@ window.TOPREPO={
     "2026-12-29": 12020,
     "2026-12-30": 12024,
     "2026-12-31": 12031,
-    "2027-01-01": 12042
+    "2027-01-01": 12042,
+    "2027-01-02": 12044
    },
    "trend": null
   },
@@ -11738,7 +12105,8 @@ window.TOPREPO={
     "2026-12-29": 11289,
     "2026-12-30": 11324,
     "2026-12-31": 11405,
-    "2027-01-01": 11470
+    "2027-01-01": 11470,
+    "2027-01-02": 11497
    },
    "trend": null
   },
@@ -11774,7 +12142,8 @@ window.TOPREPO={
     "2026-12-29": 10598,
     "2026-12-30": 10600,
     "2026-12-31": 10600,
-    "2027-01-01": 10601
+    "2027-01-01": 10601,
+    "2027-01-02": 10621
    },
    "trend": null
   },
@@ -11812,7 +12181,8 @@ window.TOPREPO={
     "2026-12-29": 9472,
     "2026-12-30": 9481,
     "2026-12-31": 9491,
-    "2027-01-01": 9497
+    "2027-01-01": 9497,
+    "2027-01-02": 9501
    },
    "trend": null
   },
@@ -11848,7 +12218,8 @@ window.TOPREPO={
     "2026-12-29": 6257,
     "2026-12-30": 6257,
     "2026-12-31": 6258,
-    "2027-01-01": 6256
+    "2027-01-01": 6256,
+    "2027-01-02": 6255
    },
    "trend": null
   },
@@ -11891,7 +12262,8 @@ window.TOPREPO={
     "2026-12-29": 5957,
     "2026-12-30": 5959,
     "2026-12-31": 5961,
-    "2027-01-01": 5961
+    "2027-01-01": 5961,
+    "2027-01-02": 5964
    },
    "trend": null
   },
@@ -11937,7 +12309,8 @@ window.TOPREPO={
     "2026-12-29": 5429,
     "2026-12-30": 5430,
     "2026-12-31": 5433,
-    "2027-01-01": 5435
+    "2027-01-01": 5435,
+    "2027-01-02": 5441
    },
    "trend": null
   },
@@ -11969,7 +12342,8 @@ window.TOPREPO={
     "2026-12-29": 4231,
     "2026-12-30": 4233,
     "2026-12-31": 4233,
-    "2027-01-01": 4233
+    "2027-01-01": 4233,
+    "2027-01-02": 4233
    },
    "trend": null
   },
@@ -12012,7 +12386,8 @@ window.TOPREPO={
     "2026-12-29": 4104,
     "2026-12-30": 4104,
     "2026-12-31": 4105,
-    "2027-01-01": 4105
+    "2027-01-01": 4105,
+    "2027-01-02": 4106
    },
    "trend": null
   },
@@ -12049,7 +12424,8 @@ window.TOPREPO={
     "2026-12-29": 4042,
     "2026-12-30": 4046,
     "2026-12-31": 4049,
-    "2027-01-01": 4050
+    "2027-01-01": 4050,
+    "2027-01-02": 4052
    },
    "trend": null
   },
@@ -12085,7 +12461,8 @@ window.TOPREPO={
     "2026-12-29": 3979,
     "2026-12-30": 3979,
     "2026-12-31": 3979,
-    "2027-01-01": 3979
+    "2027-01-01": 3979,
+    "2027-01-02": 3979
    },
    "trend": null
   },
@@ -12118,7 +12495,8 @@ window.TOPREPO={
     "2026-12-29": 3765,
     "2026-12-30": 3802,
     "2026-12-31": 3831,
-    "2027-01-01": 3844
+    "2027-01-01": 3844,
+    "2027-01-02": 3882
    },
    "trend": null
   },
@@ -12160,7 +12538,8 @@ window.TOPREPO={
     "2026-12-29": 3825,
     "2026-12-30": 3825,
     "2026-12-31": 3826,
-    "2027-01-01": 3826
+    "2027-01-01": 3826,
+    "2027-01-02": 3826
    },
    "trend": null
   },
@@ -12199,7 +12578,8 @@ window.TOPREPO={
     "2026-12-29": 2673,
     "2026-12-30": 2673,
     "2026-12-31": 2673,
-    "2027-01-01": 2674
+    "2027-01-01": 2674,
+    "2027-01-02": 2675
    },
    "trend": null
   },
@@ -12232,7 +12612,8 @@ window.TOPREPO={
     "2026-12-29": 2611,
     "2026-12-30": 2611,
     "2026-12-31": 2611,
-    "2027-01-01": 2612
+    "2027-01-01": 2612,
+    "2027-01-02": 2612
    },
    "trend": null
   },
@@ -12274,7 +12655,8 @@ window.TOPREPO={
     "2026-12-29": 2602,
     "2026-12-30": 2603,
     "2026-12-31": 2603,
-    "2027-01-01": 2605
+    "2027-01-01": 2605,
+    "2027-01-02": 2607
    },
    "trend": null
   },
@@ -12317,7 +12699,8 @@ window.TOPREPO={
     "2026-12-29": 2440,
     "2026-12-30": 2440,
     "2026-12-31": 2440,
-    "2027-01-01": 2440
+    "2027-01-01": 2440,
+    "2027-01-02": 2441
    },
    "trend": null
   },
@@ -12333,7 +12716,7 @@ window.TOPREPO={
     "c",
     "gis"
    ],
-   "lang": "C",
+   "lang": "PLpgSQL",
    "country": "Chưa rõ",
    "cats": [
     "GIS",
@@ -12350,7 +12733,8 @@ window.TOPREPO={
     "2026-12-29": 2295,
     "2026-12-30": 2294,
     "2026-12-31": 2295,
-    "2027-01-01": 2294
+    "2027-01-01": 2294,
+    "2027-01-02": 2293
    },
    "trend": null
   },
@@ -12390,7 +12774,8 @@ window.TOPREPO={
     "2026-12-29": 2255,
     "2026-12-30": 2255,
     "2026-12-31": 2255,
-    "2027-01-01": 2254
+    "2027-01-01": 2254,
+    "2027-01-02": 2254
    },
    "trend": null
   },
@@ -12426,7 +12811,8 @@ window.TOPREPO={
     "2026-12-29": 2254,
     "2026-12-30": 2255,
     "2026-12-31": 2253,
-    "2027-01-01": 2253
+    "2027-01-01": 2253,
+    "2027-01-02": 2253
    },
    "trend": null
   },
@@ -12458,7 +12844,8 @@ window.TOPREPO={
     "2026-12-29": 2250,
     "2026-12-30": 2250,
     "2026-12-31": 2250,
-    "2027-01-01": 2250
+    "2027-01-01": 2250,
+    "2027-01-02": 2250
    },
    "trend": null
   },
@@ -12501,7 +12888,8 @@ window.TOPREPO={
     "2026-12-29": 2118,
     "2026-12-30": 2118,
     "2026-12-31": 2118,
-    "2027-01-01": 2118
+    "2027-01-01": 2118,
+    "2027-01-02": 2119
    },
    "trend": null
   },
@@ -12533,7 +12921,8 @@ window.TOPREPO={
     "2026-12-29": 1982,
     "2026-12-30": 1983,
     "2026-12-31": 1983,
-    "2027-01-01": 1984
+    "2027-01-01": 1984,
+    "2027-01-02": 1984
    },
    "trend": null
   },
@@ -12571,7 +12960,8 @@ window.TOPREPO={
     "2026-12-29": 1938,
     "2026-12-30": 1938,
     "2026-12-31": 1938,
-    "2027-01-01": 1938
+    "2027-01-01": 1938,
+    "2027-01-02": 1938
    },
    "trend": null
   },
@@ -12602,7 +12992,8 @@ window.TOPREPO={
     "2026-12-29": 1749,
     "2026-12-30": 1749,
     "2026-12-31": 1749,
-    "2027-01-01": 1749
+    "2027-01-01": 1749,
+    "2027-01-02": 1749
    },
    "trend": null
   },
@@ -12645,7 +13036,8 @@ window.TOPREPO={
     "2026-12-29": 1594,
     "2026-12-30": 1594,
     "2026-12-31": 1594,
-    "2027-01-01": 1594
+    "2027-01-01": 1594,
+    "2027-01-02": 1594
    },
    "trend": null
   },
@@ -12680,7 +13072,8 @@ window.TOPREPO={
     "2026-12-29": 1512,
     "2026-12-30": 1512,
     "2026-12-31": 1512,
-    "2027-01-01": 1512
+    "2027-01-01": 1512,
+    "2027-01-02": 1512
    },
    "trend": null
   },
@@ -12716,7 +13109,8 @@ window.TOPREPO={
     "2026-12-29": 1442,
     "2026-12-30": 1443,
     "2026-12-31": 1444,
-    "2027-01-01": 1444
+    "2027-01-01": 1444,
+    "2027-01-02": 1444
    },
    "trend": null
   },
@@ -12750,7 +13144,8 @@ window.TOPREPO={
     "2026-12-29": 1409,
     "2026-12-30": 1409,
     "2026-12-31": 1411,
-    "2027-01-01": 1411
+    "2027-01-01": 1411,
+    "2027-01-02": 1412
    },
    "trend": null
   },
@@ -12789,7 +13184,8 @@ window.TOPREPO={
     "2026-12-29": 1282,
     "2026-12-30": 1282,
     "2026-12-31": 1282,
-    "2027-01-01": 1281
+    "2027-01-01": 1281,
+    "2027-01-02": 1281
    },
    "trend": null
   },
@@ -12828,7 +13224,8 @@ window.TOPREPO={
     "2026-12-29": 1272,
     "2026-12-30": 1272,
     "2026-12-31": 1272,
-    "2027-01-01": 1272
+    "2027-01-01": 1272,
+    "2027-01-02": 1272
    },
    "trend": null
   },
@@ -12868,7 +13265,8 @@ window.TOPREPO={
     "2026-12-29": 1265,
     "2026-12-30": 1265,
     "2026-12-31": 1265,
-    "2027-01-01": 1266
+    "2027-01-01": 1266,
+    "2027-01-02": 1268
    },
    "trend": null
   },
@@ -12910,7 +13308,8 @@ window.TOPREPO={
     "2026-12-29": 3570,
     "2026-12-30": 3573,
     "2026-12-31": 3576,
-    "2027-01-01": 3579
+    "2027-01-01": 3579,
+    "2027-01-02": 3580
    },
    "trend": null
   },
@@ -12942,7 +13341,8 @@ window.TOPREPO={
     "2026-12-29": 364,
     "2026-12-30": 372,
     "2026-12-31": 376,
-    "2027-01-01": 386
+    "2027-01-01": 386,
+    "2027-01-02": 388
    },
    "trend": null
   },
@@ -12978,7 +13378,8 @@ window.TOPREPO={
     "2026-12-29": 203,
     "2026-12-30": 203,
     "2026-12-31": 203,
-    "2027-01-01": 203
+    "2027-01-01": 203,
+    "2027-01-02": 203
    },
    "trend": null
   },
@@ -13013,7 +13414,8 @@ window.TOPREPO={
     "2026-12-29": 138,
     "2026-12-30": 138,
     "2026-12-31": 139,
-    "2027-01-01": 139
+    "2027-01-01": 139,
+    "2027-01-02": 139
    },
    "trend": null
   },
@@ -13049,7 +13451,8 @@ window.TOPREPO={
     "2026-12-29": 108,
     "2026-12-30": 108,
     "2026-12-31": 108,
-    "2027-01-01": 108
+    "2027-01-01": 108,
+    "2027-01-02": 108
    },
    "trend": null
   },
@@ -13095,7 +13498,8 @@ window.TOPREPO={
     "2026-12-29": 94,
     "2026-12-30": 94,
     "2026-12-31": 96,
-    "2027-01-01": 97
+    "2027-01-01": 97,
+    "2027-01-02": 99
    },
    "trend": null
   },
@@ -13136,7 +13540,8 @@ window.TOPREPO={
     "2026-12-29": 76,
     "2026-12-30": 76,
     "2026-12-31": 76,
-    "2027-01-01": 77
+    "2027-01-01": 77,
+    "2027-01-02": 77
    },
    "trend": null
   },
@@ -13166,7 +13571,8 @@ window.TOPREPO={
     "2026-12-29": 75,
     "2026-12-30": 75,
     "2026-12-31": 75,
-    "2027-01-01": 75
+    "2027-01-01": 75,
+    "2027-01-02": 75
    },
    "trend": null
   },
@@ -13206,7 +13612,8 @@ window.TOPREPO={
     "2026-12-29": 73,
     "2026-12-30": 73,
     "2026-12-31": 73,
-    "2027-01-01": 73
+    "2027-01-01": 73,
+    "2027-01-02": 74
    },
    "trend": null
   },
@@ -13245,7 +13652,8 @@ window.TOPREPO={
     "2026-12-29": 70,
     "2026-12-30": 70,
     "2026-12-31": 70,
-    "2027-01-01": 70
+    "2027-01-01": 70,
+    "2027-01-02": 70
    },
    "trend": null
   },
@@ -13274,7 +13682,8 @@ window.TOPREPO={
     "2026-12-29": 67,
     "2026-12-30": 67,
     "2026-12-31": 67,
-    "2027-01-01": 67
+    "2027-01-01": 67,
+    "2027-01-02": 67
    },
    "trend": null
   },
@@ -13318,7 +13727,8 @@ window.TOPREPO={
     "2026-12-29": 52,
     "2026-12-30": 52,
     "2026-12-31": 52,
-    "2027-01-01": 52
+    "2027-01-01": 52,
+    "2027-01-02": 52
    },
    "trend": null
   },
@@ -13356,7 +13766,8 @@ window.TOPREPO={
     "2026-12-29": 979,
     "2026-12-30": 979,
     "2026-12-31": 980,
-    "2027-01-01": 980
+    "2027-01-01": 980,
+    "2027-01-02": 980
    },
    "trend": null
   },
@@ -13394,7 +13805,8 @@ window.TOPREPO={
     "2026-12-29": 832,
     "2026-12-30": 832,
     "2026-12-31": 832,
-    "2027-01-01": 832
+    "2027-01-01": 832,
+    "2027-01-02": 832
    },
    "trend": null
   },
@@ -13427,7 +13839,8 @@ window.TOPREPO={
     "2026-12-29": 780,
     "2026-12-30": 780,
     "2026-12-31": 780,
-    "2027-01-01": 780
+    "2027-01-01": 780,
+    "2027-01-02": 780
    },
    "trend": null
   },
@@ -13455,7 +13868,8 @@ window.TOPREPO={
     "2026-12-29": 441,
     "2026-12-30": 441,
     "2026-12-31": 441,
-    "2027-01-01": 441
+    "2027-01-01": 441,
+    "2027-01-02": 442
    },
    "trend": null
   },
@@ -13485,7 +13899,8 @@ window.TOPREPO={
     "2026-12-29": 415,
     "2026-12-30": 415,
     "2026-12-31": 416,
-    "2027-01-01": 416
+    "2027-01-01": 416,
+    "2027-01-02": 416
    },
    "trend": null
   },
@@ -13520,7 +13935,8 @@ window.TOPREPO={
     "2026-12-29": 335,
     "2026-12-30": 335,
     "2026-12-31": 335,
-    "2027-01-01": 335
+    "2027-01-01": 335,
+    "2027-01-02": 335
    },
    "trend": null
   },
@@ -13558,14 +13974,15 @@ window.TOPREPO={
     "2026-12-29": 300,
     "2026-12-30": 300,
     "2026-12-31": 300,
-    "2027-01-01": 300
+    "2027-01-01": 300,
+    "2027-01-02": 300
    },
    "trend": null
   },
   {
    "id": "MDEwOlJlcG9zaXRvcnkzNzcwMzg5MzU=",
    "name": "UdayLab/PAMI",
-   "desc": "PAMI is a Python library containing 100+ algorithms to discover useful patterns in various databases across multiple computing platforms. (Active)",
+   "desc": "PAMI is a Python library containing 150+ algorithms to discover useful patterns in various databases across multiple computing platforms. (Active)",
    "topics": [
     "frequent-itemsets",
     "frequent-pattern-mining",
@@ -13597,7 +14014,8 @@ window.TOPREPO={
     "2026-12-29": 298,
     "2026-12-30": 298,
     "2026-12-31": 298,
-    "2027-01-01": 298
+    "2027-01-01": 298,
+    "2027-01-02": 298
    },
    "trend": null
   },
@@ -13627,7 +14045,8 @@ window.TOPREPO={
     "2026-12-29": 295,
     "2026-12-30": 295,
     "2026-12-31": 295,
-    "2027-01-01": 295
+    "2027-01-01": 295,
+    "2027-01-02": 295
    },
    "trend": null
   },
@@ -13659,7 +14078,8 @@ window.TOPREPO={
     "2026-12-29": 234,
     "2026-12-30": 234,
     "2026-12-31": 234,
-    "2027-01-01": 234
+    "2027-01-01": 234,
+    "2027-01-02": 234
    },
    "trend": null
   },
@@ -13700,7 +14120,8 @@ window.TOPREPO={
     "2026-12-29": 210,
     "2026-12-30": 210,
     "2026-12-31": 210,
-    "2027-01-01": 210
+    "2027-01-01": 210,
+    "2027-01-02": 210
    },
    "trend": null
   },
@@ -13733,7 +14154,8 @@ window.TOPREPO={
     "2026-12-29": 198,
     "2026-12-30": 198,
     "2026-12-31": 198,
-    "2027-01-01": 198
+    "2027-01-01": 198,
+    "2027-01-02": 198
    },
    "trend": null
   },
@@ -13766,7 +14188,8 @@ window.TOPREPO={
     "2026-12-29": 174,
     "2026-12-30": 174,
     "2026-12-31": 174,
-    "2027-01-01": 174
+    "2027-01-01": 174,
+    "2027-01-02": 174
    },
    "trend": null
   },
@@ -13803,7 +14226,8 @@ window.TOPREPO={
     "2026-12-29": 165,
     "2026-12-30": 165,
     "2026-12-31": 165,
-    "2027-01-01": 165
+    "2027-01-01": 165,
+    "2027-01-02": 165
    },
    "trend": null
   },
@@ -13841,7 +14265,8 @@ window.TOPREPO={
     "2026-12-29": 156,
     "2026-12-30": 156,
     "2026-12-31": 156,
-    "2027-01-01": 156
+    "2027-01-01": 156,
+    "2027-01-02": 156
    },
    "trend": null
   },
@@ -13874,7 +14299,8 @@ window.TOPREPO={
     "2026-12-29": 134,
     "2026-12-30": 134,
     "2026-12-31": 134,
-    "2027-01-01": 134
+    "2027-01-01": 134,
+    "2027-01-02": 134
    },
    "trend": null
   },
@@ -13904,7 +14330,8 @@ window.TOPREPO={
     "2026-12-29": 119,
     "2026-12-30": 119,
     "2026-12-31": 119,
-    "2027-01-01": 119
+    "2027-01-01": 119,
+    "2027-01-02": 119
    },
    "trend": null
   },
@@ -13945,7 +14372,8 @@ window.TOPREPO={
     "2026-12-29": 118,
     "2026-12-30": 118,
     "2026-12-31": 119,
-    "2027-01-01": 119
+    "2027-01-01": 119,
+    "2027-01-02": 119
    },
    "trend": null
   },
@@ -13986,7 +14414,8 @@ window.TOPREPO={
     "2026-12-29": 117,
     "2026-12-30": 117,
     "2026-12-31": 117,
-    "2027-01-01": 117
+    "2027-01-01": 117,
+    "2027-01-02": 117
    },
    "trend": null
   },
@@ -14028,7 +14457,8 @@ window.TOPREPO={
     "2026-12-29": 100,
     "2026-12-30": 100,
     "2026-12-31": 100,
-    "2027-01-01": 100
+    "2027-01-01": 100,
+    "2027-01-02": 100
    },
    "trend": null
   },
@@ -14061,7 +14491,8 @@ window.TOPREPO={
     "2026-12-29": 97,
     "2026-12-30": 97,
     "2026-12-31": 97,
-    "2027-01-01": 97
+    "2027-01-01": 97,
+    "2027-01-02": 97
    },
    "trend": null
   },
@@ -14091,7 +14522,8 @@ window.TOPREPO={
     "2026-12-29": 91,
     "2026-12-30": 91,
     "2026-12-31": 91,
-    "2027-01-01": 91
+    "2027-01-01": 91,
+    "2027-01-02": 91
    },
    "trend": null
   },
@@ -14132,7 +14564,8 @@ window.TOPREPO={
     "2026-12-29": 75,
     "2026-12-30": 75,
     "2026-12-31": 75,
-    "2027-01-01": 75
+    "2027-01-01": 75,
+    "2027-01-02": 75
    },
    "trend": null
   },
@@ -14174,7 +14607,8 @@ window.TOPREPO={
     "2026-12-29": 64,
     "2026-12-30": 64,
     "2026-12-31": 64,
-    "2027-01-01": 64
+    "2027-01-01": 64,
+    "2027-01-02": 64
    },
    "trend": null
   },
@@ -14216,7 +14650,8 @@ window.TOPREPO={
     "2026-12-29": 63,
     "2026-12-30": 63,
     "2026-12-31": 63,
-    "2027-01-01": 63
+    "2027-01-01": 63,
+    "2027-01-02": 63
    },
    "trend": null
   },
@@ -14255,7 +14690,8 @@ window.TOPREPO={
     "2026-12-29": 61,
     "2026-12-30": 61,
     "2026-12-31": 61,
-    "2027-01-01": 61
+    "2027-01-01": 61,
+    "2027-01-02": 61
    },
    "trend": null
   },
@@ -14284,7 +14720,8 @@ window.TOPREPO={
     "2026-12-29": 58,
     "2026-12-30": 58,
     "2026-12-31": 58,
-    "2027-01-01": 58
+    "2027-01-01": 58,
+    "2027-01-02": 58
    },
    "trend": null
   },
@@ -14317,7 +14754,8 @@ window.TOPREPO={
     "2026-12-29": 55,
     "2026-12-30": 55,
     "2026-12-31": 55,
-    "2027-01-01": 55
+    "2027-01-01": 55,
+    "2027-01-02": 55
    },
    "trend": null
   },
@@ -14360,7 +14798,8 @@ window.TOPREPO={
     "2026-12-29": 10331,
     "2026-12-30": 10330,
     "2026-12-31": 10330,
-    "2027-01-01": 10330
+    "2027-01-01": 10330,
+    "2027-01-02": 10329
    },
    "trend": null
   },
@@ -14391,7 +14830,8 @@ window.TOPREPO={
     "2026-12-29": 6228,
     "2026-12-30": 6228,
     "2026-12-31": 6229,
-    "2027-01-01": 6230
+    "2027-01-01": 6230,
+    "2027-01-02": 6231
    },
    "trend": null
   },
@@ -14434,7 +14874,8 @@ window.TOPREPO={
     "2026-12-29": 5671,
     "2026-12-30": 5671,
     "2026-12-31": 5672,
-    "2027-01-01": 5672
+    "2027-01-01": 5672,
+    "2027-01-02": 5673
    },
    "trend": null
   },
@@ -14474,7 +14915,8 @@ window.TOPREPO={
     "2026-12-29": 4285,
     "2026-12-30": 4286,
     "2026-12-31": 4285,
-    "2027-01-01": 4286
+    "2027-01-01": 4286,
+    "2027-01-02": 4284
    },
    "trend": null
   },
@@ -14507,7 +14949,8 @@ window.TOPREPO={
     "2026-12-29": 2391,
     "2026-12-30": 2392,
     "2026-12-31": 2392,
-    "2027-01-01": 2392
+    "2027-01-01": 2392,
+    "2027-01-02": 2392
    },
    "trend": null
   },
@@ -14545,7 +14988,8 @@ window.TOPREPO={
     "2026-12-29": 2256,
     "2026-12-30": 2256,
     "2026-12-31": 2256,
-    "2027-01-01": 2256
+    "2027-01-01": 2256,
+    "2027-01-02": 2257
    },
    "trend": null
   },
@@ -14577,7 +15021,8 @@ window.TOPREPO={
     "2026-12-29": 1240,
     "2026-12-30": 1241,
     "2026-12-31": 1241,
-    "2027-01-01": 1241
+    "2027-01-01": 1241,
+    "2027-01-02": 1241
    },
    "trend": null
   },
@@ -14619,7 +15064,8 @@ window.TOPREPO={
     "2026-12-29": 1228,
     "2026-12-30": 1228,
     "2026-12-31": 1228,
-    "2027-01-01": 1228
+    "2027-01-01": 1228,
+    "2027-01-02": 1228
    },
    "trend": null
   },
@@ -14664,7 +15110,8 @@ window.TOPREPO={
     "2026-12-29": 1219,
     "2026-12-30": 1219,
     "2026-12-31": 1221,
-    "2027-01-01": 1223
+    "2027-01-01": 1223,
+    "2027-01-02": 1225
    },
    "trend": null
   },
@@ -14696,7 +15143,8 @@ window.TOPREPO={
     "2026-12-29": 944,
     "2026-12-30": 946,
     "2026-12-31": 950,
-    "2027-01-01": 956
+    "2027-01-01": 956,
+    "2027-01-02": 958
    },
    "trend": null
   },
@@ -14735,7 +15183,8 @@ window.TOPREPO={
     "2026-12-29": 927,
     "2026-12-30": 927,
     "2026-12-31": 928,
-    "2027-01-01": 928
+    "2027-01-01": 928,
+    "2027-01-02": 928
    },
    "trend": null
   },
@@ -14775,7 +15224,8 @@ window.TOPREPO={
     "2026-12-29": 903,
     "2026-12-30": 903,
     "2026-12-31": 904,
-    "2027-01-01": 904
+    "2027-01-01": 904,
+    "2027-01-02": 905
    },
    "trend": null
   },
@@ -14815,7 +15265,46 @@ window.TOPREPO={
     "2026-12-29": 860,
     "2026-12-30": 860,
     "2026-12-31": 860,
-    "2027-01-01": 860
+    "2027-01-01": 860,
+    "2027-01-02": 860
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOWSWXMg",
+   "name": "udaytran6/vir2-world-impact",
+   "desc": "Tracks and visualizes multi-sector sustainability impact across supply chains, facilities and product portfolios with Vir2 World Impact.",
+   "topics": [
+    "vir2-world-impact",
+    "vir2-world-impact-windows-11",
+    "aax",
+    "audio-plugin",
+    "daw",
+    "delay",
+    "impact",
+    "music-production",
+    "remote-sensing",
+    "vir2-basis",
+    "vir2-electri6ity",
+    "vir2-electri6ity-desktop",
+    "vir2-electri6ity-portable",
+    "vir2-electri6ity-review",
+    "vir2-electri6ity-tutorial"
+   ],
+   "lang": "Rust",
+   "country": "Chưa rõ",
+   "cats": [
+    "Giọng nói",
+    "Remote sensing"
+   ],
+   "history": {
+    "2026-12-27": 505,
+    "2026-12-28": 617,
+    "2026-12-29": 660,
+    "2026-12-30": 694,
+    "2026-12-31": 759,
+    "2027-01-01": 768,
+    "2027-01-02": 860
    },
    "trend": null
   },
@@ -14849,7 +15338,8 @@ window.TOPREPO={
     "2026-12-29": 819,
     "2026-12-30": 819,
     "2026-12-31": 819,
-    "2027-01-01": 819
+    "2027-01-01": 819,
+    "2027-01-02": 819
    },
    "trend": null
   },
@@ -14890,44 +15380,8 @@ window.TOPREPO={
     "2026-12-29": 791,
     "2026-12-30": 791,
     "2026-12-31": 791,
-    "2027-01-01": 791
-   },
-   "trend": null
-  },
-  {
-   "id": "R_kgDOWSWXMg",
-   "name": "udaytran6/vir2-world-impact",
-   "desc": "Tracks and visualizes multi-sector sustainability impact across supply chains, facilities and product portfolios with Vir2 World Impact.",
-   "topics": [
-    "vir2-world-impact",
-    "vir2-world-impact-windows-11",
-    "aax",
-    "audio-plugin",
-    "daw",
-    "delay",
-    "impact",
-    "music-production",
-    "remote-sensing",
-    "vir2-basis",
-    "vir2-electri6ity",
-    "vir2-electri6ity-desktop",
-    "vir2-electri6ity-portable",
-    "vir2-electri6ity-review",
-    "vir2-electri6ity-tutorial"
-   ],
-   "lang": "Rust",
-   "country": "Chưa rõ",
-   "cats": [
-    "Giọng nói",
-    "Remote sensing"
-   ],
-   "history": {
-    "2026-12-27": 505,
-    "2026-12-28": 617,
-    "2026-12-29": 660,
-    "2026-12-30": 694,
-    "2026-12-31": 759,
-    "2027-01-01": 768
+    "2027-01-01": 791,
+    "2027-01-02": 791
    },
    "trend": null
   },
@@ -14961,7 +15415,8 @@ window.TOPREPO={
     "2026-12-29": 725,
     "2026-12-30": 725,
     "2026-12-31": 725,
-    "2027-01-01": 725
+    "2027-01-01": 725,
+    "2027-01-02": 725
    },
    "trend": null
   },
@@ -15003,7 +15458,8 @@ window.TOPREPO={
     "2026-12-29": 715,
     "2026-12-30": 715,
     "2026-12-31": 715,
-    "2027-01-01": 715
+    "2027-01-01": 715,
+    "2027-01-02": 715
    },
    "trend": null
   },
@@ -15032,7 +15488,8 @@ window.TOPREPO={
     "2026-12-29": 712,
     "2026-12-30": 712,
     "2026-12-31": 712,
-    "2027-01-01": 712
+    "2027-01-01": 712,
+    "2027-01-02": 712
    },
    "trend": null
   },
@@ -15066,7 +15523,8 @@ window.TOPREPO={
     "2026-12-29": 694,
     "2026-12-30": 694,
     "2026-12-31": 694,
-    "2027-01-01": 694
+    "2027-01-01": 694,
+    "2027-01-02": 694
    },
    "trend": null
   },
@@ -15098,7 +15556,8 @@ window.TOPREPO={
     "2026-12-29": 681,
     "2026-12-30": 681,
     "2026-12-31": 681,
-    "2027-01-01": 681
+    "2027-01-01": 681,
+    "2027-01-02": 681
    },
    "trend": null
   },
@@ -15138,7 +15597,8 @@ window.TOPREPO={
     "2026-12-29": 663,
     "2026-12-30": 663,
     "2026-12-31": 665,
-    "2027-01-01": 665
+    "2027-01-01": 665,
+    "2027-01-02": 666
    },
    "trend": null
   },
@@ -15169,7 +15629,8 @@ window.TOPREPO={
     "2026-12-29": 627,
     "2026-12-30": 627,
     "2026-12-31": 627,
-    "2027-01-01": 627
+    "2027-01-01": 627,
+    "2027-01-02": 627
    },
    "trend": null
   },
@@ -15205,7 +15666,8 @@ window.TOPREPO={
     "2026-12-29": 618,
     "2026-12-30": 618,
     "2026-12-31": 618,
-    "2027-01-01": 618
+    "2027-01-01": 618,
+    "2027-01-02": 618
    },
    "trend": null
   },
@@ -15243,7 +15705,8 @@ window.TOPREPO={
     "2026-12-29": 617,
     "2026-12-30": 617,
     "2026-12-31": 617,
-    "2027-01-01": 617
+    "2027-01-01": 617,
+    "2027-01-02": 617
    },
    "trend": null
   },
@@ -15281,7 +15744,8 @@ window.TOPREPO={
     "2026-12-29": 614,
     "2026-12-30": 614,
     "2026-12-31": 615,
-    "2027-01-01": 615
+    "2027-01-01": 615,
+    "2027-01-02": 615
    },
    "trend": null
   },
@@ -15317,7 +15781,8 @@ window.TOPREPO={
     "2026-12-29": 601,
     "2026-12-30": 601,
     "2026-12-31": 601,
-    "2027-01-01": 601
+    "2027-01-01": 601,
+    "2027-01-02": 601
    },
    "trend": null
   },
@@ -15349,7 +15814,8 @@ window.TOPREPO={
     "2026-12-29": 571,
     "2026-12-30": 571,
     "2026-12-31": 571,
-    "2027-01-01": 571
+    "2027-01-01": 571,
+    "2027-01-02": 571
    },
    "trend": null
   },
@@ -15391,7 +15857,8 @@ window.TOPREPO={
     "2026-12-29": 564,
     "2026-12-30": 564,
     "2026-12-31": 566,
-    "2027-01-01": 566
+    "2027-01-01": 566,
+    "2027-01-02": 567
    },
    "trend": null
   },
@@ -15433,7 +15900,8 @@ window.TOPREPO={
     "2026-12-29": 547,
     "2026-12-30": 547,
     "2026-12-31": 547,
-    "2027-01-01": 547
+    "2027-01-01": 547,
+    "2027-01-02": 547
    },
    "trend": null
   },
@@ -15470,7 +15938,8 @@ window.TOPREPO={
     "2026-12-29": 484,
     "2026-12-30": 484,
     "2026-12-31": 484,
-    "2027-01-01": 484
+    "2027-01-01": 484,
+    "2027-01-02": 484
    },
    "trend": null
   },
@@ -15510,7 +15979,8 @@ window.TOPREPO={
     "2026-12-29": 472,
     "2026-12-30": 472,
     "2026-12-31": 472,
-    "2027-01-01": 472
+    "2027-01-01": 472,
+    "2027-01-02": 472
    },
    "trend": null
   },
@@ -15553,7 +16023,8 @@ window.TOPREPO={
     "2026-12-29": 447,
     "2026-12-30": 447,
     "2026-12-31": 447,
-    "2027-01-01": 447
+    "2027-01-01": 447,
+    "2027-01-02": 447
    },
    "trend": null
   },
@@ -15592,7 +16063,8 @@ window.TOPREPO={
     "2026-12-29": 445,
     "2026-12-30": 445,
     "2026-12-31": 445,
-    "2027-01-01": 445
+    "2027-01-01": 445,
+    "2027-01-02": 445
    },
    "trend": null
   },
@@ -15630,7 +16102,8 @@ window.TOPREPO={
     "2026-12-29": 18513,
     "2026-12-30": 18514,
     "2026-12-31": 18515,
-    "2027-01-01": 18518
+    "2027-01-01": 18518,
+    "2027-01-02": 18520
    },
    "trend": null
   },
@@ -15667,7 +16140,8 @@ window.TOPREPO={
     "2026-12-29": 4882,
     "2026-12-30": 4882,
     "2026-12-31": 4882,
-    "2027-01-01": 4883
+    "2027-01-01": 4883,
+    "2027-01-02": 4883
    },
    "trend": null
   },
@@ -15708,7 +16182,8 @@ window.TOPREPO={
     "2026-12-29": 1564,
     "2026-12-30": 1573,
     "2026-12-31": 1589,
-    "2027-01-01": 1604
+    "2027-01-01": 1604,
+    "2027-01-02": 1613
    },
    "trend": null
   },
@@ -15749,7 +16224,8 @@ window.TOPREPO={
     "2026-12-29": 1440,
     "2026-12-30": 1440,
     "2026-12-31": 1440,
-    "2027-01-01": 1439
+    "2027-01-01": 1439,
+    "2027-01-02": 1439
    },
    "trend": null
   },
@@ -15792,7 +16268,8 @@ window.TOPREPO={
     "2026-12-29": 1226,
     "2026-12-30": 1226,
     "2026-12-31": 1226,
-    "2027-01-01": 1226
+    "2027-01-01": 1226,
+    "2027-01-02": 1226
    },
    "trend": null
   },
@@ -15833,7 +16310,8 @@ window.TOPREPO={
     "2026-12-29": 969,
     "2026-12-30": 970,
     "2026-12-31": 970,
-    "2027-01-01": 970
+    "2027-01-01": 970,
+    "2027-01-02": 970
    },
    "trend": null
   },
@@ -15871,7 +16349,8 @@ window.TOPREPO={
     "2026-12-29": 748,
     "2026-12-30": 749,
     "2026-12-31": 749,
-    "2027-01-01": 749
+    "2027-01-01": 749,
+    "2027-01-02": 749
    },
    "trend": null
   },
@@ -15908,7 +16387,8 @@ window.TOPREPO={
     "2026-12-29": 696,
     "2026-12-30": 697,
     "2026-12-31": 697,
-    "2027-01-01": 697
+    "2027-01-01": 697,
+    "2027-01-02": 697
    },
    "trend": null
   },
@@ -15951,14 +16431,15 @@ window.TOPREPO={
     "2026-12-29": 663,
     "2026-12-30": 663,
     "2026-12-31": 663,
-    "2027-01-01": 663
+    "2027-01-01": 663,
+    "2027-01-02": 663
    },
    "trend": null
   },
   {
    "id": "R_kgDOUFmqRg",
    "name": "jzjzzzzzzz/agent-me",
-   "desc": "Distill your knowledge, memories, and decisions into an open-source, inspectable AI Agent Twin.",
+   "desc": "Build a personal AI twin that learns from your experiences, preferences, and decisions. Local-first, open source, with memory you can inspect, correct, and forget.",
    "topics": [
     "rag",
     "agentic-ai",
@@ -15992,7 +16473,8 @@ window.TOPREPO={
     "2026-12-29": 615,
     "2026-12-30": 615,
     "2026-12-31": 615,
-    "2027-01-01": 615
+    "2027-01-01": 615,
+    "2027-01-02": 616
    },
    "trend": null
   },
@@ -16033,7 +16515,45 @@ window.TOPREPO={
     "2026-12-29": 607,
     "2026-12-30": 607,
     "2026-12-31": 610,
-    "2027-01-01": 610
+    "2027-01-01": 610,
+    "2027-01-02": 612
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOVGnOqA",
+   "name": "AirsupHQ/factory-skill",
+   "desc": "Describe a factory in one line. Claude builds it as a live 3D simulation you can run. Open source agent skill: real discrete event simulation, tilt-shift miniature.",
+   "topics": [
+    "agent-skills",
+    "claude",
+    "claude-code",
+    "claude-skills",
+    "digital-twin",
+    "discrete-event-simulation",
+    "factory",
+    "manufacturing",
+    "simulation",
+    "threejs"
+   ],
+   "lang": "JavaScript",
+   "country": "Hoa Kỳ",
+   "cats": [
+    "Digital Twin"
+   ],
+   "history": {
+    "2026-12-22": 368,
+    "2026-12-23": 371,
+    "2026-12-24": 382,
+    "2026-12-25": 398,
+    "2026-12-26": 405,
+    "2026-12-27": 409,
+    "2026-12-28": 418,
+    "2026-12-29": 428,
+    "2026-12-30": 437,
+    "2026-12-31": 446,
+    "2027-01-01": 510,
+    "2027-01-02": 552
    },
    "trend": null
   },
@@ -16074,43 +16594,8 @@ window.TOPREPO={
     "2026-12-29": 531,
     "2026-12-30": 531,
     "2026-12-31": 531,
-    "2027-01-01": 532
-   },
-   "trend": null
-  },
-  {
-   "id": "R_kgDOVGnOqA",
-   "name": "AirsupHQ/factory-skill",
-   "desc": "Describe a factory in one line. Claude builds it as a live 3D simulation you can run. Open source agent skill: real discrete event simulation, tilt-shift miniature.",
-   "topics": [
-    "agent-skills",
-    "claude",
-    "claude-code",
-    "claude-skills",
-    "digital-twin",
-    "discrete-event-simulation",
-    "factory",
-    "manufacturing",
-    "simulation",
-    "threejs"
-   ],
-   "lang": "JavaScript",
-   "country": "Hoa Kỳ",
-   "cats": [
-    "Digital Twin"
-   ],
-   "history": {
-    "2026-12-22": 368,
-    "2026-12-23": 371,
-    "2026-12-24": 382,
-    "2026-12-25": 398,
-    "2026-12-26": 405,
-    "2026-12-27": 409,
-    "2026-12-28": 418,
-    "2026-12-29": 428,
-    "2026-12-30": 437,
-    "2026-12-31": 446,
-    "2027-01-01": 510
+    "2027-01-01": 532,
+    "2027-01-02": 533
    },
    "trend": null
   },
@@ -16153,7 +16638,8 @@ window.TOPREPO={
     "2026-12-29": 392,
     "2026-12-30": 392,
     "2026-12-31": 392,
-    "2027-01-01": 392
+    "2027-01-01": 392,
+    "2027-01-02": 392
    },
    "trend": null
   },
@@ -16191,7 +16677,8 @@ window.TOPREPO={
     "2026-12-29": 336,
     "2026-12-30": 340,
     "2026-12-31": 345,
-    "2027-01-01": 353
+    "2027-01-01": 353,
+    "2027-01-02": 353
    },
    "trend": null
   },
@@ -16230,7 +16717,8 @@ window.TOPREPO={
     "2026-12-29": 349,
     "2026-12-30": 349,
     "2026-12-31": 349,
-    "2027-01-01": 349
+    "2027-01-01": 349,
+    "2027-01-02": 349
    },
    "trend": null
   },
@@ -16261,7 +16749,8 @@ window.TOPREPO={
     "2026-12-29": 339,
     "2026-12-30": 339,
     "2026-12-31": 339,
-    "2027-01-01": 339
+    "2027-01-01": 339,
+    "2027-01-02": 339
    },
    "trend": null
   },
@@ -16302,7 +16791,8 @@ window.TOPREPO={
     "2026-12-29": 295,
     "2026-12-30": 300,
     "2026-12-31": 302,
-    "2027-01-01": 305
+    "2027-01-01": 305,
+    "2027-01-02": 306
    },
    "trend": null
   },
@@ -16334,7 +16824,8 @@ window.TOPREPO={
     "2026-12-29": 297,
     "2026-12-30": 297,
     "2026-12-31": 300,
-    "2027-01-01": 301
+    "2027-01-01": 301,
+    "2027-01-02": 302
    },
    "trend": null
   },
@@ -16374,7 +16865,8 @@ window.TOPREPO={
     "2026-12-29": 300,
     "2026-12-30": 300,
     "2026-12-31": 300,
-    "2027-01-01": 300
+    "2027-01-01": 300,
+    "2027-01-02": 301
    },
    "trend": null
   },
@@ -16417,7 +16909,8 @@ window.TOPREPO={
     "2026-12-29": 275,
     "2026-12-30": 276,
     "2026-12-31": 276,
-    "2027-01-01": 276
+    "2027-01-01": 276,
+    "2027-01-02": 277
    },
    "trend": null
   },
@@ -16456,7 +16949,8 @@ window.TOPREPO={
     "2026-12-29": 252,
     "2026-12-30": 252,
     "2026-12-31": 257,
-    "2027-01-01": 260
+    "2027-01-01": 260,
+    "2027-01-02": 261
    },
    "trend": null
   },
@@ -16500,49 +16994,8 @@ window.TOPREPO={
     "2026-12-29": 251,
     "2026-12-30": 251,
     "2026-12-31": 251,
-    "2027-01-01": 251
-   },
-   "trend": null
-  },
-  {
-   "id": "R_kgDOSwC5Uw",
-   "name": "cyanfish-x/tellux",
-   "desc": "Open-source 3D Earth Engine built on Three.js for digital globes, digital twins, 3D maps — terrain, 3D Tiles, atmosphere & clouds.",
-   "topics": [
-    "3d-engine",
-    "3d-tiles",
-    "atmosphere",
-    "cesium",
-    "digital-twin",
-    "geospatial",
-    "gis",
-    "terrain",
-    "threejs",
-    "typescript",
-    "volumetric-clouds",
-    "webgl",
-    "webgpu",
-    "digital-earth"
-   ],
-   "lang": "TypeScript",
-   "country": "Chưa rõ",
-   "cats": [
-    "Digital Twin",
-    "GIS",
-    "Spatial Data"
-   ],
-   "history": {
-    "2026-12-22": 226,
-    "2026-12-23": 226,
-    "2026-12-24": 226,
-    "2026-12-25": 226,
-    "2026-12-26": 226,
-    "2026-12-27": 226,
-    "2026-12-28": 226,
-    "2026-12-29": 227,
-    "2026-12-30": 227,
-    "2026-12-31": 228,
-    "2027-01-01": 228
+    "2027-01-01": 251,
+    "2027-01-02": 251
    },
    "trend": null
   },
@@ -16584,7 +17037,51 @@ window.TOPREPO={
     "2026-12-29": 222,
     "2026-12-30": 221,
     "2026-12-31": 223,
-    "2027-01-01": 226
+    "2027-01-01": 226,
+    "2027-01-02": 231
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOSwC5Uw",
+   "name": "cyanfish-x/tellux",
+   "desc": "Open-source 3D Earth Engine built on Three.js for digital globes, digital twins, 3D maps — terrain, 3D Tiles, atmosphere & clouds.",
+   "topics": [
+    "3d-engine",
+    "3d-tiles",
+    "atmosphere",
+    "cesium",
+    "digital-twin",
+    "geospatial",
+    "gis",
+    "terrain",
+    "threejs",
+    "typescript",
+    "volumetric-clouds",
+    "webgl",
+    "webgpu",
+    "digital-earth"
+   ],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "Digital Twin",
+    "GIS",
+    "Spatial Data"
+   ],
+   "history": {
+    "2026-12-22": 226,
+    "2026-12-23": 226,
+    "2026-12-24": 226,
+    "2026-12-25": 226,
+    "2026-12-26": 226,
+    "2026-12-27": 226,
+    "2026-12-28": 226,
+    "2026-12-29": 227,
+    "2026-12-30": 227,
+    "2026-12-31": 228,
+    "2027-01-01": 228,
+    "2027-01-02": 229
    },
    "trend": null
   },
@@ -16618,7 +17115,8 @@ window.TOPREPO={
     "2026-12-29": 222,
     "2026-12-30": 222,
     "2026-12-31": 222,
-    "2027-01-01": 223
+    "2027-01-01": 223,
+    "2027-01-02": 223
    },
    "trend": null
   },
@@ -16661,7 +17159,8 @@ window.TOPREPO={
     "2026-12-29": 200,
     "2026-12-30": 201,
     "2026-12-31": 203,
-    "2027-01-01": 203
+    "2027-01-01": 203,
+    "2027-01-02": 203
    },
    "trend": null
   },
@@ -16705,7 +17204,8 @@ window.TOPREPO={
     "2026-12-29": 201,
     "2026-12-30": 201,
     "2026-12-31": 201,
-    "2027-01-01": 201
+    "2027-01-01": 201,
+    "2027-01-02": 201
    },
    "trend": null
   },
@@ -16744,7 +17244,8 @@ window.TOPREPO={
     "2026-12-29": 200,
     "2026-12-30": 200,
     "2026-12-31": 200,
-    "2027-01-01": 200
+    "2027-01-01": 200,
+    "2027-01-02": 200
    },
    "trend": null
   },
@@ -16780,7 +17281,8 @@ window.TOPREPO={
     "2026-12-29": 189,
     "2026-12-30": 189,
     "2026-12-31": 189,
-    "2027-01-01": 189
+    "2027-01-01": 189,
+    "2027-01-02": 189
    },
    "trend": null
   },
@@ -16817,7 +17319,8 @@ window.TOPREPO={
     "2026-12-29": 185,
     "2026-12-30": 185,
     "2026-12-31": 185,
-    "2027-01-01": 185
+    "2027-01-01": 185,
+    "2027-01-02": 186
    },
    "trend": null
   },
@@ -16853,7 +17356,8 @@ window.TOPREPO={
     "2026-12-29": 185,
     "2026-12-30": 185,
     "2026-12-31": 185,
-    "2027-01-01": 185
+    "2027-01-01": 185,
+    "2027-01-02": 185
    },
    "trend": null
   },
@@ -16895,7 +17399,8 @@ window.TOPREPO={
     "2026-12-29": 180,
     "2026-12-30": 180,
     "2026-12-31": 180,
-    "2027-01-01": 180
+    "2027-01-01": 180,
+    "2027-01-02": 180
    },
    "trend": null
   },
@@ -16939,7 +17444,8 @@ window.TOPREPO={
     "2026-12-29": 174,
     "2026-12-30": 174,
     "2026-12-31": 174,
-    "2027-01-01": 174
+    "2027-01-01": 174,
+    "2027-01-02": 174
    },
    "trend": null
   },
@@ -16977,7 +17483,8 @@ window.TOPREPO={
     "2026-12-29": 160,
     "2026-12-30": 161,
     "2026-12-31": 163,
-    "2027-01-01": 165
+    "2027-01-01": 165,
+    "2027-01-02": 165
    },
    "trend": null
   },
@@ -17020,7 +17527,8 @@ window.TOPREPO={
     "2026-12-29": 161,
     "2026-12-30": 161,
     "2026-12-31": 161,
-    "2027-01-01": 162
+    "2027-01-01": 162,
+    "2027-01-02": 163
    },
    "trend": null
   },
@@ -17037,7 +17545,6 @@ window.TOPREPO={
     "fhir",
     "graphql",
     "knowledge-graph",
-    "openfga",
     "postgresql",
     "rebac",
     "typescript"
@@ -17058,7 +17565,8 @@ window.TOPREPO={
     "2026-12-29": 158,
     "2026-12-30": 158,
     "2026-12-31": 159,
-    "2027-01-01": 159
+    "2027-01-01": 159,
+    "2027-01-02": 161
    },
    "trend": null
   },
@@ -17101,7 +17609,8 @@ window.TOPREPO={
     "2026-12-29": 145,
     "2026-12-30": 145,
     "2026-12-31": 145,
-    "2027-01-01": 145
+    "2027-01-01": 145,
+    "2027-01-02": 145
    },
    "trend": null
   },
@@ -17143,7 +17652,8 @@ window.TOPREPO={
     "2026-12-29": 141,
     "2026-12-30": 141,
     "2026-12-31": 141,
-    "2027-01-01": 141
+    "2027-01-01": 141,
+    "2027-01-02": 141
    },
    "trend": null
   },
@@ -17181,7 +17691,8 @@ window.TOPREPO={
     "2026-12-29": 126,
     "2026-12-30": 126,
     "2026-12-31": 126,
-    "2027-01-01": 126
+    "2027-01-01": 126,
+    "2027-01-02": 126
    },
    "trend": null
   },
@@ -17223,7 +17734,8 @@ window.TOPREPO={
     "2026-12-29": 31243,
     "2026-12-30": 31254,
     "2026-12-31": 31264,
-    "2027-01-01": 31284
+    "2027-01-01": 31284,
+    "2027-01-02": 31294
    },
    "trend": null
   },
@@ -17255,7 +17767,8 @@ window.TOPREPO={
     "2026-12-29": 19741,
     "2026-12-30": 19747,
     "2026-12-31": 19760,
-    "2027-01-01": 19762
+    "2027-01-01": 19762,
+    "2027-01-02": 19765
    },
    "trend": null
   },
@@ -17296,7 +17809,8 @@ window.TOPREPO={
     "2026-12-29": 13503,
     "2026-12-30": 13515,
     "2026-12-31": 13523,
-    "2027-01-01": 13531
+    "2027-01-01": 13531,
+    "2027-01-02": 13541
    },
    "trend": null
   },
@@ -17332,7 +17846,8 @@ window.TOPREPO={
     "2026-12-29": 5007,
     "2026-12-30": 5007,
     "2026-12-31": 5009,
-    "2027-01-01": 5010
+    "2027-01-01": 5010,
+    "2027-01-02": 5010
    },
    "trend": null
   },
@@ -17374,7 +17889,8 @@ window.TOPREPO={
     "2026-12-29": 4392,
     "2026-12-30": 4392,
     "2026-12-31": 4394,
-    "2027-01-01": 4395
+    "2027-01-01": 4395,
+    "2027-01-02": 4395
    },
    "trend": null
   },
@@ -17411,7 +17927,8 @@ window.TOPREPO={
     "2026-12-29": 4186,
     "2026-12-30": 4190,
     "2026-12-31": 4190,
-    "2027-01-01": 4194
+    "2027-01-01": 4194,
+    "2027-01-02": 4194
    },
    "trend": null
   },
@@ -17442,7 +17959,8 @@ window.TOPREPO={
     "2026-12-29": 3491,
     "2026-12-30": 3491,
     "2026-12-31": 3491,
-    "2027-01-01": 3492
+    "2027-01-01": 3492,
+    "2027-01-02": 3492
    },
    "trend": null
   },
@@ -17483,7 +18001,8 @@ window.TOPREPO={
     "2026-12-29": 3466,
     "2026-12-30": 3466,
     "2026-12-31": 3467,
-    "2027-01-01": 3467
+    "2027-01-01": 3467,
+    "2027-01-02": 3467
    },
    "trend": null
   },
@@ -17522,7 +18041,8 @@ window.TOPREPO={
     "2026-12-29": 3154,
     "2026-12-30": 3155,
     "2026-12-31": 3157,
-    "2027-01-01": 3157
+    "2027-01-01": 3157,
+    "2027-01-02": 3158
    },
    "trend": null
   },
@@ -17552,7 +18072,8 @@ window.TOPREPO={
     "2026-12-29": 2255,
     "2026-12-30": 2255,
     "2026-12-31": 2255,
-    "2027-01-01": 2255
+    "2027-01-01": 2255,
+    "2027-01-02": 2255
    },
    "trend": null
   },
@@ -17587,7 +18108,8 @@ window.TOPREPO={
     "2026-12-29": 2178,
     "2026-12-30": 2177,
     "2026-12-31": 2177,
-    "2027-01-01": 2177
+    "2027-01-01": 2177,
+    "2027-01-02": 2177
    },
    "trend": null
   },
@@ -17625,7 +18147,8 @@ window.TOPREPO={
     "2026-12-29": 2128,
     "2026-12-30": 2129,
     "2026-12-31": 2129,
-    "2027-01-01": 2131
+    "2027-01-01": 2131,
+    "2027-01-02": 2132
    },
    "trend": null
   },
@@ -17666,7 +18189,8 @@ window.TOPREPO={
     "2026-12-29": 2093,
     "2026-12-30": 2100,
     "2026-12-31": 2103,
-    "2027-01-01": 2104
+    "2027-01-01": 2104,
+    "2027-01-02": 2108
    },
    "trend": null
   },
@@ -17702,7 +18226,8 @@ window.TOPREPO={
     "2026-12-29": 2004,
     "2026-12-30": 2005,
     "2026-12-31": 2005,
-    "2027-01-01": 2008
+    "2027-01-01": 2008,
+    "2027-01-02": 2008
    },
    "trend": null
   },
@@ -17740,7 +18265,8 @@ window.TOPREPO={
     "2026-12-29": 1849,
     "2026-12-30": 1849,
     "2026-12-31": 1850,
-    "2027-01-01": 1851
+    "2027-01-01": 1851,
+    "2027-01-02": 1852
    },
    "trend": null
   },
@@ -17773,7 +18299,8 @@ window.TOPREPO={
     "2026-12-29": 1835,
     "2026-12-30": 1835,
     "2026-12-31": 1835,
-    "2027-01-01": 1837
+    "2027-01-01": 1837,
+    "2027-01-02": 1837
    },
    "trend": null
   },
@@ -17811,7 +18338,8 @@ window.TOPREPO={
     "2026-12-29": 1662,
     "2026-12-30": 1662,
     "2026-12-31": 1662,
-    "2027-01-01": 1662
+    "2027-01-01": 1662,
+    "2027-01-02": 1662
    },
    "trend": null
   },
@@ -17853,7 +18381,8 @@ window.TOPREPO={
     "2026-12-29": 1631,
     "2026-12-30": 1631,
     "2026-12-31": 1631,
-    "2027-01-01": 1631
+    "2027-01-01": 1631,
+    "2027-01-02": 1631
    },
    "trend": null
   },
@@ -17889,7 +18418,8 @@ window.TOPREPO={
     "2026-12-29": 1562,
     "2026-12-30": 1562,
     "2026-12-31": 1562,
-    "2027-01-01": 1562
+    "2027-01-01": 1562,
+    "2027-01-02": 1562
    },
    "trend": null
   },
@@ -17931,7 +18461,8 @@ window.TOPREPO={
     "2026-12-29": 1526,
     "2026-12-30": 1526,
     "2026-12-31": 1526,
-    "2027-01-01": 1526
+    "2027-01-01": 1526,
+    "2027-01-02": 1526
    },
    "trend": null
   },
@@ -17968,7 +18499,8 @@ window.TOPREPO={
     "2026-12-29": 1519,
     "2026-12-30": 1519,
     "2026-12-31": 1519,
-    "2027-01-01": 1519
+    "2027-01-01": 1519,
+    "2027-01-02": 1519
    },
    "trend": null
   },
@@ -17997,7 +18529,8 @@ window.TOPREPO={
     "2026-12-29": 1468,
     "2026-12-30": 1471,
     "2026-12-31": 1473,
-    "2027-01-01": 1474
+    "2027-01-01": 1474,
+    "2027-01-02": 1474
    },
    "trend": null
   },
@@ -18037,7 +18570,8 @@ window.TOPREPO={
     "2026-12-29": 1394,
     "2026-12-30": 1394,
     "2026-12-31": 1397,
-    "2027-01-01": 1397
+    "2027-01-01": 1397,
+    "2027-01-02": 1397
    },
    "trend": null
   },
@@ -18078,7 +18612,8 @@ window.TOPREPO={
     "2026-12-29": 1254,
     "2026-12-30": 1254,
     "2026-12-31": 1253,
-    "2027-01-01": 1253
+    "2027-01-01": 1253,
+    "2027-01-02": 1254
    },
    "trend": null
   },
@@ -18108,7 +18643,8 @@ window.TOPREPO={
     "2026-12-29": 1238,
     "2026-12-30": 1238,
     "2026-12-31": 1240,
-    "2027-01-01": 1240
+    "2027-01-01": 1240,
+    "2027-01-02": 1240
    },
    "trend": null
   },
@@ -18140,7 +18676,8 @@ window.TOPREPO={
     "2026-12-29": 1230,
     "2026-12-30": 1231,
     "2026-12-31": 1230,
-    "2027-01-01": 1230
+    "2027-01-01": 1230,
+    "2027-01-02": 1230
    },
    "trend": null
   },
@@ -18181,7 +18718,8 @@ window.TOPREPO={
     "2026-12-29": 1099,
     "2026-12-30": 1099,
     "2026-12-31": 1100,
-    "2027-01-01": 1103
+    "2027-01-01": 1103,
+    "2027-01-02": 1103
    },
    "trend": null
   },
@@ -18220,7 +18758,8 @@ window.TOPREPO={
     "2026-12-29": 948,
     "2026-12-30": 949,
     "2026-12-31": 950,
-    "2027-01-01": 950
+    "2027-01-01": 950,
+    "2027-01-02": 950
    },
    "trend": null
   },
@@ -18253,7 +18792,8 @@ window.TOPREPO={
     "2026-12-29": 916,
     "2026-12-30": 916,
     "2026-12-31": 916,
-    "2027-01-01": 917
+    "2027-01-01": 917,
+    "2027-01-02": 917
    },
    "trend": null
   },
@@ -18285,7 +18825,51 @@ window.TOPREPO={
     "2026-12-29": 846,
     "2026-12-30": 851,
     "2026-12-31": 863,
-    "2027-01-01": 868
+    "2027-01-01": 868,
+    "2027-01-02": 870
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOVtrnWA",
+   "name": "emrealtindag/ai-path",
+   "desc": "Free, Open Source. in an era where almost everything is generated by ai, i genuinely want to learn how things work from the ground up.",
+   "topics": [
+    "artificial-intelligence",
+    "autonomous-systems",
+    "computer-science",
+    "computer-vision",
+    "control-theory",
+    "cpp",
+    "curriculum",
+    "deep-learning",
+    "embedded-systems",
+    "hpc",
+    "linear-algebra",
+    "machine-learning",
+    "mathematics",
+    "optimization",
+    "python"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Drone",
+    "SLAM"
+   ],
+   "history": {
+    "2026-12-22": 345,
+    "2026-12-23": 393,
+    "2026-12-24": 497,
+    "2026-12-25": 567,
+    "2026-12-26": 613,
+    "2026-12-27": 637,
+    "2026-12-28": 660,
+    "2026-12-29": 710,
+    "2026-12-30": 721,
+    "2026-12-31": 730,
+    "2027-01-01": 770,
+    "2027-01-02": 824
    },
    "trend": null
   },
@@ -18328,49 +18912,8 @@ window.TOPREPO={
     "2026-12-29": 796,
     "2026-12-30": 796,
     "2026-12-31": 796,
-    "2027-01-01": 796
-   },
-   "trend": null
-  },
-  {
-   "id": "R_kgDOVtrnWA",
-   "name": "emrealtindag/ai-path",
-   "desc": "Free, Open Source. in an era where almost everything is generated by ai, i genuinely want to learn how things work from the ground up.",
-   "topics": [
-    "artificial-intelligence",
-    "autonomous-systems",
-    "computer-science",
-    "computer-vision",
-    "control-theory",
-    "cpp",
-    "curriculum",
-    "deep-learning",
-    "embedded-systems",
-    "hpc",
-    "linear-algebra",
-    "machine-learning",
-    "mathematics",
-    "optimization",
-    "python"
-   ],
-   "lang": "Python",
-   "country": "Chưa rõ",
-   "cats": [
-    "Drone",
-    "SLAM"
-   ],
-   "history": {
-    "2026-12-22": 345,
-    "2026-12-23": 393,
-    "2026-12-24": 497,
-    "2026-12-25": 567,
-    "2026-12-26": 613,
-    "2026-12-27": 637,
-    "2026-12-28": 660,
-    "2026-12-29": 710,
-    "2026-12-30": 721,
-    "2026-12-31": 730,
-    "2027-01-01": 770
+    "2027-01-01": 796,
+    "2027-01-02": 796
    },
    "trend": null
   },
@@ -18401,7 +18944,8 @@ window.TOPREPO={
     "2026-12-29": 738,
     "2026-12-30": 738,
     "2026-12-31": 738,
-    "2027-01-01": 738
+    "2027-01-01": 738,
+    "2027-01-02": 738
    },
    "trend": null
   },
@@ -18443,7 +18987,8 @@ window.TOPREPO={
     "2026-12-29": 737,
     "2026-12-30": 737,
     "2026-12-31": 737,
-    "2027-01-01": 737
+    "2027-01-01": 737,
+    "2027-01-02": 737
    },
    "trend": null
   },
@@ -18480,7 +19025,8 @@ window.TOPREPO={
     "2026-12-29": 727,
     "2026-12-30": 728,
     "2026-12-31": 728,
-    "2027-01-01": 728
+    "2027-01-01": 728,
+    "2027-01-02": 728
    },
    "trend": null
   },
@@ -18523,7 +19069,8 @@ window.TOPREPO={
     "2026-12-29": 723,
     "2026-12-30": 724,
     "2026-12-31": 724,
-    "2027-01-01": 724
+    "2027-01-01": 724,
+    "2027-01-02": 723
    },
    "trend": null
   },
@@ -18566,7 +19113,8 @@ window.TOPREPO={
     "2026-12-29": 686,
     "2026-12-30": 686,
     "2026-12-31": 686,
-    "2027-01-01": 686
+    "2027-01-01": 686,
+    "2027-01-02": 687
    },
    "trend": null
   },
@@ -18597,7 +19145,8 @@ window.TOPREPO={
     "2026-12-29": 578,
     "2026-12-30": 578,
     "2026-12-31": 578,
-    "2027-01-01": 578
+    "2027-01-01": 578,
+    "2027-01-02": 578
    },
    "trend": null
   },
@@ -18620,7 +19169,8 @@ window.TOPREPO={
    ],
    "history": {
     "2026-12-31": 569,
-    "2027-01-01": 569
+    "2027-01-01": 569,
+    "2027-01-02": 569
    },
    "trend": null
   },
@@ -18662,7 +19212,8 @@ window.TOPREPO={
     "2026-12-29": 16694,
     "2026-12-30": 16699,
     "2026-12-31": 16702,
-    "2027-01-01": 16705
+    "2027-01-01": 16705,
+    "2027-01-02": 16710
    },
    "trend": null
   },
@@ -18703,7 +19254,8 @@ window.TOPREPO={
     "2026-12-29": 13357,
     "2026-12-30": 13367,
     "2026-12-31": 13373,
-    "2027-01-01": 13378
+    "2027-01-01": 13378,
+    "2027-01-02": 13385
    },
    "trend": null
   },
@@ -18743,7 +19295,8 @@ window.TOPREPO={
     "2026-12-29": 9518,
     "2026-12-30": 9518,
     "2026-12-31": 9519,
-    "2027-01-01": 9519
+    "2027-01-01": 9519,
+    "2027-01-02": 9519
    },
    "trend": null
   },
@@ -18775,7 +19328,8 @@ window.TOPREPO={
     "2026-12-29": 6743,
     "2026-12-30": 6743,
     "2026-12-31": 6748,
-    "2027-01-01": 6748
+    "2027-01-01": 6748,
+    "2027-01-02": 6748
    },
    "trend": null
   },
@@ -18810,7 +19364,8 @@ window.TOPREPO={
     "2026-12-29": 6637,
     "2026-12-30": 6638,
     "2026-12-31": 6637,
-    "2027-01-01": 6637
+    "2027-01-01": 6637,
+    "2027-01-02": 6637
    },
    "trend": null
   },
@@ -18847,7 +19402,8 @@ window.TOPREPO={
     "2026-12-29": 5641,
     "2026-12-30": 5646,
     "2026-12-31": 5650,
-    "2027-01-01": 5652
+    "2027-01-01": 5652,
+    "2027-01-02": 5652
    },
    "trend": null
   },
@@ -18882,7 +19438,8 @@ window.TOPREPO={
     "2026-12-29": 5233,
     "2026-12-30": 5234,
     "2026-12-31": 5236,
-    "2027-01-01": 5237
+    "2027-01-01": 5237,
+    "2027-01-02": 5241
    },
    "trend": null
   },
@@ -18911,7 +19468,8 @@ window.TOPREPO={
     "2026-12-29": 2741,
     "2026-12-30": 2744,
     "2026-12-31": 2752,
-    "2027-01-01": 2756
+    "2027-01-01": 2756,
+    "2027-01-02": 2760
    },
    "trend": null
   },
@@ -18948,7 +19506,8 @@ window.TOPREPO={
     "2026-12-29": 2665,
     "2026-12-30": 2668,
     "2026-12-31": 2671,
-    "2027-01-01": 2677
+    "2027-01-01": 2677,
+    "2027-01-02": 2683
    },
    "trend": null
   },
@@ -18989,7 +19548,8 @@ window.TOPREPO={
     "2026-12-29": 1633,
     "2026-12-30": 1634,
     "2026-12-31": 1634,
-    "2027-01-01": 1635
+    "2027-01-01": 1635,
+    "2027-01-02": 1636
    },
    "trend": null
   },
@@ -19030,7 +19590,8 @@ window.TOPREPO={
     "2026-12-29": 1182,
     "2026-12-30": 1183,
     "2026-12-31": 1184,
-    "2027-01-01": 1185
+    "2027-01-01": 1185,
+    "2027-01-02": 1185
    },
    "trend": null
   },
@@ -19072,7 +19633,8 @@ window.TOPREPO={
     "2026-12-29": 1016,
     "2026-12-30": 1016,
     "2026-12-31": 1017,
-    "2027-01-01": 1017
+    "2027-01-01": 1017,
+    "2027-01-02": 1017
    },
    "trend": null
   },
@@ -19113,7 +19675,8 @@ window.TOPREPO={
     "2026-12-29": 934,
     "2026-12-30": 935,
     "2026-12-31": 937,
-    "2027-01-01": 937
+    "2027-01-01": 937,
+    "2027-01-02": 938
    },
    "trend": null
   },
@@ -19154,7 +19717,8 @@ window.TOPREPO={
     "2026-12-29": 741,
     "2026-12-30": 741,
     "2026-12-31": 741,
-    "2027-01-01": 741
+    "2027-01-01": 741,
+    "2027-01-02": 742
    },
    "trend": null
   },
@@ -19192,7 +19756,8 @@ window.TOPREPO={
     "2026-12-29": 699,
     "2026-12-30": 698,
     "2026-12-31": 698,
-    "2027-01-01": 698
+    "2027-01-01": 698,
+    "2027-01-02": 698
    },
    "trend": null
   },
@@ -19225,7 +19790,8 @@ window.TOPREPO={
     "2026-12-29": 662,
     "2026-12-30": 662,
     "2026-12-31": 662,
-    "2027-01-01": 661
+    "2027-01-01": 661,
+    "2027-01-02": 661
    },
    "trend": null
   },
@@ -19266,7 +19832,8 @@ window.TOPREPO={
     "2026-12-29": 651,
     "2026-12-30": 652,
     "2026-12-31": 652,
-    "2027-01-01": 651
+    "2027-01-01": 651,
+    "2027-01-02": 651
    },
    "trend": null
   },
@@ -19308,7 +19875,8 @@ window.TOPREPO={
     "2026-12-29": 567,
     "2026-12-30": 567,
     "2026-12-31": 567,
-    "2027-01-01": 567
+    "2027-01-01": 567,
+    "2027-01-02": 567
    },
    "trend": null
   },
@@ -19349,7 +19917,8 @@ window.TOPREPO={
     "2026-12-29": 535,
     "2026-12-30": 535,
     "2026-12-31": 536,
-    "2027-01-01": 537
+    "2027-01-01": 537,
+    "2027-01-02": 537
    },
    "trend": null
   },
@@ -19390,7 +19959,8 @@ window.TOPREPO={
     "2026-12-29": 531,
     "2026-12-30": 531,
     "2026-12-31": 531,
-    "2027-01-01": 531
+    "2027-01-01": 531,
+    "2027-01-02": 532
    },
    "trend": null
   },
@@ -19427,7 +19997,8 @@ window.TOPREPO={
     "2026-12-29": 478,
     "2026-12-30": 478,
     "2026-12-31": 478,
-    "2027-01-01": 478
+    "2027-01-01": 478,
+    "2027-01-02": 478
    },
    "trend": null
   },
@@ -19463,7 +20034,8 @@ window.TOPREPO={
     "2026-12-29": 452,
     "2026-12-30": 452,
     "2026-12-31": 452,
-    "2027-01-01": 452
+    "2027-01-01": 452,
+    "2027-01-02": 452
    },
    "trend": null
   },
@@ -19506,7 +20078,8 @@ window.TOPREPO={
     "2026-12-29": 415,
     "2026-12-30": 415,
     "2026-12-31": 415,
-    "2027-01-01": 415
+    "2027-01-01": 415,
+    "2027-01-02": 415
    },
    "trend": null
   },
@@ -19534,7 +20107,8 @@ window.TOPREPO={
     "2026-12-29": 336,
     "2026-12-30": 336,
     "2026-12-31": 336,
-    "2027-01-01": 336
+    "2027-01-01": 336,
+    "2027-01-02": 336
    },
    "trend": null
   },
@@ -19566,7 +20140,8 @@ window.TOPREPO={
     "2026-12-29": 319,
     "2026-12-30": 319,
     "2026-12-31": 319,
-    "2027-01-01": 319
+    "2027-01-01": 319,
+    "2027-01-02": 319
    },
    "trend": null
   },
@@ -19599,7 +20174,8 @@ window.TOPREPO={
     "2026-12-29": 308,
     "2026-12-30": 309,
     "2026-12-31": 313,
-    "2027-01-01": 313
+    "2027-01-01": 313,
+    "2027-01-02": 314
    },
    "trend": null
   },
@@ -19635,7 +20211,8 @@ window.TOPREPO={
     "2026-12-29": 287,
     "2026-12-30": 288,
     "2026-12-31": 288,
-    "2027-01-01": 288
+    "2027-01-01": 288,
+    "2027-01-02": 288
    },
    "trend": null
   },
@@ -19669,7 +20246,8 @@ window.TOPREPO={
     "2026-12-29": 283,
     "2026-12-30": 283,
     "2026-12-31": 283,
-    "2027-01-01": 283
+    "2027-01-01": 283,
+    "2027-01-02": 284
    },
    "trend": null
   },
@@ -19706,7 +20284,8 @@ window.TOPREPO={
     "2026-12-29": 270,
     "2026-12-30": 272,
     "2026-12-31": 272,
-    "2027-01-01": 272
+    "2027-01-01": 272,
+    "2027-01-02": 272
    },
    "trend": null
   },
@@ -19740,7 +20319,8 @@ window.TOPREPO={
     "2026-12-29": 261,
     "2026-12-30": 261,
     "2026-12-31": 261,
-    "2027-01-01": 261
+    "2027-01-01": 261,
+    "2027-01-02": 261
    },
    "trend": null
   },
@@ -19781,7 +20361,8 @@ window.TOPREPO={
     "2026-12-29": 244,
     "2026-12-30": 244,
     "2026-12-31": 244,
-    "2027-01-01": 244
+    "2027-01-01": 244,
+    "2027-01-02": 244
    },
    "trend": null
   },
@@ -19815,7 +20396,8 @@ window.TOPREPO={
     "2026-12-29": 230,
     "2026-12-30": 230,
     "2026-12-31": 230,
-    "2027-01-01": 230
+    "2027-01-01": 230,
+    "2027-01-02": 231
    },
    "trend": null
   },
@@ -19856,7 +20438,8 @@ window.TOPREPO={
     "2026-12-29": 206,
     "2026-12-30": 207,
     "2026-12-31": 207,
-    "2027-01-01": 208
+    "2027-01-01": 208,
+    "2027-01-02": 209
    },
    "trend": null
   },
@@ -19898,7 +20481,8 @@ window.TOPREPO={
     "2026-12-29": 196,
     "2026-12-30": 196,
     "2026-12-31": 196,
-    "2027-01-01": 197
+    "2027-01-01": 197,
+    "2027-01-02": 197
    },
    "trend": null
   },
@@ -19932,7 +20516,8 @@ window.TOPREPO={
    ],
    "history": {
     "2026-12-31": 190,
-    "2027-01-01": 190
+    "2027-01-01": 190,
+    "2027-01-02": 190
    },
    "trend": null
   },
@@ -19953,7 +20538,8 @@ window.TOPREPO={
    ],
    "history": {
     "2026-12-31": 181,
-    "2027-01-01": 182
+    "2027-01-01": 182,
+    "2027-01-02": 183
    },
    "trend": null
   },
@@ -19994,7 +20580,8 @@ window.TOPREPO={
     "2026-12-29": 85281,
     "2026-12-30": 85289,
     "2026-12-31": 85298,
-    "2027-01-01": 85302
+    "2027-01-01": 85302,
+    "2027-01-02": 85307
    },
    "trend": null
   },
@@ -20023,7 +20610,8 @@ window.TOPREPO={
     "2026-12-29": 66908,
     "2026-12-30": 66938,
     "2026-12-31": 66970,
-    "2027-01-01": 66990
+    "2027-01-01": 66990,
+    "2027-01-02": 67019
    },
    "trend": null
   },
@@ -20064,7 +20652,8 @@ window.TOPREPO={
     "2026-12-29": 44878,
     "2026-12-30": 44872,
     "2026-12-31": 44869,
-    "2027-01-01": 44872
+    "2027-01-01": 44872,
+    "2027-01-02": 44871
    },
    "trend": null
   },
@@ -20100,7 +20689,8 @@ window.TOPREPO={
     "2026-12-29": 29490,
     "2026-12-30": 29568,
     "2026-12-31": 29630,
-    "2027-01-01": 29664
+    "2027-01-01": 29664,
+    "2027-01-02": 29693
    },
    "trend": null
   },
@@ -20129,7 +20719,8 @@ window.TOPREPO={
     "2026-12-29": 19368,
     "2026-12-30": 19416,
     "2026-12-31": 19463,
-    "2027-01-01": 19490
+    "2027-01-01": 19490,
+    "2027-01-02": 19507
    },
    "trend": null
   },
@@ -20170,7 +20761,8 @@ window.TOPREPO={
     "2026-12-29": 17625,
     "2026-12-30": 17625,
     "2026-12-31": 17626,
-    "2027-01-01": 17630
+    "2027-01-01": 17630,
+    "2027-01-02": 17631
    },
    "trend": null
   },
@@ -20204,7 +20796,8 @@ window.TOPREPO={
     "2026-12-29": 17336,
     "2026-12-30": 17345,
     "2026-12-31": 17352,
-    "2027-01-01": 17360
+    "2027-01-01": 17360,
+    "2027-01-02": 17361
    },
    "trend": null
   },
@@ -20241,7 +20834,8 @@ window.TOPREPO={
     "2026-12-29": 16432,
     "2026-12-30": 16434,
     "2026-12-31": 16433,
-    "2027-01-01": 16435
+    "2027-01-01": 16435,
+    "2027-01-02": 16434
    },
    "trend": null
   },
@@ -20276,7 +20870,8 @@ window.TOPREPO={
     "2026-12-29": 15032,
     "2026-12-30": 15036,
     "2026-12-31": 15036,
-    "2027-01-01": 15039
+    "2027-01-01": 15039,
+    "2027-01-02": 15050
    },
    "trend": null
   },
@@ -20316,7 +20911,8 @@ window.TOPREPO={
     "2026-12-29": 14168,
     "2026-12-30": 14171,
     "2026-12-31": 14178,
-    "2027-01-01": 14179
+    "2027-01-01": 14179,
+    "2027-01-02": 14184
    },
    "trend": null
   },
@@ -20354,7 +20950,8 @@ window.TOPREPO={
     "2026-12-29": 12590,
     "2026-12-30": 12594,
     "2026-12-31": 12597,
-    "2027-01-01": 12600
+    "2027-01-01": 12600,
+    "2027-01-02": 12601
    },
    "trend": null
   },
@@ -20387,7 +20984,8 @@ window.TOPREPO={
     "2026-12-29": 12060,
     "2026-12-30": 12065,
     "2026-12-31": 12068,
-    "2027-01-01": 12076
+    "2027-01-01": 12076,
+    "2027-01-02": 12074
    },
    "trend": null
   },
@@ -20429,7 +21027,8 @@ window.TOPREPO={
     "2026-12-29": 10097,
     "2026-12-30": 10097,
     "2026-12-31": 10103,
-    "2027-01-01": 10110
+    "2027-01-01": 10110,
+    "2027-01-02": 10118
    },
    "trend": null
   },
@@ -20462,7 +21061,8 @@ window.TOPREPO={
     "2026-12-29": 9884,
     "2026-12-30": 9885,
     "2026-12-31": 9888,
-    "2027-01-01": 9888
+    "2027-01-01": 9888,
+    "2027-01-02": 9890
    },
    "trend": null
   },
@@ -20492,7 +21092,8 @@ window.TOPREPO={
     "2026-12-29": 8987,
     "2026-12-30": 8999,
     "2026-12-31": 9006,
-    "2027-01-01": 9017
+    "2027-01-01": 9017,
+    "2027-01-02": 9022
    },
    "trend": null
   },
@@ -20522,7 +21123,8 @@ window.TOPREPO={
     "2026-12-29": 6290,
     "2026-12-30": 6300,
     "2026-12-31": 6310,
-    "2027-01-01": 6318
+    "2027-01-01": 6318,
+    "2027-01-02": 6332
    },
    "trend": null
   },
@@ -20564,7 +21166,8 @@ window.TOPREPO={
     "2026-12-29": 5689,
     "2026-12-30": 5693,
     "2026-12-31": 5695,
-    "2027-01-01": 5698
+    "2027-01-01": 5698,
+    "2027-01-02": 5699
    },
    "trend": null
   },
@@ -20603,7 +21206,36 @@ window.TOPREPO={
     "2026-12-29": 5561,
     "2026-12-30": 5565,
     "2026-12-31": 5574,
-    "2027-01-01": 5576
+    "2027-01-01": 5576,
+    "2027-01-02": 5577
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk5NTMwMzU4MA==",
+   "name": "mithi/robotics-coursework",
+   "desc": "🤖 Places where you can learn robotics (and stuff like that) online 🤖",
+   "topics": [
+    "robotics",
+    "algorithm",
+    "self-learning",
+    "coursera",
+    "edx",
+    "udacity",
+    "ros",
+    "university",
+    "learning",
+    "algorithms",
+    "computer-science",
+    "moocs"
+   ],
+   "lang": "Chưa rõ",
+   "country": "Singapore",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2027-01-02": 5469
    },
    "trend": null
   },
@@ -20632,7 +21264,8 @@ window.TOPREPO={
     "2026-12-29": 5426,
     "2026-12-30": 5434,
     "2026-12-31": 5445,
-    "2027-01-01": 5453
+    "2027-01-01": 5453,
+    "2027-01-02": 5460
    },
    "trend": null
   },
@@ -20661,7 +21294,8 @@ window.TOPREPO={
     "2026-12-29": 5272,
     "2026-12-30": 5275,
     "2026-12-31": 5281,
-    "2027-01-01": 5281
+    "2027-01-01": 5281,
+    "2027-01-02": 5282
    },
    "trend": null
   },
@@ -20705,7 +21339,8 @@ window.TOPREPO={
     "2026-12-29": 4903,
     "2026-12-30": 4907,
     "2026-12-31": 4914,
-    "2027-01-01": 4916
+    "2027-01-01": 4916,
+    "2027-01-02": 4914
    },
    "trend": null
   },
@@ -20747,7 +21382,8 @@ window.TOPREPO={
     "2026-12-29": 4851,
     "2026-12-30": 4855,
     "2026-12-31": 4860,
-    "2027-01-01": 4858
+    "2027-01-01": 4858,
+    "2027-01-02": 4860
    },
    "trend": null
   },
@@ -20775,7 +21411,8 @@ window.TOPREPO={
     "2026-12-29": 4727,
     "2026-12-30": 4743,
     "2026-12-31": 4753,
-    "2027-01-01": 4761
+    "2027-01-01": 4761,
+    "2027-01-02": 4768
    },
    "trend": null
   },
@@ -20818,7 +21455,8 @@ window.TOPREPO={
     "2026-12-29": 4654,
     "2026-12-30": 4667,
     "2026-12-31": 4672,
-    "2027-01-01": 4682
+    "2027-01-01": 4682,
+    "2027-01-02": 4688
    },
    "trend": null
   },
@@ -20854,7 +21492,8 @@ window.TOPREPO={
     "2026-12-29": 4327,
     "2026-12-30": 4348,
     "2026-12-31": 4371,
-    "2027-01-01": 4384
+    "2027-01-01": 4384,
+    "2027-01-02": 4397
    },
    "trend": null
   },
@@ -20888,7 +21527,8 @@ window.TOPREPO={
     "2026-12-29": 4357,
     "2026-12-30": 4361,
     "2026-12-31": 4362,
-    "2027-01-01": 4363
+    "2027-01-01": 4363,
+    "2027-01-02": 4363
    },
    "trend": null
   },
@@ -20916,7 +21556,8 @@ window.TOPREPO={
     "2026-12-29": 4315,
     "2026-12-30": 4315,
     "2026-12-31": 4318,
-    "2027-01-01": 4320
+    "2027-01-01": 4320,
+    "2027-01-02": 4322
    },
    "trend": null
   },
@@ -20948,7 +21589,8 @@ window.TOPREPO={
     "2026-12-29": 4153,
     "2026-12-30": 4155,
     "2026-12-31": 4158,
-    "2027-01-01": 4160
+    "2027-01-01": 4160,
+    "2027-01-02": 4161
    },
    "trend": null
   },
@@ -20978,7 +21620,8 @@ window.TOPREPO={
     "2026-12-29": 4056,
     "2026-12-30": 4060,
     "2026-12-31": 4061,
-    "2027-01-01": 4065
+    "2027-01-01": 4065,
+    "2027-01-02": 4066
    },
    "trend": null
   },
@@ -21013,7 +21656,8 @@ window.TOPREPO={
     "2026-12-29": 4005,
     "2026-12-30": 4008,
     "2026-12-31": 4013,
-    "2027-01-01": 4018
+    "2027-01-01": 4018,
+    "2027-01-02": 4022
    },
    "trend": null
   },
@@ -21054,7 +21698,8 @@ window.TOPREPO={
     "2026-12-29": 3958,
     "2026-12-30": 3962,
     "2026-12-31": 3964,
-    "2027-01-01": 3964
+    "2027-01-01": 3964,
+    "2027-01-02": 3967
    },
    "trend": null
   },
@@ -21092,37 +21737,8 @@ window.TOPREPO={
     "2026-12-29": 3852,
     "2026-12-30": 3851,
     "2026-12-31": 3851,
-    "2027-01-01": 3852
-   },
-   "trend": null
-  },
-  {
-   "id": "MDEwOlJlcG9zaXRvcnk4NjM2Mjg1Ng==",
-   "name": "borglab/gtsam",
-   "desc": "GTSAM is a library of C++ classes that implement smoothing and mapping (SAM) in robotics and vision, using factor graphs and Bayes networks as the underlying computing paradigm rather than sparse matrices.",
-   "topics": [
-    "estimation",
-    "perception",
-    "robotics",
-    "sensorfusion"
-   ],
-   "lang": "Jupyter Notebook",
-   "country": "Chưa rõ",
-   "cats": [
-    "Robots"
-   ],
-   "history": {
-    "2026-12-22": 3837,
-    "2026-12-23": 3837,
-    "2026-12-24": 3837,
-    "2026-12-25": 3838,
-    "2026-12-26": 3838,
-    "2026-12-27": 3838,
-    "2026-12-28": 3840,
-    "2026-12-29": 3842,
-    "2026-12-30": 3843,
-    "2026-12-31": 3844,
-    "2027-01-01": 3847
+    "2027-01-01": 3852,
+    "2027-01-02": 3852
    },
    "trend": null
   },
@@ -21156,7 +21772,8 @@ window.TOPREPO={
     "2026-12-29": 19237,
     "2026-12-30": 19247,
     "2026-12-31": 19251,
-    "2027-01-01": 19255
+    "2027-01-01": 19255,
+    "2027-01-02": 19269
    },
    "trend": null
   },
@@ -21198,7 +21815,8 @@ window.TOPREPO={
     "2026-12-29": 16659,
     "2026-12-30": 16673,
     "2026-12-31": 16690,
-    "2027-01-01": 16703
+    "2027-01-01": 16703,
+    "2027-01-02": 16743
    },
    "trend": null
   },
@@ -21239,7 +21857,8 @@ window.TOPREPO={
     "2026-12-29": 9461,
     "2026-12-30": 9466,
     "2026-12-31": 9474,
-    "2027-01-01": 9478
+    "2027-01-01": 9478,
+    "2027-01-02": 9485
    },
    "trend": null
   },
@@ -21281,7 +21900,8 @@ window.TOPREPO={
     "2026-12-29": 9155,
     "2026-12-30": 9191,
     "2026-12-31": 9226,
-    "2027-01-01": 9334
+    "2027-01-01": 9334,
+    "2027-01-02": 9363
    },
    "trend": null
   },
@@ -21318,7 +21938,8 @@ window.TOPREPO={
     "2026-12-29": 8329,
     "2026-12-30": 8332,
     "2026-12-31": 8333,
-    "2027-01-01": 8335
+    "2027-01-01": 8335,
+    "2027-01-02": 8335
    },
    "trend": null
   },
@@ -21358,7 +21979,8 @@ window.TOPREPO={
     "2026-12-29": 6872,
     "2026-12-30": 6874,
     "2026-12-31": 6874,
-    "2027-01-01": 6878
+    "2027-01-01": 6878,
+    "2027-01-02": 6881
    },
    "trend": null
   },
@@ -21394,7 +22016,8 @@ window.TOPREPO={
     "2026-12-29": 6622,
     "2026-12-30": 6630,
     "2026-12-31": 6635,
-    "2027-01-01": 6640
+    "2027-01-01": 6640,
+    "2027-01-02": 6642
    },
    "trend": null
   },
@@ -21428,7 +22051,8 @@ window.TOPREPO={
     "2026-12-29": 5217,
     "2026-12-30": 5220,
     "2026-12-31": 5220,
-    "2027-01-01": 5220
+    "2027-01-01": 5220,
+    "2027-01-02": 5222
    },
    "trend": null
   },
@@ -21457,7 +22081,8 @@ window.TOPREPO={
     "2026-12-29": 4606,
     "2026-12-30": 4606,
     "2026-12-31": 4609,
-    "2027-01-01": 4611
+    "2027-01-01": 4611,
+    "2027-01-02": 4612
    },
    "trend": null
   },
@@ -21487,7 +22112,8 @@ window.TOPREPO={
     "2026-12-29": 3960,
     "2026-12-30": 3962,
     "2026-12-31": 3964,
-    "2027-01-01": 3965
+    "2027-01-01": 3965,
+    "2027-01-02": 3965
    },
    "trend": null
   },
@@ -21521,7 +22147,8 @@ window.TOPREPO={
     "2026-12-29": 3304,
     "2026-12-30": 3309,
     "2026-12-31": 3311,
-    "2027-01-01": 3315
+    "2027-01-01": 3315,
+    "2027-01-02": 3315
    },
    "trend": null
   },
@@ -21550,7 +22177,8 @@ window.TOPREPO={
     "2026-12-29": 3148,
     "2026-12-30": 3148,
     "2026-12-31": 3149,
-    "2027-01-01": 3149
+    "2027-01-01": 3149,
+    "2027-01-02": 3149
    },
    "trend": null
   },
@@ -21579,7 +22207,8 @@ window.TOPREPO={
     "2026-12-29": 2934,
     "2026-12-30": 2936,
     "2026-12-31": 2936,
-    "2027-01-01": 2938
+    "2027-01-01": 2938,
+    "2027-01-02": 2939
    },
    "trend": null
   },
@@ -21613,7 +22242,8 @@ window.TOPREPO={
     "2026-12-29": 2286,
     "2026-12-30": 2291,
     "2026-12-31": 2365,
-    "2027-01-01": 2391
+    "2027-01-01": 2391,
+    "2027-01-02": 2401
    },
    "trend": null
   },
@@ -21646,7 +22276,8 @@ window.TOPREPO={
     "2026-12-29": 2020,
     "2026-12-30": 2020,
     "2026-12-31": 2021,
-    "2027-01-01": 2022
+    "2027-01-01": 2022,
+    "2027-01-02": 2022
    },
    "trend": null
   },
@@ -21674,7 +22305,8 @@ window.TOPREPO={
     "2026-12-29": 1938,
     "2026-12-30": 1938,
     "2026-12-31": 1938,
-    "2027-01-01": 1938
+    "2027-01-01": 1938,
+    "2027-01-02": 1938
    },
    "trend": null
   },
@@ -21715,7 +22347,8 @@ window.TOPREPO={
     "2026-12-29": 1902,
     "2026-12-30": 1903,
     "2026-12-31": 1903,
-    "2027-01-01": 1903
+    "2027-01-01": 1903,
+    "2027-01-02": 1903
    },
    "trend": null
   },
@@ -21752,7 +22385,8 @@ window.TOPREPO={
     "2026-12-29": 1609,
     "2026-12-30": 1699,
     "2026-12-31": 1755,
-    "2027-01-01": 1798
+    "2027-01-01": 1798,
+    "2027-01-02": 1815
    },
    "trend": null
   },
@@ -21784,7 +22418,8 @@ window.TOPREPO={
     "2026-12-29": 1695,
     "2026-12-30": 1695,
     "2026-12-31": 1696,
-    "2027-01-01": 1696
+    "2027-01-01": 1696,
+    "2027-01-02": 1696
    },
    "trend": null
   },
@@ -21816,7 +22451,8 @@ window.TOPREPO={
     "2026-12-29": 1656,
     "2026-12-30": 1656,
     "2026-12-31": 1655,
-    "2027-01-01": 1655
+    "2027-01-01": 1655,
+    "2027-01-02": 1655
    },
    "trend": null
   },
@@ -21846,7 +22482,8 @@ window.TOPREPO={
     "2026-12-29": 1437,
     "2026-12-30": 1436,
     "2026-12-31": 1436,
-    "2027-01-01": 1436
+    "2027-01-01": 1436,
+    "2027-01-02": 1436
    },
    "trend": null
   },
@@ -21887,7 +22524,8 @@ window.TOPREPO={
     "2026-12-29": 1303,
     "2026-12-30": 1303,
     "2026-12-31": 1303,
-    "2027-01-01": 1305
+    "2027-01-01": 1305,
+    "2027-01-02": 1305
    },
    "trend": null
   },
@@ -21918,7 +22556,8 @@ window.TOPREPO={
     "2026-12-29": 1297,
     "2026-12-30": 1297,
     "2026-12-31": 1297,
-    "2027-01-01": 1297
+    "2027-01-01": 1297,
+    "2027-01-02": 1296
    },
    "trend": null
   },
@@ -21949,7 +22588,8 @@ window.TOPREPO={
     "2026-12-29": 1284,
     "2026-12-30": 1284,
     "2026-12-31": 1284,
-    "2027-01-01": 1284
+    "2027-01-01": 1284,
+    "2027-01-02": 1284
    },
    "trend": null
   },
@@ -21978,7 +22618,8 @@ window.TOPREPO={
     "2026-12-29": 1141,
     "2026-12-30": 1141,
     "2026-12-31": 1142,
-    "2027-01-01": 1142
+    "2027-01-01": 1142,
+    "2027-01-02": 1142
    },
    "trend": null
   },
@@ -22015,7 +22656,8 @@ window.TOPREPO={
     "2026-12-29": 1128,
     "2026-12-30": 1130,
     "2026-12-31": 1136,
-    "2027-01-01": 1140
+    "2027-01-01": 1140,
+    "2027-01-02": 1142
    },
    "trend": null
   },
@@ -22055,7 +22697,8 @@ window.TOPREPO={
     "2026-12-29": 1112,
     "2026-12-30": 1111,
     "2026-12-31": 1113,
-    "2027-01-01": 1112
+    "2027-01-01": 1112,
+    "2027-01-02": 1113
    },
    "trend": null
   },
@@ -22085,7 +22728,8 @@ window.TOPREPO={
     "2026-12-29": 1083,
     "2026-12-30": 1083,
     "2026-12-31": 1083,
-    "2027-01-01": 1083
+    "2027-01-01": 1083,
+    "2027-01-02": 1083
    },
    "trend": null
   },
@@ -22117,7 +22761,8 @@ window.TOPREPO={
     "2026-12-29": 1040,
     "2026-12-30": 1041,
     "2026-12-31": 1042,
-    "2027-01-01": 1043
+    "2027-01-01": 1043,
+    "2027-01-02": 1043
    },
    "trend": null
   },
@@ -22149,7 +22794,8 @@ window.TOPREPO={
     "2026-12-29": 916,
     "2026-12-30": 916,
     "2026-12-31": 917,
-    "2027-01-01": 917
+    "2027-01-01": 917,
+    "2027-01-02": 917
    },
    "trend": null
   },
@@ -22180,7 +22826,8 @@ window.TOPREPO={
     "2026-12-29": 12177,
     "2026-12-30": 12179,
     "2026-12-31": 12180,
-    "2027-01-01": 12181
+    "2027-01-01": 12181,
+    "2027-01-02": 12184
    },
    "trend": null
   },
@@ -22213,7 +22860,8 @@ window.TOPREPO={
     "2026-12-29": 9773,
     "2026-12-30": 9773,
     "2026-12-31": 9773,
-    "2027-01-01": 9771
+    "2027-01-01": 9771,
+    "2027-01-02": 9771
    },
    "trend": null
   },
@@ -22255,7 +22903,8 @@ window.TOPREPO={
     "2026-12-29": 9545,
     "2026-12-30": 9547,
     "2026-12-31": 9545,
-    "2027-01-01": 9548
+    "2027-01-01": 9548,
+    "2027-01-02": 9546
    },
    "trend": null
   },
@@ -22286,7 +22935,8 @@ window.TOPREPO={
     "2026-12-29": 6833,
     "2026-12-30": 6841,
     "2026-12-31": 6850,
-    "2027-01-01": 6852
+    "2027-01-01": 6852,
+    "2027-01-02": 6852
    },
    "trend": null
   },
@@ -22317,7 +22967,8 @@ window.TOPREPO={
     "2026-12-29": 5348,
     "2026-12-30": 5349,
     "2026-12-31": 5350,
-    "2027-01-01": 5351
+    "2027-01-01": 5351,
+    "2027-01-02": 5355
    },
    "trend": null
   },
@@ -22349,7 +23000,8 @@ window.TOPREPO={
     "2026-12-29": 5227,
     "2026-12-30": 5228,
     "2026-12-31": 5229,
-    "2027-01-01": 5229
+    "2027-01-01": 5229,
+    "2027-01-02": 5229
    },
    "trend": null
   },
@@ -22380,7 +23032,8 @@ window.TOPREPO={
     "2026-12-29": 4881,
     "2026-12-30": 4881,
     "2026-12-31": 4881,
-    "2027-01-01": 4880
+    "2027-01-01": 4880,
+    "2027-01-02": 4880
    },
    "trend": null
   },
@@ -22414,7 +23067,8 @@ window.TOPREPO={
     "2026-12-29": 4260,
     "2026-12-30": 4260,
     "2026-12-31": 4260,
-    "2027-01-01": 4260
+    "2027-01-01": 4260,
+    "2027-01-02": 4261
    },
    "trend": null
   },
@@ -22455,7 +23109,8 @@ window.TOPREPO={
     "2026-12-29": 3737,
     "2026-12-30": 3737,
     "2026-12-31": 3737,
-    "2027-01-01": 3737
+    "2027-01-01": 3737,
+    "2027-01-02": 3738
    },
    "trend": null
   },
@@ -22490,7 +23145,8 @@ window.TOPREPO={
     "2026-12-29": 2443,
     "2026-12-30": 2443,
     "2026-12-31": 2442,
-    "2027-01-01": 2442
+    "2027-01-01": 2442,
+    "2027-01-02": 2443
    },
    "trend": null
   },
@@ -22528,7 +23184,8 @@ window.TOPREPO={
     "2026-12-29": 1905,
     "2026-12-30": 1905,
     "2026-12-31": 1907,
-    "2027-01-01": 1909
+    "2027-01-01": 1909,
+    "2027-01-02": 1909
    },
    "trend": null
   },
@@ -22569,7 +23226,8 @@ window.TOPREPO={
     "2026-12-29": 1905,
     "2026-12-30": 1906,
     "2026-12-31": 1908,
-    "2027-01-01": 1908
+    "2027-01-01": 1908,
+    "2027-01-02": 1909
    },
    "trend": null
   },
@@ -22599,7 +23257,8 @@ window.TOPREPO={
     "2026-12-29": 949,
     "2026-12-30": 949,
     "2026-12-31": 949,
-    "2027-01-01": 949
+    "2027-01-01": 949,
+    "2027-01-02": 949
    },
    "trend": null
   },
@@ -22637,7 +23296,8 @@ window.TOPREPO={
     "2026-12-29": 906,
     "2026-12-30": 906,
     "2026-12-31": 906,
-    "2027-01-01": 906
+    "2027-01-01": 906,
+    "2027-01-02": 906
    },
    "trend": null
   },
@@ -22678,7 +23338,8 @@ window.TOPREPO={
     "2026-12-29": 359,
     "2026-12-30": 359,
     "2026-12-31": 359,
-    "2027-01-01": 359
+    "2027-01-01": 359,
+    "2027-01-02": 359
    },
    "trend": null
   },
@@ -22718,7 +23379,8 @@ window.TOPREPO={
     "2026-12-29": 358,
     "2026-12-30": 358,
     "2026-12-31": 358,
-    "2027-01-01": 358
+    "2027-01-01": 358,
+    "2027-01-02": 359
    },
    "trend": null
   },
@@ -22757,7 +23419,8 @@ window.TOPREPO={
     "2026-12-29": 355,
     "2026-12-30": 355,
     "2026-12-31": 355,
-    "2027-01-01": 355
+    "2027-01-01": 355,
+    "2027-01-02": 355
    },
    "trend": null
   },
@@ -22792,7 +23455,8 @@ window.TOPREPO={
     "2026-12-29": 320,
     "2026-12-30": 320,
     "2026-12-31": 320,
-    "2027-01-01": 320
+    "2027-01-01": 320,
+    "2027-01-02": 320
    },
    "trend": null
   },
@@ -22829,7 +23493,8 @@ window.TOPREPO={
     "2026-12-29": 272,
     "2026-12-30": 272,
     "2026-12-31": 272,
-    "2027-01-01": 272
+    "2027-01-01": 272,
+    "2027-01-02": 272
    },
    "trend": null
   },
@@ -22870,7 +23535,8 @@ window.TOPREPO={
     "2026-12-29": 267,
     "2026-12-30": 267,
     "2026-12-31": 267,
-    "2027-01-01": 268
+    "2027-01-01": 268,
+    "2027-01-02": 268
    },
    "trend": null
   },
@@ -22905,7 +23571,8 @@ window.TOPREPO={
     "2026-12-29": 251,
     "2026-12-30": 251,
     "2026-12-31": 251,
-    "2027-01-01": 251
+    "2027-01-01": 251,
+    "2027-01-02": 251
    },
    "trend": null
   },
@@ -22937,7 +23604,8 @@ window.TOPREPO={
     "2026-12-29": 240,
     "2026-12-30": 240,
     "2026-12-31": 241,
-    "2027-01-01": 241
+    "2027-01-01": 241,
+    "2027-01-02": 241
    },
    "trend": null
   },
@@ -22973,7 +23641,8 @@ window.TOPREPO={
     "2026-12-29": 235,
     "2026-12-30": 235,
     "2026-12-31": 235,
-    "2027-01-01": 235
+    "2027-01-01": 235,
+    "2027-01-02": 235
    },
    "trend": null
   },
@@ -23016,7 +23685,8 @@ window.TOPREPO={
     "2026-12-29": 233,
     "2026-12-30": 233,
     "2026-12-31": 233,
-    "2027-01-01": 233
+    "2027-01-01": 233,
+    "2027-01-02": 233
    },
    "trend": null
   },
@@ -23046,7 +23716,8 @@ window.TOPREPO={
     "2026-12-29": 231,
     "2026-12-30": 231,
     "2026-12-31": 231,
-    "2027-01-01": 231
+    "2027-01-01": 231,
+    "2027-01-02": 231
    },
    "trend": null
   },
@@ -23081,7 +23752,8 @@ window.TOPREPO={
     "2026-12-29": 220,
     "2026-12-30": 220,
     "2026-12-31": 220,
-    "2027-01-01": 220
+    "2027-01-01": 220,
+    "2027-01-02": 220
    },
    "trend": null
   },
@@ -23120,7 +23792,8 @@ window.TOPREPO={
     "2026-12-29": 212,
     "2026-12-30": 212,
     "2026-12-31": 212,
-    "2027-01-01": 212
+    "2027-01-01": 212,
+    "2027-01-02": 212
    },
    "trend": null
   },
@@ -23154,7 +23827,8 @@ window.TOPREPO={
     "2026-12-29": 196,
     "2026-12-30": 196,
     "2026-12-31": 195,
-    "2027-01-01": 195
+    "2027-01-01": 195,
+    "2027-01-02": 195
    },
    "trend": null
   },
@@ -23187,7 +23861,8 @@ window.TOPREPO={
     "2026-12-29": 190,
     "2026-12-30": 190,
     "2026-12-31": 190,
-    "2027-01-01": 190
+    "2027-01-01": 190,
+    "2027-01-02": 190
    },
    "trend": null
   },
@@ -23220,7 +23895,8 @@ window.TOPREPO={
     "2026-12-29": 179,
     "2026-12-30": 179,
     "2026-12-31": 179,
-    "2027-01-01": 179
+    "2027-01-01": 179,
+    "2027-01-02": 179
    },
    "trend": null
   },
@@ -23259,7 +23935,8 @@ window.TOPREPO={
     "2026-12-29": 175,
     "2026-12-30": 175,
     "2026-12-31": 175,
-    "2027-01-01": 175
+    "2027-01-01": 175,
+    "2027-01-02": 175
    },
    "trend": null
   },
@@ -23294,7 +23971,8 @@ window.TOPREPO={
     "2026-12-29": 172,
     "2026-12-30": 172,
     "2026-12-31": 172,
-    "2027-01-01": 172
+    "2027-01-01": 172,
+    "2027-01-02": 172
    },
    "trend": null
   },
@@ -23326,7 +24004,8 @@ window.TOPREPO={
     "2026-12-29": 153,
     "2026-12-30": 153,
     "2026-12-31": 153,
-    "2027-01-01": 153
+    "2027-01-01": 153,
+    "2027-01-02": 153
    },
    "trend": null
   },
@@ -23362,7 +24041,8 @@ window.TOPREPO={
     "2026-12-29": 152,
     "2026-12-30": 152,
     "2026-12-31": 152,
-    "2027-01-01": 152
+    "2027-01-01": 152,
+    "2027-01-02": 152
    },
    "trend": null
   },
@@ -23398,7 +24078,8 @@ window.TOPREPO={
     "2026-12-29": 151,
     "2026-12-30": 151,
     "2026-12-31": 151,
-    "2027-01-01": 151
+    "2027-01-01": 151,
+    "2027-01-02": 151
    },
    "trend": null
   },
@@ -23432,7 +24113,8 @@ window.TOPREPO={
     "2026-12-29": 142,
     "2026-12-30": 142,
     "2026-12-31": 142,
-    "2027-01-01": 142
+    "2027-01-01": 142,
+    "2027-01-02": 142
    },
    "trend": null
   },
@@ -23470,7 +24152,8 @@ window.TOPREPO={
     "2026-12-29": 141,
     "2026-12-30": 141,
     "2026-12-31": 141,
-    "2027-01-01": 141
+    "2027-01-01": 141,
+    "2027-01-02": 141
    },
    "trend": null
   },
@@ -23500,7 +24183,8 @@ window.TOPREPO={
     "2026-12-29": 132,
     "2026-12-30": 132,
     "2026-12-31": 132,
-    "2027-01-01": 132
+    "2027-01-01": 132,
+    "2027-01-02": 132
    },
    "trend": null
   },
@@ -23534,7 +24218,8 @@ window.TOPREPO={
     "2026-12-29": 121,
     "2026-12-30": 121,
     "2026-12-31": 121,
-    "2027-01-01": 122
+    "2027-01-01": 122,
+    "2027-01-02": 122
    },
    "trend": null
   },
@@ -23575,7 +24260,8 @@ window.TOPREPO={
     "2026-12-29": 2445,
     "2026-12-30": 2444,
     "2026-12-31": 2444,
-    "2027-01-01": 2445
+    "2027-01-01": 2445,
+    "2027-01-02": 2445
    },
    "trend": null
   },
@@ -23616,7 +24302,8 @@ window.TOPREPO={
     "2026-12-29": 2289,
     "2026-12-30": 2293,
     "2026-12-31": 2294,
-    "2027-01-01": 2294
+    "2027-01-01": 2294,
+    "2027-01-02": 2294
    },
    "trend": null
   },
@@ -23648,7 +24335,8 @@ window.TOPREPO={
     "2026-12-29": 1760,
     "2026-12-30": 1761,
     "2026-12-31": 1761,
-    "2027-01-01": 1760
+    "2027-01-01": 1760,
+    "2027-01-02": 1760
    },
    "trend": null
   },
@@ -23681,7 +24369,8 @@ window.TOPREPO={
     "2026-12-29": 1732,
     "2026-12-30": 1732,
     "2026-12-31": 1732,
-    "2027-01-01": 1732
+    "2027-01-01": 1732,
+    "2027-01-02": 1733
    },
    "trend": null
   },
@@ -23713,7 +24402,8 @@ window.TOPREPO={
     "2026-12-29": 1275,
     "2026-12-30": 1275,
     "2026-12-31": 1275,
-    "2027-01-01": 1274
+    "2027-01-01": 1274,
+    "2027-01-02": 1274
    },
    "trend": null
   },
@@ -23754,7 +24444,8 @@ window.TOPREPO={
     "2026-12-29": 1050,
     "2026-12-30": 1050,
     "2026-12-31": 1051,
-    "2027-01-01": 1051
+    "2027-01-01": 1051,
+    "2027-01-02": 1051
    },
    "trend": null
   },
@@ -23796,7 +24487,8 @@ window.TOPREPO={
     "2026-12-29": 991,
     "2026-12-30": 995,
     "2026-12-31": 995,
-    "2027-01-01": 995
+    "2027-01-01": 995,
+    "2027-01-02": 995
    },
    "trend": null
   },
@@ -23839,7 +24531,8 @@ window.TOPREPO={
     "2026-12-29": 899,
     "2026-12-30": 904,
     "2026-12-31": 910,
-    "2027-01-01": 916
+    "2027-01-01": 916,
+    "2027-01-02": 921
    },
    "trend": null
   },
@@ -23871,7 +24564,8 @@ window.TOPREPO={
     "2026-12-29": 802,
     "2026-12-30": 802,
     "2026-12-31": 803,
-    "2027-01-01": 803
+    "2027-01-01": 803,
+    "2027-01-02": 803
    },
    "trend": null
   },
@@ -23912,7 +24606,8 @@ window.TOPREPO={
     "2026-12-29": 733,
     "2026-12-30": 733,
     "2026-12-31": 733,
-    "2027-01-01": 733
+    "2027-01-01": 733,
+    "2027-01-02": 733
    },
    "trend": null
   },
@@ -23954,7 +24649,8 @@ window.TOPREPO={
     "2026-12-29": 465,
     "2026-12-30": 465,
     "2026-12-31": 465,
-    "2027-01-01": 465
+    "2027-01-01": 465,
+    "2027-01-02": 465
    },
    "trend": null
   },
@@ -23997,7 +24693,8 @@ window.TOPREPO={
     "2026-12-29": 345,
     "2026-12-30": 345,
     "2026-12-31": 345,
-    "2027-01-01": 345
+    "2027-01-01": 345,
+    "2027-01-02": 345
    },
    "trend": null
   },
@@ -24029,7 +24726,8 @@ window.TOPREPO={
     "2026-12-29": 293,
     "2026-12-30": 292,
     "2026-12-31": 292,
-    "2027-01-01": 293
+    "2027-01-01": 293,
+    "2027-01-02": 293
    },
    "trend": null
   },
@@ -24070,7 +24768,8 @@ window.TOPREPO={
     "2026-12-29": 284,
     "2026-12-30": 284,
     "2026-12-31": 284,
-    "2027-01-01": 284
+    "2027-01-01": 284,
+    "2027-01-02": 285
    },
    "trend": null
   },
@@ -24102,7 +24801,8 @@ window.TOPREPO={
     "2026-12-29": 271,
     "2026-12-30": 271,
     "2026-12-31": 271,
-    "2027-01-01": 271
+    "2027-01-01": 271,
+    "2027-01-02": 271
    },
    "trend": null
   },
@@ -24135,7 +24835,8 @@ window.TOPREPO={
     "2026-12-29": 260,
     "2026-12-30": 260,
     "2026-12-31": 260,
-    "2027-01-01": 260
+    "2027-01-01": 260,
+    "2027-01-02": 260
    },
    "trend": null
   },
@@ -24169,7 +24870,8 @@ window.TOPREPO={
     "2026-12-29": 242,
     "2026-12-30": 242,
     "2026-12-31": 242,
-    "2027-01-01": 242
+    "2027-01-01": 242,
+    "2027-01-02": 243
    },
    "trend": null
   },
@@ -24205,7 +24907,8 @@ window.TOPREPO={
     "2026-12-29": 206,
     "2026-12-30": 206,
     "2026-12-31": 206,
-    "2027-01-01": 206
+    "2027-01-01": 206,
+    "2027-01-02": 206
    },
    "trend": null
   },
@@ -24231,7 +24934,8 @@ window.TOPREPO={
    ],
    "history": {
     "2026-12-31": 196,
-    "2027-01-01": 196
+    "2027-01-01": 196,
+    "2027-01-02": 196
    },
    "trend": null
   },
@@ -24273,7 +24977,8 @@ window.TOPREPO={
     "2026-12-29": 10919,
     "2026-12-30": 10920,
     "2026-12-31": 10920,
-    "2027-01-01": 10918
+    "2027-01-01": 10918,
+    "2027-01-02": 10919
    },
    "trend": null
   },
@@ -24314,7 +25019,8 @@ window.TOPREPO={
     "2026-12-29": 3806,
     "2026-12-30": 3807,
     "2026-12-31": 3809,
-    "2027-01-01": 3812
+    "2027-01-01": 3812,
+    "2027-01-02": 3813
    },
    "trend": null
   },
@@ -24351,7 +25057,8 @@ window.TOPREPO={
     "2026-12-29": 3435,
     "2026-12-30": 3448,
     "2026-12-31": 3456,
-    "2027-01-01": 3465
+    "2027-01-01": 3465,
+    "2027-01-02": 3472
    },
    "trend": null
   },
@@ -24380,7 +25087,8 @@ window.TOPREPO={
     "2026-12-29": 3392,
     "2026-12-30": 3398,
     "2026-12-31": 3399,
-    "2027-01-01": 3400
+    "2027-01-01": 3400,
+    "2027-01-02": 3408
    },
    "trend": null
   },
@@ -24422,7 +25130,8 @@ window.TOPREPO={
     "2026-12-29": 2400,
     "2026-12-30": 2399,
     "2026-12-31": 2400,
-    "2027-01-01": 2402
+    "2027-01-01": 2402,
+    "2027-01-02": 2406
    },
    "trend": null
   },
@@ -24460,7 +25169,8 @@ window.TOPREPO={
     "2026-12-29": 1725,
     "2026-12-30": 1725,
     "2026-12-31": 1727,
-    "2027-01-01": 1727
+    "2027-01-01": 1727,
+    "2027-01-02": 1726
    },
    "trend": null
   },
@@ -24499,7 +25209,8 @@ window.TOPREPO={
     "2026-12-29": 1590,
     "2026-12-30": 1590,
     "2026-12-31": 1590,
-    "2027-01-01": 1590
+    "2027-01-01": 1590,
+    "2027-01-02": 1590
    },
    "trend": null
   },
@@ -24528,7 +25239,8 @@ window.TOPREPO={
     "2026-12-29": 1121,
     "2026-12-30": 1122,
     "2026-12-31": 1122,
-    "2027-01-01": 1122
+    "2027-01-01": 1122,
+    "2027-01-02": 1123
    },
    "trend": null
   },
@@ -24562,7 +25274,8 @@ window.TOPREPO={
     "2026-12-29": 1019,
     "2026-12-30": 1023,
     "2026-12-31": 1025,
-    "2027-01-01": 1024
+    "2027-01-01": 1024,
+    "2027-01-02": 1028
    },
    "trend": null
   },
@@ -24598,7 +25311,8 @@ window.TOPREPO={
     "2026-12-29": 949,
     "2026-12-30": 951,
     "2026-12-31": 952,
-    "2027-01-01": 952
+    "2027-01-01": 952,
+    "2027-01-02": 953
    },
    "trend": null
   },
@@ -24630,79 +25344,8 @@ window.TOPREPO={
     "2026-12-29": 906,
     "2026-12-30": 908,
     "2026-12-31": 908,
-    "2027-01-01": 910
-   },
-   "trend": null
-  },
-  {
-   "id": "R_kgDOH5kHmA",
-   "name": "robot-descriptions/robot_descriptions.py",
-   "desc": "Access 220+ robot descriptions from the main Python robotics frameworks",
-   "topics": [
-    "robot",
-    "robot-description",
-    "robot-model",
-    "urdf",
-    "urdf-descriptions",
-    "urdf-models",
-    "mjcf-descriptions",
-    "xacro-descriptions"
-   ],
-   "lang": "Python",
-   "country": "Chưa rõ",
-   "cats": [
-    "Robots"
-   ],
-   "history": {
-    "2026-12-22": 868,
-    "2026-12-23": 868,
-    "2026-12-24": 869,
-    "2026-12-25": 870,
-    "2026-12-26": 870,
-    "2026-12-27": 870,
-    "2026-12-28": 870,
-    "2026-12-29": 870,
-    "2026-12-30": 870,
-    "2026-12-31": 870,
-    "2027-01-01": 870
-   },
-   "trend": null
-  },
-  {
-   "id": "R_kgDOWSWMGQ",
-   "name": "Lokesh-systems/rob-papen-rp-verb-2",
-   "desc": "For sound designers and mix engineers, Rob Papen RP Verb 2 is the effects plugin that builds reverb and modulation spaces on Windows tracks.",
-   "topics": [
-    "sound-design",
-    "vst3",
-    "rob-papen-rp-verb-2-2026",
-    "rob-papen-rp-verb-2-mixing",
-    "rob-papen-rp-verb-2-pc",
-    "rob-papen-rp-verb-2-plugin",
-    "rob-papen-rp-verb-2-pro",
-    "rob-papen-rp-verb-2-review",
-    "rob-papen-rp-verb-2-studio",
-    "rob-papen-rp-verb-2-tutorial",
-    "android",
-    "animation",
-    "go",
-    "rob",
-    "rob-papen-predator-2-tutorial"
-   ],
-   "lang": "Rust",
-   "country": "Chưa rõ",
-   "cats": [
-    "Robots"
-   ],
-   "history": {
-    "2026-12-25": 351,
-    "2026-12-26": 390,
-    "2026-12-27": 508,
-    "2026-12-28": 623,
-    "2026-12-29": 669,
-    "2026-12-30": 700,
-    "2026-12-31": 767,
-    "2027-01-01": 777
+    "2027-01-01": 910,
+    "2027-01-02": 912
    },
    "trend": null
   },
@@ -24740,7 +25383,82 @@ window.TOPREPO={
     "2026-12-29": 663,
     "2026-12-30": 687,
     "2026-12-31": 762,
-    "2027-01-01": 774
+    "2027-01-01": 774,
+    "2027-01-02": 874
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOWSWMGQ",
+   "name": "Lokesh-systems/rob-papen-rp-verb-2",
+   "desc": "For sound designers and mix engineers, Rob Papen RP Verb 2 is the effects plugin that builds reverb and modulation spaces on Windows tracks.",
+   "topics": [
+    "sound-design",
+    "vst3",
+    "rob-papen-rp-verb-2-2026",
+    "rob-papen-rp-verb-2-mixing",
+    "rob-papen-rp-verb-2-pc",
+    "rob-papen-rp-verb-2-plugin",
+    "rob-papen-rp-verb-2-pro",
+    "rob-papen-rp-verb-2-review",
+    "rob-papen-rp-verb-2-studio",
+    "rob-papen-rp-verb-2-tutorial",
+    "android",
+    "animation",
+    "go",
+    "rob",
+    "rob-papen-predator-2-tutorial"
+   ],
+   "lang": "Rust",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-25": 351,
+    "2026-12-26": 390,
+    "2026-12-27": 508,
+    "2026-12-28": 623,
+    "2026-12-29": 669,
+    "2026-12-30": 700,
+    "2026-12-31": 767,
+    "2027-01-01": 777,
+    "2027-01-02": 872
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOH5kHmA",
+   "name": "robot-descriptions/robot_descriptions.py",
+   "desc": "Access 220+ robot descriptions from the main Python robotics frameworks",
+   "topics": [
+    "robot",
+    "robot-description",
+    "robot-model",
+    "urdf",
+    "urdf-descriptions",
+    "urdf-models",
+    "mjcf-descriptions",
+    "xacro-descriptions"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 868,
+    "2026-12-23": 868,
+    "2026-12-24": 869,
+    "2026-12-25": 870,
+    "2026-12-26": 870,
+    "2026-12-27": 870,
+    "2026-12-28": 870,
+    "2026-12-29": 870,
+    "2026-12-30": 870,
+    "2026-12-31": 870,
+    "2027-01-01": 870,
+    "2027-01-02": 870
    },
    "trend": null
   },
@@ -24776,7 +25494,8 @@ window.TOPREPO={
     "2026-12-29": 658,
     "2026-12-30": 680,
     "2026-12-31": 748,
-    "2027-01-01": 755
+    "2027-01-01": 755,
+    "2027-01-02": 856
    },
    "trend": null
   },
@@ -24814,7 +25533,8 @@ window.TOPREPO={
     "2026-12-29": 682,
     "2026-12-30": 682,
     "2026-12-31": 682,
-    "2027-01-01": 682
+    "2027-01-01": 682,
+    "2027-01-02": 683
    },
    "trend": null
   },
@@ -24853,7 +25573,8 @@ window.TOPREPO={
     "2026-12-29": 659,
     "2026-12-30": 661,
     "2026-12-31": 661,
-    "2027-01-01": 661
+    "2027-01-01": 661,
+    "2027-01-02": 661
    },
    "trend": null
   },
@@ -24894,7 +25615,8 @@ window.TOPREPO={
     "2026-12-29": 640,
     "2026-12-30": 640,
     "2026-12-31": 639,
-    "2027-01-01": 639
+    "2027-01-01": 639,
+    "2027-01-02": 639
    },
    "trend": null
   },
@@ -24935,7 +25657,8 @@ window.TOPREPO={
     "2026-12-29": 627,
     "2026-12-30": 627,
     "2026-12-31": 627,
-    "2027-01-01": 627
+    "2027-01-01": 627,
+    "2027-01-02": 627
    },
    "trend": null
   },
@@ -24971,7 +25694,8 @@ window.TOPREPO={
     "2026-12-29": 616,
     "2026-12-30": 616,
     "2026-12-31": 616,
-    "2027-01-01": 616
+    "2027-01-01": 616,
+    "2027-01-02": 616
    },
    "trend": null
   },
@@ -25011,7 +25735,8 @@ window.TOPREPO={
     "2026-12-29": 607,
     "2026-12-30": 607,
     "2026-12-31": 606,
-    "2027-01-01": 606
+    "2027-01-01": 606,
+    "2027-01-02": 606
    },
    "trend": null
   },
@@ -25048,7 +25773,8 @@ window.TOPREPO={
     "2026-12-29": 601,
     "2026-12-30": 601,
     "2026-12-31": 601,
-    "2027-01-01": 601
+    "2027-01-01": 601,
+    "2027-01-02": 601
    },
    "trend": null
   },
@@ -25087,7 +25813,8 @@ window.TOPREPO={
     "2026-12-29": 556,
     "2026-12-30": 556,
     "2026-12-31": 558,
-    "2027-01-01": 558
+    "2027-01-01": 558,
+    "2027-01-02": 558
    },
    "trend": null
   },
@@ -25117,7 +25844,8 @@ window.TOPREPO={
     "2026-12-29": 511,
     "2026-12-30": 511,
     "2026-12-31": 511,
-    "2027-01-01": 511
+    "2027-01-01": 511,
+    "2027-01-02": 511
    },
    "trend": null
   },
@@ -25147,7 +25875,8 @@ window.TOPREPO={
     "2026-12-29": 509,
     "2026-12-30": 510,
     "2026-12-31": 510,
-    "2027-01-01": 509
+    "2027-01-01": 509,
+    "2027-01-02": 509
    },
    "trend": null
   },
@@ -25182,7 +25911,8 @@ window.TOPREPO={
     "2026-12-29": 506,
     "2026-12-30": 506,
     "2026-12-31": 506,
-    "2027-01-01": 506
+    "2027-01-01": 506,
+    "2027-01-02": 506
    },
    "trend": null
   },
@@ -25215,7 +25945,8 @@ window.TOPREPO={
     "2026-12-29": 501,
     "2026-12-30": 499,
     "2026-12-31": 501,
-    "2027-01-01": 501
+    "2027-01-01": 501,
+    "2027-01-02": 502
    },
    "trend": null
   },
@@ -25248,7 +25979,8 @@ window.TOPREPO={
     "2026-12-29": 436,
     "2026-12-30": 436,
     "2026-12-31": 436,
-    "2027-01-01": 436
+    "2027-01-01": 436,
+    "2027-01-02": 437
    },
    "trend": null
   },
@@ -25283,7 +26015,8 @@ window.TOPREPO={
     "2026-12-29": 420,
     "2026-12-30": 421,
     "2026-12-31": 421,
-    "2027-01-01": 421
+    "2027-01-01": 421,
+    "2027-01-02": 421
    },
    "trend": null
   },
@@ -25325,7 +26058,8 @@ window.TOPREPO={
     "2026-12-29": 411,
     "2026-12-30": 411,
     "2026-12-31": 411,
-    "2027-01-01": 411
+    "2027-01-01": 411,
+    "2027-01-02": 411
    },
    "trend": null
   },
@@ -25358,7 +26092,8 @@ window.TOPREPO={
     "2026-12-29": 400,
     "2026-12-30": 400,
     "2026-12-31": 400,
-    "2027-01-01": 400
+    "2027-01-01": 400,
+    "2027-01-02": 400
    },
    "trend": null
   },
@@ -25399,7 +26134,257 @@ window.TOPREPO={
     "2026-12-29": 382,
     "2026-12-30": 382,
     "2026-12-31": 382,
-    "2027-01-01": 382
+    "2027-01-01": 382,
+    "2027-01-02": 382
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOSK6S5Q",
+   "name": "0x0funky/agent-sprite-forge",
+   "desc": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
+   "topics": [
+    "agent-skills",
+    "codex",
+    "pixel-art",
+    "sprite-generator",
+    "claude-code",
+    "grok-build",
+    "antigravity",
+    "gemini",
+    "grok",
+    "2d-game",
+    "claude-skills",
+    "game-assets",
+    "game-development",
+    "gamedev",
+    "godot"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "Khác"
+   ],
+   "history": {
+    "2026-12-26": 7361,
+    "2026-12-27": 7954,
+    "2026-12-28": 8863,
+    "2026-12-29": 10790,
+    "2026-12-30": 12902,
+    "2026-12-31": 14712,
+    "2027-01-01": 15892,
+    "2027-01-02": 16666
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOLZpAvQ",
+   "name": "opendatalab/MinerU",
+   "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "topics": [
+    "extract-data",
+    "layout-analysis",
+    "ocr",
+    "parser",
+    "pdf",
+    "pdf-converter",
+    "python",
+    "document-analysis",
+    "pdf-parser",
+    "pdf-extractor-llm",
+    "pdf-extractor-pretrain",
+    "pdf-extractor-rag",
+    "ai4science",
+    "docx",
+    "pptx"
+   ],
+   "lang": "Python",
+   "country": "Trung Quốc",
+   "cats": [
+    "LLM",
+    "RAG"
+   ],
+   "history": {
+    "2026-12-27": 86200,
+    "2026-12-28": 87071,
+    "2026-12-29": 88345,
+    "2026-12-30": 89025,
+    "2026-12-31": 89651,
+    "2027-01-01": 90526,
+    "2027-01-02": 90994
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOVOrBtQ",
+   "name": "shinyobjectz/raea",
+   "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+   "topics": [
+    "agent-skills",
+    "bevy",
+    "claude-code",
+    "game-engine",
+    "gpu",
+    "motion-graphics",
+    "react",
+    "rust",
+    "typescript",
+    "video-editing",
+    "3d",
+    "ai-agents",
+    "ai-video",
+    "linux",
+    "macos"
+   ],
+   "lang": "TypeScript",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "Video"
+   ],
+   "history": {
+    "2026-12-30": 7688,
+    "2026-12-31": 8754,
+    "2027-01-01": 9486,
+    "2027-01-02": 10272
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk0MDk2MzcwOQ==",
+   "name": "cookpete/react-player",
+   "desc": "A React component for playing a variety of URLs, including file paths, YouTube, Facebook, Twitch, SoundCloud, Streamable, Vimeo, Wistia and DailyMotion",
+   "topics": [
+    "react",
+    "media",
+    "player",
+    "video",
+    "audio",
+    "youtube",
+    "facebook",
+    "twitch",
+    "soundcloud",
+    "streamable",
+    "vimeo",
+    "wistia",
+    "dailymotion",
+    "hls",
+    "dash"
+   ],
+   "lang": "TypeScript",
+   "country": "Anh",
+   "cats": [
+    "Giọng nói",
+    "Video"
+   ],
+   "history": {
+    "2026-12-22": 10301,
+    "2026-12-23": 10301,
+    "2026-12-24": 10303,
+    "2026-12-25": 10301,
+    "2026-12-26": 10301,
+    "2026-12-27": 10301,
+    "2026-12-28": 10301,
+    "2026-12-29": 10302,
+    "2026-12-30": 10302,
+    "2026-12-31": 10301,
+    "2027-01-01": 10301,
+    "2027-01-02": 10309
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOJOdgwQ",
+   "name": "elevenlabs/elevenlabs-python",
+   "desc": "The official Python SDK for the ElevenLabs API.",
+   "topics": [
+    "artificial-intelligence",
+    "text-to-speech",
+    "conversational-ai"
+   ],
+   "lang": "Python",
+   "country": "Chưa rõ",
+   "cats": [
+    "AI",
+    "Giọng nói"
+   ],
+   "history": {
+    "2026-12-22": 3226,
+    "2026-12-23": 3227,
+    "2026-12-24": 3229,
+    "2026-12-25": 3230,
+    "2026-12-26": 3230,
+    "2026-12-27": 3230,
+    "2026-12-28": 3231,
+    "2026-12-29": 3230,
+    "2026-12-30": 3233,
+    "2026-12-31": 3233,
+    "2027-01-01": 3234,
+    "2027-01-02": 3236
+   },
+   "trend": null
+  },
+  {
+   "id": "R_kgDOGyP-Uw",
+   "name": "googlemaps/android-maps-compose",
+   "desc": "Jetpack Compose composables for the Maps SDK for Android",
+   "topics": [
+    "android",
+    "kotlin",
+    "jetpack-compose",
+    "google-maps",
+    "maps",
+    "language-extension"
+   ],
+   "lang": "Kotlin",
+   "country": "Chưa rõ",
+   "cats": [
+    "Map"
+   ],
+   "history": {
+    "2026-12-22": 1319,
+    "2026-12-23": 1319,
+    "2026-12-24": 1319,
+    "2026-12-25": 1319,
+    "2026-12-26": 1318,
+    "2026-12-27": 1318,
+    "2026-12-28": 1318,
+    "2026-12-29": 1318,
+    "2026-12-30": 1318,
+    "2026-12-31": 1318,
+    "2027-01-01": 1318,
+    "2027-01-02": 1318
+   },
+   "trend": null
+  },
+  {
+   "id": "MDEwOlJlcG9zaXRvcnk4NjM2Mjg1Ng==",
+   "name": "borglab/gtsam",
+   "desc": "GTSAM is a library of C++ classes that implement smoothing and mapping (SAM) in robotics and vision, using factor graphs and Bayes networks as the underlying computing paradigm rather than sparse matrices.",
+   "topics": [
+    "estimation",
+    "perception",
+    "robotics",
+    "sensorfusion"
+   ],
+   "lang": "Jupyter Notebook",
+   "country": "Chưa rõ",
+   "cats": [
+    "Robots"
+   ],
+   "history": {
+    "2026-12-22": 3837,
+    "2026-12-23": 3837,
+    "2026-12-24": 3837,
+    "2026-12-25": 3838,
+    "2026-12-26": 3838,
+    "2026-12-27": 3838,
+    "2026-12-28": 3840,
+    "2026-12-29": 3842,
+    "2026-12-30": 3843,
+    "2026-12-31": 3844,
+    "2027-01-01": 3847,
+    "2027-01-02": 3848
    },
    "trend": null
   },
@@ -25415,7 +26400,8 @@ window.TOPREPO={
    ],
    "history": {
     "2026-12-31": 32546,
-    "2027-01-01": 33891
+    "2027-01-01": 33891,
+    "2027-01-02": 34371
    },
    "trend": null
   },
@@ -25438,7 +26424,8 @@ window.TOPREPO={
    "history": {
     "2026-12-30": 132954,
     "2026-12-31": 133942,
-    "2027-01-01": 134657
+    "2027-01-01": 134657,
+    "2027-01-02": 135096
    },
    "trend": null
   },
@@ -25471,7 +26458,8 @@ window.TOPREPO={
     "2026-12-29": 28287,
     "2026-12-30": 30265,
     "2026-12-31": 31998,
-    "2027-01-01": 33121
+    "2027-01-01": 33121,
+    "2027-01-02": 34135
    },
    "trend": null
   },
@@ -25489,7 +26477,8 @@ window.TOPREPO={
     "2026-12-29": 3566,
     "2026-12-30": 5084,
     "2026-12-31": 5767,
-    "2027-01-01": 5841
+    "2027-01-01": 5841,
+    "2027-01-02": 5856
    },
    "trend": null
   },
@@ -25514,7 +26503,8 @@ window.TOPREPO={
    ],
    "history": {
     "2026-12-31": 346074,
-    "2027-01-01": 346558
+    "2027-01-01": 346558,
+    "2027-01-02": 346973
    },
    "trend": null
   },
@@ -25544,7 +26534,8 @@ window.TOPREPO={
     "2026-12-29": 1708,
     "2026-12-30": 2105,
     "2026-12-31": 2781,
-    "2027-01-01": 3176
+    "2027-01-01": 3176,
+    "2027-01-02": 3344
    },
    "trend": null
   },
@@ -25560,7 +26551,8 @@ window.TOPREPO={
    ],
    "history": {
     "2026-12-31": 32872,
-    "2027-01-01": 33625
+    "2027-01-01": 33625,
+    "2027-01-02": 33832
    },
    "trend": null
   },
@@ -25593,7 +26585,8 @@ window.TOPREPO={
     "2026-12-29": 22668,
     "2026-12-30": 23703,
     "2026-12-31": 24537,
-    "2027-01-01": 24949
+    "2027-01-01": 24949,
+    "2027-01-02": 25265
    },
    "trend": null
   },
@@ -25620,7 +26613,8 @@ window.TOPREPO={
     "2026-12-29": 16102,
     "2026-12-30": 17350,
     "2026-12-31": 18781,
-    "2027-01-01": 19261
+    "2027-01-01": 19261,
+    "2027-01-02": 19605
    },
    "trend": null
   },
@@ -25662,7 +26656,8 @@ window.TOPREPO={
     "2026-12-29": 1706,
     "2026-12-30": 1707,
     "2026-12-31": 1708,
-    "2027-01-01": 1709
+    "2027-01-01": 1709,
+    "2027-01-02": 1710
    },
    "trend": null
   },
@@ -25702,7 +26697,8 @@ window.TOPREPO={
     "2026-12-29": 1593,
     "2026-12-30": 1593,
     "2026-12-31": 1595,
-    "2027-01-01": 1595
+    "2027-01-01": 1595,
+    "2027-01-02": 1595
    },
    "trend": null
   },
@@ -25739,7 +26735,8 @@ window.TOPREPO={
     "2026-12-29": 646,
     "2026-12-30": 647,
     "2026-12-31": 647,
-    "2027-01-01": 647
+    "2027-01-01": 647,
+    "2027-01-02": 647
    },
    "trend": null
   },
@@ -25780,7 +26777,8 @@ window.TOPREPO={
     "2026-12-29": 219,
     "2026-12-30": 219,
     "2026-12-31": 220,
-    "2027-01-01": 220
+    "2027-01-01": 220,
+    "2027-01-02": 220
    },
    "trend": null
   },
@@ -25807,7 +26805,8 @@ window.TOPREPO={
     "2026-12-29": 8699,
     "2026-12-30": 8937,
     "2026-12-31": 8991,
-    "2027-01-01": 9008
+    "2027-01-01": 9008,
+    "2027-01-02": 9076
    },
    "trend": null
   },
@@ -25838,7 +26837,8 @@ window.TOPREPO={
     "2026-12-29": 2614,
     "2026-12-30": 3064,
     "2026-12-31": 3184,
-    "2027-01-01": 3301
+    "2027-01-01": 3301,
+    "2027-01-02": 3415
    },
    "trend": null
   },
@@ -25864,7 +26864,8 @@ window.TOPREPO={
     "2026-12-29": 16547,
     "2026-12-30": 16886,
     "2026-12-31": 16978,
-    "2027-01-01": 17031
+    "2027-01-01": 17031,
+    "2027-01-02": 17085
    },
    "trend": null
   },
@@ -25901,50 +26902,8 @@ window.TOPREPO={
     "2026-12-29": 8944,
     "2026-12-30": 9395,
     "2026-12-31": 9600,
-    "2027-01-01": 9773
-   },
-   "trend": null
-  },
-  {
-   "id": "R_kgDOQlwGwQ",
-   "name": "digitalsamba/agent-video-toolkit",
-   "desc": "Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents",
-   "topics": [
-    "ai-video-generator",
-    "claude-code",
-    "elevenlabs",
-    "programmatic-video",
-    "remotion",
-    "text-to-speech",
-    "video-editing",
-    "video-production",
-    "agent-skills",
-    "ai-video",
-    "claude",
-    "ltx-video",
-    "text-to-video",
-    "blender",
-    "codex-cli"
-   ],
-   "lang": "Python",
-   "country": "Tây Ban Nha",
-   "cats": [
-    "AI",
-    "Giọng nói",
-    "Video"
-   ],
-   "history": {
-    "2026-12-22": 3120,
-    "2026-12-23": 3126,
-    "2026-12-24": 3140,
-    "2026-12-25": 3149,
-    "2026-12-26": 3157,
-    "2026-12-27": 3174,
-    "2026-12-28": 3193,
-    "2026-12-29": 3202,
-    "2026-12-30": 3214,
-    "2026-12-31": 3223,
-    "2027-01-01": 3227
+    "2027-01-01": 9773,
+    "2027-01-02": 9954
    },
    "trend": null
   },
@@ -25986,7 +26945,8 @@ window.TOPREPO={
     "2026-12-29": 1650,
     "2026-12-30": 1651,
     "2026-12-31": 1655,
-    "2027-01-01": 1656
+    "2027-01-01": 1656,
+    "2027-01-02": 1656
    },
    "trend": null
   },
@@ -26008,7 +26968,8 @@ window.TOPREPO={
     "2026-12-29": 11670,
     "2026-12-30": 11886,
     "2026-12-31": 12096,
-    "2027-01-01": 12269
+    "2027-01-01": 12269,
+    "2027-01-02": 12431
    },
    "trend": null
   },
@@ -26027,7 +26988,8 @@ window.TOPREPO={
     "2026-12-29": 116693,
     "2026-12-30": 116853,
     "2026-12-31": 117020,
-    "2027-01-01": 117144
+    "2027-01-01": 117144,
+    "2027-01-02": 117265
    },
    "trend": null
   },
@@ -26047,7 +27009,8 @@ window.TOPREPO={
     "2026-12-29": 9723,
     "2026-12-30": 9802,
     "2026-12-31": 9888,
-    "2027-01-01": 9939
+    "2027-01-01": 9939,
+    "2027-01-02": 9975
    },
    "trend": null
   },
@@ -26080,7 +27043,8 @@ window.TOPREPO={
     "2026-12-29": 25708,
     "2026-12-30": 25729,
     "2026-12-31": 25753,
-    "2027-01-01": 25777
+    "2027-01-01": 25777,
+    "2027-01-02": 25787
    },
    "trend": null
   },
@@ -26108,7 +27072,8 @@ window.TOPREPO={
     "2026-12-29": 1641,
     "2026-12-30": 1642,
     "2026-12-31": 1643,
-    "2027-01-01": 1643
+    "2027-01-01": 1643,
+    "2027-01-02": 1645
    },
    "trend": null
   },
@@ -26144,7 +27109,8 @@ window.TOPREPO={
     "2026-12-29": 171,
     "2026-12-30": 171,
     "2026-12-31": 171,
-    "2027-01-01": 171
+    "2027-01-01": 171,
+    "2027-01-02": 171
    },
    "trend": null
   },
@@ -26185,7 +27151,8 @@ window.TOPREPO={
     "2026-12-29": 836,
     "2026-12-30": 837,
     "2026-12-31": 837,
-    "2027-01-01": 838
+    "2027-01-01": 838,
+    "2027-01-02": 839
    },
    "trend": null
   },
@@ -26225,7 +27192,8 @@ window.TOPREPO={
     "2026-12-29": 174825,
     "2026-12-30": 175744,
     "2026-12-31": 176593,
-    "2027-01-01": 177324
+    "2027-01-01": 177324,
+    "2027-01-02": 177944
    },
    "trend": null
   },
@@ -26249,7 +27217,8 @@ window.TOPREPO={
     "2026-12-29": 14704,
     "2026-12-30": 15365,
     "2026-12-31": 16051,
-    "2027-01-01": 17234
+    "2027-01-01": 17234,
+    "2027-01-02": 18299
    },
    "trend": null
   },
@@ -26269,7 +27238,8 @@ window.TOPREPO={
     "2026-12-29": 11294,
     "2026-12-30": 11310,
     "2026-12-31": 11317,
-    "2027-01-01": 11330
+    "2027-01-01": 11330,
+    "2027-01-02": 11347
    },
    "trend": null
   },
@@ -26302,7 +27272,8 @@ window.TOPREPO={
     "2026-12-29": 28137,
     "2026-12-30": 28436,
     "2026-12-31": 28792,
-    "2027-01-01": 29137
+    "2027-01-01": 29137,
+    "2027-01-02": 29413
    },
    "trend": null
   },
@@ -26333,7 +27304,8 @@ window.TOPREPO={
     "2026-12-29": 62267,
     "2026-12-30": 62337,
     "2026-12-31": 62386,
-    "2027-01-01": 62438
+    "2027-01-01": 62438,
+    "2027-01-02": 62478
    },
    "trend": null
   },
@@ -26371,7 +27343,8 @@ window.TOPREPO={
     "2026-12-29": 7397,
     "2026-12-30": 7877,
     "2026-12-31": 8216,
-    "2027-01-01": 8490
+    "2027-01-01": 8490,
+    "2027-01-02": 8624
    },
    "trend": null
   },
@@ -26391,7 +27364,8 @@ window.TOPREPO={
     "2026-12-29": 38159,
     "2026-12-30": 38246,
     "2026-12-31": 38349,
-    "2027-01-01": 38412
+    "2027-01-01": 38412,
+    "2027-01-02": 38464
    },
    "trend": null
   },
@@ -26415,7 +27389,8 @@ window.TOPREPO={
     "2026-12-29": 7394,
     "2026-12-30": 7801,
     "2026-12-31": 7955,
-    "2027-01-01": 8068
+    "2027-01-01": 8068,
+    "2027-01-02": 8180
    },
    "trend": null
   },
@@ -26455,7 +27430,8 @@ window.TOPREPO={
     "2026-12-29": 27344,
     "2026-12-30": 27348,
     "2026-12-31": 27352,
-    "2027-01-01": 27357
+    "2027-01-01": 27357,
+    "2027-01-02": 27363
    },
    "trend": null
   },
@@ -26496,7 +27472,8 @@ window.TOPREPO={
     "2026-12-29": 2875,
     "2026-12-30": 2874,
     "2026-12-31": 2874,
-    "2027-01-01": 2874
+    "2027-01-01": 2874,
+    "2027-01-02": 2874
    },
    "trend": null
   },
@@ -26531,7 +27508,8 @@ window.TOPREPO={
     "2026-12-29": 117,
     "2026-12-30": 117,
     "2026-12-31": 117,
-    "2027-01-01": 117
+    "2027-01-01": 117,
+    "2027-01-02": 117
    },
    "trend": null
   },
@@ -26569,7 +27547,8 @@ window.TOPREPO={
     "2026-12-29": 30764,
     "2026-12-30": 30854,
     "2026-12-31": 30911,
-    "2027-01-01": 30923
+    "2027-01-01": 30923,
+    "2027-01-02": 30932
    },
    "trend": null
   },
@@ -26598,7 +27577,8 @@ window.TOPREPO={
     "2026-12-29": 4394,
     "2026-12-30": 4546,
     "2026-12-31": 4687,
-    "2027-01-01": 4822
+    "2027-01-01": 4822,
+    "2027-01-02": 4935
    },
    "trend": null
   },
@@ -26629,7 +27609,8 @@ window.TOPREPO={
     "2026-12-29": 9864,
     "2026-12-30": 9947,
     "2026-12-31": 9984,
-    "2027-01-01": 9999
+    "2027-01-01": 9999,
+    "2027-01-02": 10021
    },
    "trend": null
   },
@@ -26656,7 +27637,8 @@ window.TOPREPO={
     "2026-12-29": 10491,
     "2026-12-30": 10506,
     "2026-12-31": 10525,
-    "2027-01-01": 10548
+    "2027-01-01": 10548,
+    "2027-01-02": 10561
    },
    "trend": null
   },
@@ -26686,7 +27668,8 @@ window.TOPREPO={
     "2026-12-29": 3048,
     "2026-12-30": 3116,
     "2026-12-31": 3197,
-    "2027-01-01": 3304
+    "2027-01-01": 3304,
+    "2027-01-02": 3679
    },
    "trend": null
   },
@@ -26717,7 +27700,8 @@ window.TOPREPO={
     "2026-12-29": 115604,
     "2026-12-30": 117012,
     "2026-12-31": 118378,
-    "2027-01-01": 119495
+    "2027-01-01": 119495,
+    "2027-01-02": 120465
    },
    "trend": null
   },
@@ -26746,7 +27730,8 @@ window.TOPREPO={
     "2026-12-29": 410,
     "2026-12-30": 411,
     "2026-12-31": 411,
-    "2027-01-01": 411
+    "2027-01-01": 411,
+    "2027-01-02": 411
    },
    "trend": null
   },
@@ -26774,7 +27759,8 @@ window.TOPREPO={
     "2026-12-29": 27909,
     "2026-12-30": 27942,
     "2026-12-31": 28003,
-    "2027-01-01": 28038
+    "2027-01-01": 28038,
+    "2027-01-02": 28074
    },
    "trend": null
   },
@@ -26798,7 +27784,8 @@ window.TOPREPO={
     "2026-12-29": 14054,
     "2026-12-30": 14489,
     "2026-12-31": 14954,
-    "2027-01-01": 15247
+    "2027-01-01": 15247,
+    "2027-01-02": 15475
    },
    "trend": null
   },
@@ -26822,7 +27809,8 @@ window.TOPREPO={
     "2026-12-29": 130270,
     "2026-12-30": 130508,
     "2026-12-31": 130722,
-    "2027-01-01": 130905
+    "2027-01-01": 130905,
+    "2027-01-02": 131074
    },
    "trend": null
   },
@@ -26862,7 +27850,8 @@ window.TOPREPO={
     "2026-12-29": 15166,
     "2026-12-30": 15337,
     "2026-12-31": 15452,
-    "2027-01-01": 15493
+    "2027-01-01": 15493,
+    "2027-01-02": 15563
    },
    "trend": null
   },
@@ -26886,7 +27875,8 @@ window.TOPREPO={
     "2026-12-29": 213194,
     "2026-12-30": 213497,
     "2026-12-31": 213769,
-    "2027-01-01": 214040
+    "2027-01-01": 214040,
+    "2027-01-02": 214277
    },
    "trend": null
   },
@@ -26908,7 +27898,8 @@ window.TOPREPO={
     "2026-12-29": 8669,
     "2026-12-30": 8741,
     "2026-12-31": 8813,
-    "2027-01-01": 8832
+    "2027-01-01": 8832,
+    "2027-01-02": 8843
    },
    "trend": null
   },
@@ -26930,7 +27921,8 @@ window.TOPREPO={
     "2026-12-29": 387,
     "2026-12-30": 408,
     "2026-12-31": 441,
-    "2027-01-01": 453
+    "2027-01-01": 453,
+    "2027-01-02": 468
    },
    "trend": null
   },
@@ -26969,7 +27961,8 @@ window.TOPREPO={
     "2026-12-29": 38212,
     "2026-12-30": 38218,
     "2026-12-31": 38232,
-    "2027-01-01": 38247
+    "2027-01-01": 38247,
+    "2027-01-02": 38251
    },
    "trend": null
   },
@@ -27009,7 +28002,8 @@ window.TOPREPO={
     "2026-12-29": 1160,
     "2026-12-30": 1160,
     "2026-12-31": 1160,
-    "2027-01-01": 1160
+    "2027-01-01": 1160,
+    "2027-01-02": 1174
    },
    "trend": null
   },
@@ -27045,7 +28039,8 @@ window.TOPREPO={
     "2026-12-29": 1066,
     "2026-12-30": 1066,
     "2026-12-31": 1068,
-    "2027-01-01": 1068
+    "2027-01-01": 1068,
+    "2027-01-02": 1069
    },
    "trend": null
   },
@@ -27074,7 +28069,8 @@ window.TOPREPO={
     "2026-12-29": 363,
     "2026-12-30": 363,
     "2026-12-31": 363,
-    "2027-01-01": 363
+    "2027-01-01": 363,
+    "2027-01-02": 363
    },
    "trend": null
   },
@@ -27104,7 +28100,8 @@ window.TOPREPO={
     "2026-12-29": 11046,
     "2026-12-30": 11376,
     "2026-12-31": 11622,
-    "2027-01-01": 11779
+    "2027-01-01": 11779,
+    "2027-01-02": 11893
    },
    "trend": null
   },
@@ -27135,7 +28132,8 @@ window.TOPREPO={
     "2026-12-29": 13049,
     "2026-12-30": 13083,
     "2026-12-31": 13101,
-    "2027-01-01": 13116
+    "2027-01-01": 13116,
+    "2027-01-02": 13122
    },
    "trend": null
   },
@@ -27174,7 +28172,8 @@ window.TOPREPO={
     "2026-12-29": 44619,
     "2026-12-30": 44848,
     "2026-12-31": 44991,
-    "2027-01-01": 45083
+    "2027-01-01": 45083,
+    "2027-01-02": 45150
    },
    "trend": null
   },
@@ -27206,7 +28205,8 @@ window.TOPREPO={
     "2026-12-29": 13643,
     "2026-12-30": 13740,
     "2026-12-31": 13792,
-    "2027-01-01": 13831
+    "2027-01-01": 13831,
+    "2027-01-02": 13853
    },
    "trend": null
   },
@@ -27230,7 +28230,8 @@ window.TOPREPO={
     "2026-12-29": 33918,
     "2026-12-30": 34001,
     "2026-12-31": 34196,
-    "2027-01-01": 34397
+    "2027-01-01": 34397,
+    "2027-01-02": 34526
    },
    "trend": null
   },
@@ -27265,7 +28266,8 @@ window.TOPREPO={
     "2026-12-29": 6483,
     "2026-12-30": 6617,
     "2026-12-31": 6665,
-    "2027-01-01": 6700
+    "2027-01-01": 6700,
+    "2027-01-02": 6745
    },
    "trend": null
   },
@@ -27290,7 +28292,8 @@ window.TOPREPO={
     "2026-12-29": 14506,
     "2026-12-30": 14616,
     "2026-12-31": 14732,
-    "2027-01-01": 14845
+    "2027-01-01": 14845,
+    "2027-01-02": 14990
    },
    "trend": null
   },
@@ -27331,7 +28334,8 @@ window.TOPREPO={
     "2026-12-29": 24217,
     "2026-12-30": 24258,
     "2026-12-31": 24297,
-    "2027-01-01": 24320
+    "2027-01-01": 24320,
+    "2027-01-02": 24357
    },
    "trend": null
   },
@@ -27363,7 +28367,8 @@ window.TOPREPO={
     "2026-12-29": 175700,
     "2026-12-30": 175702,
     "2026-12-31": 175701,
-    "2027-01-01": 175702
+    "2027-01-01": 175702,
+    "2027-01-02": 175707
    },
    "trend": null
   },
@@ -27396,7 +28401,8 @@ window.TOPREPO={
     "2026-12-29": 8579,
     "2026-12-30": 8671,
     "2026-12-31": 8703,
-    "2027-01-01": 8728
+    "2027-01-01": 8728,
+    "2027-01-02": 8758
    },
    "trend": null
   },
@@ -27426,7 +28432,8 @@ window.TOPREPO={
     "2026-12-29": 85111,
     "2026-12-30": 85124,
     "2026-12-31": 85156,
-    "2027-01-01": 85196
+    "2027-01-01": 85196,
+    "2027-01-02": 85217
    },
    "trend": null
   },
@@ -27458,7 +28465,8 @@ window.TOPREPO={
     "2026-12-29": 15206,
     "2026-12-30": 15751,
     "2026-12-31": 16344,
-    "2027-01-01": 16924
+    "2027-01-01": 16924,
+    "2027-01-02": 17339
    },
    "trend": null
   },
@@ -27499,7 +28507,8 @@ window.TOPREPO={
     "2026-12-29": 2883,
     "2026-12-30": 2883,
     "2026-12-31": 2883,
-    "2027-01-01": 2883
+    "2027-01-01": 2883,
+    "2027-01-02": 2883
    },
    "trend": null
   },
@@ -27531,7 +28540,8 @@ window.TOPREPO={
     "2026-12-29": 340,
     "2026-12-30": 340,
     "2026-12-31": 341,
-    "2027-01-01": 341
+    "2027-01-01": 341,
+    "2027-01-02": 341
    },
    "trend": null
   },
@@ -27572,7 +28582,8 @@ window.TOPREPO={
     "2026-12-29": 315,
     "2026-12-30": 315,
     "2026-12-31": 316,
-    "2027-01-01": 316
+    "2027-01-01": 316,
+    "2027-01-02": 316
    },
    "trend": null
   },
@@ -27604,7 +28615,8 @@ window.TOPREPO={
     "2026-12-29": 309,
     "2026-12-30": 309,
     "2026-12-31": 308,
-    "2027-01-01": 309
+    "2027-01-01": 309,
+    "2027-01-02": 309
    },
    "trend": null
   },
@@ -27642,7 +28654,8 @@ window.TOPREPO={
     "2026-12-29": 902,
     "2026-12-30": 902,
     "2026-12-31": 903,
-    "2027-01-01": 903
+    "2027-01-01": 903,
+    "2027-01-02": 904
    },
    "trend": null
   },
@@ -27677,7 +28690,8 @@ window.TOPREPO={
     "2026-12-29": 189,
     "2026-12-30": 189,
     "2026-12-31": 189,
-    "2027-01-01": 189
+    "2027-01-01": 189,
+    "2027-01-02": 189
    },
    "trend": null
   },
@@ -27706,7 +28720,8 @@ window.TOPREPO={
     "2026-12-29": 310,
     "2026-12-30": 310,
     "2026-12-31": 310,
-    "2027-01-01": 311
+    "2027-01-01": 311,
+    "2027-01-02": 311
    },
    "trend": null
   },
@@ -27747,7 +28762,8 @@ window.TOPREPO={
     "2026-12-29": 2429,
     "2026-12-30": 2482,
     "2026-12-31": 2515,
-    "2027-01-01": 2566
+    "2027-01-01": 2566,
+    "2027-01-02": 2610
    },
    "trend": null
   },
@@ -27791,7 +28807,8 @@ window.TOPREPO={
     "2026-12-29": 1430,
     "2026-12-30": 1432,
     "2026-12-31": 1432,
-    "2027-01-01": 1434
+    "2027-01-01": 1434,
+    "2027-01-02": 1435
    },
    "trend": null
   },
@@ -27816,7 +28833,8 @@ window.TOPREPO={
     "2026-12-29": 15220,
     "2026-12-30": 15340,
     "2026-12-31": 15490,
-    "2027-01-01": 15615
+    "2027-01-01": 15615,
+    "2027-01-02": 15723
    },
    "trend": null
   },
@@ -27855,7 +28873,8 @@ window.TOPREPO={
     "2026-12-29": 460,
     "2026-12-30": 460,
     "2026-12-31": 460,
-    "2027-01-01": 460
+    "2027-01-01": 460,
+    "2027-01-02": 460
    },
    "trend": null
   },
@@ -27887,7 +28906,8 @@ window.TOPREPO={
     "2026-12-29": 134,
     "2026-12-30": 134,
     "2026-12-31": 134,
-    "2027-01-01": 134
+    "2027-01-01": 134,
+    "2027-01-02": 134
    },
    "trend": null
   }
